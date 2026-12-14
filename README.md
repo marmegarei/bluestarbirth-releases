@@ -2,9 +2,13 @@
 
 Instaladores do cliente **bluestarbirth** para Minecraft Java 26.4.
 
-1. Descarrega o `bluestarbirth-installer-….jar` da [versão mais recente](https://github.com/marmegarei/bluestarbirth-releases/releases/latest).
-2. Fecha o launcher do Minecraft e abre o ficheiro com duplo clique (precisa de Java 8 ou mais recente).
+1. Vai à [versão mais recente](https://github.com/marmegarei/bluestarbirth-releases/releases/latest) e descarrega o instalador:
+   - **Windows:** o ficheiro `.exe`. Não precisa de mais nada.
+   - **Mac e Linux, ou se já tens Java:** o ficheiro `.jar` (Java 8 ou mais recente).
+2. Fecha o launcher do Minecraft, abre o ficheiro com duplo clique e carrega em **Instalar**.
 3. Abre o launcher, escolhe o perfil **bluestarbirth 26.4** e carrega em Jogar.
+
+O Windows pode avisar que não conhece o `.exe`, porque não tem uma assinatura paga. Se o descarregaste daqui, carrega em **Mais informações** e em **Executar mesmo assim**.
 
 Só é preciso instalar uma vez: as versões seguintes instalam-se sozinhas quando abres o jogo. Precisas da tua conta do Minecraft Java.
 
