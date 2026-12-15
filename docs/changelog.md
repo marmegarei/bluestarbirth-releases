@@ -17,6 +17,30 @@ quando abres o jogo; as do servidor não pedem nada de ti.
   malhada, o salmão prateado, o baiacu azul e o afogado do lodo. Ver [O teu jogo](jogo.md).
 - Vem com o Entity Texture Features e o Entity Model Features, que desenham as variantes.
 
+### Servidor (versão nova)
+- O servidor aparece na lista como **Bluestarbirth**, com o ícone do Bluestarbirth.
+- **Vitrine**: expõe um item numa almofada, com o vidro que se tira e a informação do item quando olhas para ela.
+- **Almofadas com padrões**: no tear, com a almofada na mão e um corante na outra (até 6 padrões). Lavam-se no caldeirão.
+- **Jarro de vidro**: guarda água, leite, poções, plantas, peixes e slimes pequenos.
+- **Prismas**: mudam a cor do brilho dos encantamentos na mesa de ferraria.
+- **Sopa no caldeirão**: ingredientes, lume por baixo, mexer com um pau e servir em tigelas.
+- **Caldeirões** de mel, slime e magma, e gelo quando neva.
+- **Melancias** que se comem por cantos, e a melancia reluzente em bloco.
+- **Boneco de treino**: monta-se como um golem (abóbora esculpida em cima de um fardo de palha) e mostra o dano e o
+  dano por segundo de cada golpe. Veste armadura, pode ser zombie ou ter a cabeça de um jogador e dá sinal de redstone.
+- **Campa**: ao morrer, um terço dos teus espaços e o XP ficam numa campa. Na primeira hora só tu a abres; na hora
+  seguinte, qualquer um.
+- **Bolos de 7 sabores** (cenoura, chocolate, mel, bagas, abóbora, melancia reluzente e festa), que se empilham até 3 andares.
+- **Ninhos** nas árvores dos mundos novos, com uma coisa pequena de vez em quando para quem passa perto.
+- **Plantas gigantes**: cenoura, batata e beterraba podem crescer num bloco gigante. A beterraba gigante dá corante.
+- **Ovelhas malhadas**: uma ovelha tosquiada que coma micélio fica malhada, e dá lã e tapetes malhados.
+- **Sniffer** com achados diferentes por bioma; os raros só de vez em quando.
+- **Crachás** ao lado do nome. Os primeiros ganham-se ao derrotar o Wither, o Ender Dragon e o Elder Guardian, e ao chegar
+  ao Herói da Vila V.
+- **Lanças de Estelite e Nebulite**, **Prisma Estelar**, **vitrine de Estelite** (não explode) e **tesoura de Estelite**.
+- Pequenas regras novas: Feather Falling protege a terra lavrada, a pena empurra sem magoar, as cabras dão leite com
+  intervalo, os cães comem mais coisas, alguns pillagers trazem lança, e o encantamento **Dismount**.
+
 ### Cliente 0.6.2
 - O jogo recebe as receitas do servidor e prepara-as em segundo plano depois de entrares. É a base do navegador de
   receitas, que vem a seguir.
