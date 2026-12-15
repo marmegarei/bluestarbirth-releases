@@ -19,3 +19,7 @@ As licenças dos componentes de terceiros (Fabric, Sodium, Better Block Entities
 ## Wiki
 
 Tudo o que há no servidor e como funciona, e o changelog: [wiki](docs/index.md) (pasta `docs/`, publicada pelo GitHub Pages).
+
+## Licença
+
+© 2026 marmegarei. Todos os direitos reservados: ver [LICENSE](LICENSE). Os componentes de terceiros dentro dos instaladores mantêm as suas licenças.

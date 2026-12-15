@@ -12,6 +12,6 @@ search:
 aux_links:
   "Descarregar o instalador": "https://github.com/marmegarei/bluestarbirth-releases/releases/latest"
 aux_links_new_tab: true
-footer_content: "Não é um produto oficial do Minecraft. Não foi aprovado pela Mojang nem pela Microsoft, nem está associado a elas."
+footer_content: "© 2026 marmegarei. Todos os direitos reservados. Não é um produto oficial do Minecraft. Não foi aprovado pela Mojang nem pela Microsoft, nem está associado a elas."
 exclude:
   - COMO-ATUALIZAR.md
