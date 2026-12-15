@@ -1,0 +1,17 @@
+# Wiki do bluestarbirth para jogadores (GitHub Pages, pasta docs/ do ramo main).
+title: Wiki do bluestarbirth
+description: Tudo o que há no servidor bluestarbirth e como funciona.
+lang: pt-PT
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+color_scheme: dark
+search_enabled: true
+search:
+  heading_level: 3
+aux_links:
+  "Descarregar o instalador": "https://github.com/marmegarei/bluestarbirth-releases/releases/latest"
+aux_links_new_tab: true
+footer_content: "© 2026 marmegarei. Todos os direitos reservados. Não é um produto oficial do Minecraft. Não foi aprovado pela Mojang nem pela Microsoft, nem está associado a elas."
+exclude:
+  - COMO-ATUALIZAR.md
