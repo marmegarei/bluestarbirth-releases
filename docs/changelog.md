@@ -10,6 +10,23 @@ quando abres o jogo; as do servidor não pedem nada de ti.
 
 ## 15 de dezembro de 2026
 
+### Servidor (versão nova)
+- O servidor aparece na lista como **Bluestarbirth**, com o ícone do Bluestarbirth.
+- **Vitrine**: expõe um item numa almofada, com o vidro que se tira e a informação do item quando olhas para ela.
+- **Almofadas com padrões**: no tear, com a almofada na mão e um corante na outra (até 6 padrões). Lavam-se no caldeirão.
+- **Jarro de vidro**: guarda água, leite, poções, plantas, peixes e slimes pequenos.
+- **Prismas**: mudam a cor do brilho dos encantamentos na mesa de ferraria.
+- **Sopa no caldeirão**: ingredientes, lume por baixo, mexer com um pau e servir em tigelas.
+- **Caldeirões** de mel, slime e magma, e gelo quando neva.
+- **Melancias** que se comem por cantos, e a melancia reluzente em bloco.
+- **Boneco de treino**: mostra o dano e o dano por segundo de cada golpe.
+- **Sniffer** com achados diferentes por bioma; os raros só de vez em quando.
+- **Crachás** ao lado do nome. Os primeiros ganham-se ao derrotar o Wither, o Ender Dragon e o Elder Guardian, e ao chegar
+  ao Herói da Vila V.
+- **Lanças de Estelite e Nebulite**.
+- Pequenas regras novas: Feather Falling protege a terra lavrada, a pena empurra sem magoar, as cabras dão leite com
+  intervalo, os cães comem mais coisas, alguns pillagers trazem lança, e o encantamento **Dismount**.
+
 ### Cliente 0.6.2
 - O jogo recebe as receitas do servidor e prepara-as em segundo plano depois de entrares. É a base do navegador de
   receitas, que vem a seguir.
