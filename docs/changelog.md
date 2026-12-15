@@ -10,6 +10,12 @@ quando abres o jogo; as do servidor não pedem nada de ti.
 
 ## 15 de dezembro de 2026
 
+### Cliente 0.6.2
+- O jogo recebe as receitas do servidor e prepara-as em segundo plano depois de entrares. É a base do navegador de
+  receitas, que vem a seguir.
+- Entras mais depressa nos servidores por IP (Fast IP Ping).
+- O ecrã de carregamento do mundo fecha logo que o mundo está pronto (Force Close Loading Screen).
+
 ### Servidor
 - **Estelite e Nebulite** com texturas novas ao estilo do jogo, ferramentas desenhadas pixel a pixel.
 - O material em bruto passa a fundir **só no alto-forno** (5 segundos).
