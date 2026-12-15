@@ -32,6 +32,8 @@ que é novo, e ele desenha-o. Por isso não há atrasos nem blocos fantasma a pa
 | No Chat Reports | o chat não é assinado nem denunciável |
 | No Telemetry | o jogo não envia dados de utilização |
 | Chat Heads | a cabeça de cada jogador ao lado das mensagens |
+| Fast IP Ping | entrar mais depressa nos servidores por IP |
+| Force Close Loading Screen | o ecrã de carregamento do mundo fecha logo que o mundo está pronto |
 
 Podes juntar outros mods teus na pasta `mods` do perfil; o instalador nunca troca um mod que lá puseste.
 
