@@ -8,7 +8,7 @@ nav_order: 3
 Dois minérios novos que aparecem no mundo normal. São mais fortes do que o diamante e do que a netherite, e são
 mais difíceis de encontrar.
 
-<img src="assets/img/estelite.png" alt="Estelite" width="64"> <img src="assets/img/nebulite.png" alt="Nebulite" width="64">
+<img class="item" src="assets/img/estelite.png" alt="Estelite"> <img class="item" src="assets/img/nebulite.png" alt="Nebulite">
 
 > Só aparecem em **terreno novo**: os sítios que já foram explorados antes de os minérios chegarem não mudam. Vai
 > para longe do spawn para os encontrares.
@@ -25,7 +25,7 @@ mais difíceis de encontrar.
 
 ## Do minério ao lingote
 
-<img src="assets/img/raw_estelite.png" alt="Estelite em bruto" width="64"> <img src="assets/img/raw_nebulite.png" alt="Nebulite em bruto" width="64">
+<img class="item" src="assets/img/raw_estelite.png" alt="Estelite em bruto"> <img class="item" src="assets/img/raw_nebulite.png" alt="Nebulite em bruto">
 
 1. Parte o minério com a picareta certa. Dá **1 material em bruto** (Estelite em bruto ou Nebulite em bruto). A
    **Fortuna** multiplica, como nos minérios do jogo.
@@ -35,19 +35,32 @@ mais difíceis de encontrar.
 
 ## Blocos
 
-<img src="assets/img/estelite_block.png" alt="Bloco de Estelite" width="64"> <img src="assets/img/nebulite_block.png" alt="Bloco de Nebulite" width="64">
+<img class="item" src="assets/img/estelite_block.png" alt="Bloco de Estelite"> <img class="item" src="assets/img/nebulite_block.png" alt="Bloco de Nebulite">
 
-Nove Estelite fazem um **Bloco de Estelite** (e nove Nebulite um **Bloco de Nebulite**), na mesa de trabalho, como o
-bloco de diamante. O bloco volta a dar nove na mesa.
+Nove Estelite fazem um **Bloco de Estelite** (e nove Nebulite um **Bloco de Nebulite**). O bloco volta a dar nove na
+mesa.
+
+<div><table class="receita"><tr><td>Estelite</td><td>Estelite</td><td>Estelite</td></tr><tr><td>Estelite</td><td>Estelite</td><td>Estelite</td></tr><tr><td>Estelite</td><td>Estelite</td><td>Estelite</td></tr></table><span class="seta">→</span><span class="resultado">Bloco de Estelite</span></div>
+
 
 ## Ferramentas e armas
 
-<img src="assets/img/estelite_sword.png" alt="" width="64"> <img src="assets/img/estelite_pickaxe.png" alt="" width="64"> <img src="assets/img/estelite_axe.png" alt="" width="64"> <img src="assets/img/estelite_shovel.png" alt="" width="64"> <img src="assets/img/estelite_hoe.png" alt="" width="64">
+<img class="item" src="assets/img/estelite_sword.png" alt=""> <img class="item" src="assets/img/estelite_pickaxe.png" alt=""> <img class="item" src="assets/img/estelite_axe.png" alt=""> <img class="item" src="assets/img/estelite_shovel.png" alt=""> <img class="item" src="assets/img/estelite_hoe.png" alt="">
 
-<img src="assets/img/nebulite_sword.png" alt="" width="64"> <img src="assets/img/nebulite_pickaxe.png" alt="" width="64"> <img src="assets/img/nebulite_axe.png" alt="" width="64"> <img src="assets/img/nebulite_shovel.png" alt="" width="64"> <img src="assets/img/nebulite_hoe.png" alt="" width="64">
+<img class="item" src="assets/img/nebulite_sword.png" alt=""> <img class="item" src="assets/img/nebulite_pickaxe.png" alt=""> <img class="item" src="assets/img/nebulite_axe.png" alt=""> <img class="item" src="assets/img/nebulite_shovel.png" alt=""> <img class="item" src="assets/img/nebulite_hoe.png" alt="">
 
-Espada, picareta, machado, pá e enxada fazem-se como as de diamante, com Estelite ou Nebulite no lugar do diamante
-(e paus).
+Fazem-se como as de diamante, com Estelite ou Nebulite no lugar do diamante. Aqui com Estelite (com Nebulite é igual):
+
+<div><table class="receita"><tr><td>Estelite</td><td>Estelite</td><td>Estelite</td></tr><tr><td></td><td>Pau</td><td></td></tr><tr><td></td><td>Pau</td><td></td></tr></table><span class="seta">→</span><span class="resultado">Picareta de Estelite</span></div>
+
+<div><table class="receita"><tr><td></td><td>Estelite</td><td></td></tr><tr><td></td><td>Estelite</td><td></td></tr><tr><td></td><td>Pau</td><td></td></tr></table><span class="seta">→</span><span class="resultado">Espada de Estelite</span></div>
+
+<div><table class="receita"><tr><td>Estelite</td><td>Estelite</td><td></td></tr><tr><td>Estelite</td><td>Pau</td><td></td></tr><tr><td></td><td>Pau</td><td></td></tr></table><span class="seta">→</span><span class="resultado">Machado de Estelite</span></div>
+
+<div><table class="receita"><tr><td></td><td>Estelite</td><td></td></tr><tr><td></td><td>Pau</td><td></td></tr><tr><td></td><td>Pau</td><td></td></tr></table><span class="seta">→</span><span class="resultado">Pá de Estelite</span></div>
+
+<div><table class="receita"><tr><td>Estelite</td><td>Estelite</td><td></td></tr><tr><td></td><td>Pau</td><td></td></tr><tr><td></td><td>Pau</td><td></td></tr></table><span class="seta">→</span><span class="resultado">Enxada de Estelite</span></div>
+
 
 | | Durabilidade | Velocidade | Dano extra |
 |---|---|---|---|
@@ -57,6 +70,38 @@ Espada, picareta, machado, pá e enxada fazem-se como as de diamante, com Esteli
 | **Nebulite** | 2350 | 10 | +5 |
 
 As de Nebulite **não ardem na lava**, como as de netherite.
+
+## Lanças
+
+<img class="item" src="assets/img/estelite_spear.png" alt="Lança de Estelite"> <img class="item" src="assets/img/nebulite_spear.png" alt="Lança de Nebulite">
+
+Funcionam como as lanças do jogo (investida e estocada), com mais alcance de dano e mais durabilidade. Podem levar o
+encantamento [Desmontar](combate.md#desmontar).
+
+<div><table class="receita"><tr><td></td><td></td><td>Estelite</td></tr><tr><td></td><td>Pau</td><td></td></tr><tr><td>Pau</td><td></td><td></td></tr></table><span class="seta">→</span><span class="resultado">Lança de Estelite</span></div>
+
+
+A **Lança de Nebulite** não se faz na mesa: leva-se a de Estelite à **mesa de ferraria**, com o molde de melhoria de
+netherite e 1 Nebulite. Fica com os encantamentos que tinha.
+
+| Molde | Base | Material | Dá |
+|---|---|---|---|
+| Molde de melhoria de netherite | Lança de Estelite | 1 Nebulite | Lança de Nebulite |
+
+## Tesoura de Estelite
+
+<img class="item" src="assets/img/estelite_shears.png" alt="Tesoura de Estelite">
+
+Faz tudo o que a tesoura do jogo faz (tosquiar, folhas, teias, desmontar o [boneco de treino](combate.md#boneco-de-treino)),
+também num dispensador, e dura **600 usos** (a do jogo dura 238).
+
+<div><table class="receita"><tr><td></td><td>Estelite</td><td></td></tr><tr><td>Estelite</td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table><span class="seta">→</span><span class="resultado">Tesoura de Estelite</span></div>
+
+
+## Outras coisas que levam estes minérios
+
+- **[Prisma Estelar](decoracao.md#prismas)** (com Nebulite): muda a cor do brilho dos encantamentos para azul-estrela.
+- **[Vitrine de Estelite](decoracao.md#vitrine)**: não há explosão que a parta.
 
 ## Caminho resumido
 

@@ -1,6 +1,6 @@
 ---
 title: O teu jogo
-nav_order: 5
+nav_order: 10
 ---
 
 # O que o cliente muda no teu jogo
@@ -13,7 +13,10 @@ que é novo, e ele desenha-o. Por isso não há atrasos nem blocos fantasma a pa
 - **Menu principal** com o logótipo do bluestarbirth, sem o Realms e com a linha "Não é um produto oficial do
   Minecraft".
 - **Janela** com o nome, as versões e a estrela do bluestarbirth.
-- **Lista de jogadores (Tab)** com o ping de cada um em milissegundos (verde, amarelo ou vermelho).
+- **Lista de jogadores (Tab)** com o nome do servidor e quantos jogadores estão online em cima, o ping de cada um em
+  milissegundos (verde, amarelo ou vermelho) e, em baixo, os **TPS** do servidor (verde a partir de 19, amarelo a
+  partir de 15, vermelho abaixo) e **o teu ping**.
+- **Lista de servidores:** o servidor aparece como **Bluestarbirth**, com o ícone dele.
 - **Criativo:** uma aba **bluestarbirth** com os itens novos do servidor.
 - **Texturas do servidor** aceites sem perguntar.
 - **Menus novos** do servidor (máquinas, guias) desenhados pelo próprio cliente; os cliques são previstos com as

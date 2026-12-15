@@ -1,6 +1,6 @@
 ---
 title: Changelog
-nav_order: 7
+nav_order: 12
 ---
 
 # Changelog
@@ -9,6 +9,9 @@ O que mudou no servidor e no cliente, do mais recente para o mais antigo. As ver
 quando abres o jogo; as do servidor não pedem nada de ti.
 
 ## 15 de dezembro de 2026
+
+Tudo o que entrou hoje está explicado nas páginas [Cozinha](cozinha.md), [Decoração e utilidades](decoracao.md),
+[Quinta e animais](quinta.md), [Combate](combate.md), [Morte e campa](campa.md) e [Cargos, crachás e comandos](cargos.md).
 
 ### Cliente 0.6.2.1
 - **Criaturas com variantes:** porcos, vacas e galinhas de raças portuguesas (porco Bísaro e Alentejano, vaca
@@ -19,6 +22,7 @@ quando abres o jogo; as do servidor não pedem nada de ti.
 
 ### Servidor (versão nova)
 - O servidor aparece na lista como **Bluestarbirth**, com o ícone do Bluestarbirth.
+- **Lista de jogadores (Tab)** com o nome do servidor, quantos estão online, os TPS e o teu ping.
 - **Vitrine**: expõe um item numa almofada, com o vidro que se tira e a informação do item quando olhas para ela.
 - **Almofadas com padrões**: no tear, com a almofada na mão e um corante na outra (até 6 padrões). Lavam-se no caldeirão.
 - **Jarro de vidro**: guarda água, leite, poções, plantas, peixes e slimes pequenos.
