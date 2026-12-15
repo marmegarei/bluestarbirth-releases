@@ -1,0 +1,36 @@
+---
+title: Morte e campa
+nav_order: 8
+---
+
+# Morte e campa
+
+Morrer custa alguma coisa, mas não tudo.
+
+## O que acontece quando morres
+
+1. Sorteia-se **um terço dos espaços ocupados** do teu inventário (a barra rápida conta; pelo menos 1).
+2. Esses itens perdem **1 a 10% da durabilidade** e vão para uma **campa**, com o **XP** que largarias.
+3. **O resto fica contigo** quando renasces.
+4. Ficam **sempre** contigo: a armadura vestida, o item na mão e o da segunda mão.
+
+Ao renascer, o chat diz quantos itens foram para a campa, onde está (coordenadas) e até que horas.
+
+## A campa
+
+- Fica no sítio onde morreste, ou num sítio seguro até 3 blocos dali. Se não houver, fica no último sítio seguro onde
+  estiveste.
+- **Na primeira hora** (tempo real) só tu a abres. **Na hora seguinte**, qualquer jogador. Depois **desaparece** com o
+  que tiver.
+- **Abrir:** clique direito. Os itens e o XP vêm para ti.
+- Não se parte (nem à mão, nem com explosões, nem com pistões), não arde e os funis não lhe chegam.
+- O relógio continua a contar com o servidor desligado.
+
+## Quando não há campa
+
+Como no jogo normal (larga tudo no chão):
+
+- morto por **outro jogador** (também se caíres ou arderes logo a seguir a um golpe dele);
+- em **criativo**;
+- com `/kill`;
+- com a regra `keepInventory` ligada (aí ficas com tudo).

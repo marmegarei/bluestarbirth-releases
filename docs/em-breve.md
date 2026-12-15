@@ -1,6 +1,6 @@
 ---
 title: Em breve
-nav_order: 8
+nav_order: 13
 ---
 
 # Em breve
@@ -8,14 +8,11 @@ nav_order: 8
 Coisas já feitas ou a ser feitas, que ainda não estão no servidor. Quando entrarem passam para a página certa e para o
 [changelog](changelog.md).
 
-## Lista de jogadores com o estado do servidor
-
-A lista de jogadores (tecla **Tab**) vai ter:
-
-- em cima, o nome do servidor e quantos jogadores estão online;
-- em baixo, os **TPS** do servidor (verde a partir de 19, amarelo a partir de 15, vermelho abaixo) e o **teu ping**.
-
 ## Navegador de receitas
 
 Uma lista de todos os itens, com as receitas de cada um (incluindo as das coisas novas do servidor), sem atrasar a
-entrada no servidor.
+entrada no servidor. O cliente já recebe as receitas desde a 0.6.2; falta o ecrã.
+
+## Crachás para mais coisas
+
+Por agora há crachás para os bosses e para o Herói da Vila V. Outros vêm quando houver mais conteúdo.
