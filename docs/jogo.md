@@ -1,0 +1,40 @@
+---
+title: O teu jogo
+nav_order: 5
+---
+
+# O que o cliente muda no teu jogo
+
+O cliente bluestarbirth é um leitor: quando entras, o servidor manda-lhe o aspeto, a física e os textos de tudo o
+que é novo, e ele desenha-o. Por isso não há atrasos nem blocos fantasma a partir ou a pôr blocos novos.
+
+## No ecrã
+
+- **Menu principal** com o logótipo do bluestarbirth, sem o Realms e com a linha "Não é um produto oficial do
+  Minecraft".
+- **Janela** com o nome, as versões e a estrela do bluestarbirth.
+- **Lista de jogadores (Tab)** com o ping de cada um em milissegundos (verde, amarelo ou vermelho).
+- **Criativo:** uma aba **bluestarbirth** com os itens novos do servidor.
+- **Texturas do servidor** aceites sem perguntar.
+- **Menus novos** do servidor (máquinas, guias) desenhados pelo próprio cliente; os cliques são previstos com as
+  contas do servidor, por isso não há itens fantasma.
+- **Teclas de ação:** o servidor pode ter até 8 ações. Aparecem nos **Controlos** com o nome de cada uma e sem
+  tecla: escolhes tu a tecla.
+
+## Mods que já vêm incluídos
+
+| Mod | Para quê |
+|---|---|
+| Sodium | mais FPS |
+| Better Block Entities | baús, placas e afins mais leves |
+| AsyncParticles | partículas sem pesar no jogo |
+| Ixeris | teclado e rato tratados à parte, com menos engasgos |
+| No Chat Reports | o chat não é assinado nem denunciável |
+| No Telemetry | o jogo não envia dados de utilização |
+| Chat Heads | a cabeça de cada jogador ao lado das mensagens |
+
+Podes juntar outros mods teus na pasta `mods` do perfil; o instalador nunca troca um mod que lá puseste.
+
+## Privacidade
+
+As opções de telemetria e os créditos foram tirados. O servidor também corre com o No Chat Reports.

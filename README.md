@@ -15,3 +15,7 @@ Só é preciso instalar uma vez: as versões seguintes instalam-se sozinhas quan
 As licenças dos componentes de terceiros (Fabric, Sodium, Better Block Entities, AsyncParticles e outros) vão dentro do instalador, em `META-INF/licenses`.
 
 **Não é um produto oficial do Minecraft. Não foi aprovado pela Mojang nem pela Microsoft, nem está associado a elas.**
+
+## Wiki
+
+Tudo o que há no servidor e como funciona, e o changelog: [wiki](docs/index.md) (pasta `docs/`, publicada pelo GitHub Pages).
