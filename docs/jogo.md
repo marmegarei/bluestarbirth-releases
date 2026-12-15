@@ -34,8 +34,23 @@ que é novo, e ele desenha-o. Por isso não há atrasos nem blocos fantasma a pa
 | Chat Heads | a cabeça de cada jogador ao lado das mensagens |
 | Fast IP Ping | entrar mais depressa nos servidores por IP |
 | Force Close Loading Screen | o ecrã de carregamento do mundo fecha logo que o mundo está pronto |
+| Entity Texture Features e Entity Model Features | as variantes das criaturas (em baixo) |
 
 Podes juntar outros mods teus na pasta `mods` do perfil; o instalador nunca troca um mod que lá puseste.
+
+## Variantes das criaturas
+
+Cada criatura do jogo pode nascer com outro aspeto, sempre o mesmo para essa criatura, e as crias condizem com os
+adultos. As variantes vêm com as texturas do servidor; sem o Entity Texture Features vês tudo como no jogo normal.
+
+- **Raças portuguesas:** porco Bísaro e Alentejano, vaca Mirandesa e Barrosã (com chifres em lira), galinha Preta
+  Lusitânica e Pedrês.
+- **Outros animais:** lobo ibérico, urso pardo, lince ibérico, lama malhada, golem de ferro musgoso, salmão prateado,
+  baiacu azul e uma variante para quase todos os outros.
+- **Monstros:** afogado do lodo, guardião com espinhos de ametista, piglin escuro, traça de cobre, endermite de pedra
+  do fim e outros.
+- Ficam como no jogo, por agora: golfinho, vaca-cogumelo, aldeão, husk, ghast, ghast feliz, creaking, warden e
+  enderman.
 
 ## Privacidade
 
