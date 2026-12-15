@@ -10,6 +10,13 @@ quando abres o jogo; as do servidor não pedem nada de ti.
 
 ## 15 de dezembro de 2026
 
+### Cliente 0.6.2.1
+- **Criaturas com variantes:** porcos, vacas e galinhas de raças portuguesas (porco Bísaro e Alentejano, vaca
+  Mirandesa e Barrosã, com os chifres em lira, galinha Preta Lusitânica e Pedrês), também em cria. Há ainda uma
+  variante para a maior parte dos animais e monstros, como o lobo ibérico, o urso pardo, o lince ibérico, a lama
+  malhada, o salmão prateado, o baiacu azul e o afogado do lodo. Ver [O teu jogo](jogo.md).
+- Vem com o Entity Texture Features e o Entity Model Features, que desenham as variantes.
+
 ### Servidor (versão nova)
 - O servidor aparece na lista como **Bluestarbirth**, com o ícone do Bluestarbirth.
 - **Vitrine**: expõe um item numa almofada, com o vidro que se tira e a informação do item quando olhas para ela.
