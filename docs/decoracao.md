@@ -14,10 +14,9 @@ Expõe um item numa almofada, debaixo de um vidro.
 <div><table class="receita"><tr><td>Vidro</td><td></td><td></td></tr><tr><td>Almofada (qualquer cor)</td><td></td><td></td></tr><tr><td>Estelite</td><td></td><td></td></tr></table><span class="seta">→</span><span class="resultado">Vitrine de Estelite</span></div>
 
 
-- **Pôr um item:** clique direito com ele na mão (vai 1). **Tirar:** clique direito com a mão vazia.
-- **Abrir ou fechar o vidro:** agachado, com a mão vazia.
-- **Trocar a almofada:** clique direito com outra almofada (recebes a antiga de volta). Uma almofada com
-  [padrões](#almofadas-com-padrões) mostra-os na vitrine.
+- **Clique direito** abre o menu da vitrine: põe ou tira o **item** (1), a **almofada** e o **vidro** (botão).
+- **Abrir ou fechar o vidro** depressa: agachado, com a mão vazia.
+- A almofada fica pequena, dentro do vidro; uma almofada com [padrões](#almofadas-com-padrões) mostra-os por cima.
 - O item roda devagar lá dentro. Quem olha para a vitrine (até 4 blocos) vê o **nome, os encantamentos e a
   durabilidade** do item.
 - Partida, larga a vitrine (com a almofada que tinha) e o item.
@@ -28,10 +27,9 @@ Expõe um item numa almofada, debaixo de um vidro.
 
 As almofadas podem levar os mesmos padrões dos estandartes, até **6 camadas**.
 
-1. Pega na almofada com a mão principal e num **corante** com a outra.
-2. Clique direito num **tear**. Abre-se a lista de padrões (os normais e os dos itens de padrão que trazes contigo),
-   já com as cores da tua almofada.
-3. Escolhe um: gasta um corante e a almofada fica com mais uma camada.
+1. Clique direito num **tear**: abre-se o tear de sempre.
+2. Põe a **almofada** onde vai o estandarte, um **corante** e, se quiseres, um item de padrão.
+3. Escolhe o padrão na lista (com scroll) e tira a almofada: gasta o corante e fica com mais uma camada.
 
 - **Lavar:** clique direito com a almofada num caldeirão com água. Sai a última camada e gasta um nível de água.
 - Pousada, a almofada mostra os padrões, e eles ficam quando a partes.
@@ -41,12 +39,15 @@ As almofadas podem levar os mesmos padrões dos estandartes, até **6 camadas**.
 <div><table class="receita"><tr><td></td><td>Tábuas</td><td></td></tr><tr><td>Vidro</td><td></td><td>Vidro</td></tr><tr><td>Vidro</td><td>Vidro</td><td>Vidro</td></tr></table><span class="seta">→</span><span class="resultado">2 Jarros de Vidro</span></div>
 
 
-Um jarro com rolha para guardar coisas. Tudo o que entra sai igual: nada se multiplica.
+Um jarro com rolha para guardar coisas. Tudo o que entra sai igual: nada se multiplica. O **jarro pequeno** leva
+**3 doses** de líquido e o **jarro grande** leva **5**; o líquido sobe uma marca por dose e tem a cor dele.
+
+<div><table class="receita"><tr><td>Vidro</td><td>Tábuas</td><td>Vidro</td></tr><tr><td>Vidro</td><td></td><td>Vidro</td></tr><tr><td>Vidro</td><td>Vidro</td><td>Vidro</td></tr></table><span class="seta">→</span><span class="resultado">Jarro Grande</span></div>
 
 | Guarda | Como pôr | Como tirar |
 |---|---|---|
-| Água ou leite (até 3 baldes) | balde cheio | balde vazio |
-| Uma poção (até 9 garrafas iguais) | garrafa da poção | garrafa vazia |
+| Água ou uma poção (só iguais) | garrafa = 1 dose; balde de água = 3 doses | garrafa vazia (1 dose); balde vazio (3 doses) |
+| Leite | balde de leite (3 doses) | balde vazio |
 | Uma planta pequena (flor, rebento, cogumelo, feto, erva, cato, bagas, arbusto de pirilampos) | a planta | mão vazia |
 | Um peixe | balde com o peixe | balde vazio |
 | Um slime, cubo de magma ou cubo de enxofre pequenino | clique direito no bicho com o jarro vazio na mão | agachado, com a mão vazia |

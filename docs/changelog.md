@@ -8,6 +8,18 @@ nav_order: 12
 O que mudou no servidor e no cliente, do mais recente para o mais antigo. As versões do cliente instalam-se sozinhas
 quando abres o jogo; as do servidor não pedem nada de ti.
 
+## 16 de dezembro de 2026
+
+### Cliente 0.6.3
+- O brilho dos encantamentos fica **da cor do prisma**, no item e na armadura vestida.
+
+### Servidor
+- **Jarro grande**, que leva 5 doses. O jarro pequeno leva 3, e o líquido tem a cor certa.
+- **Vitrine com menu** (item, almofada e vidro); a almofada fica dentro do vidro.
+- **Tear**: as almofadas usam o menu do tear de sempre, com a lista de padrões.
+- **Ovelha malhada** igual à ovelha normal, só com a lã malhada. **Jarro** com modelo novo.
+- Já não ficas preso ao saltar para cima da vitrine, do ninho, do bolo, do jarro ou da campa.
+
 ## 15 de dezembro de 2026
 
 Tudo o que entrou hoje está explicado nas páginas [Cozinha](cozinha.md), [Decoração e utilidades](decoracao.md),
