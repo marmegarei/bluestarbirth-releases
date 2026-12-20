@@ -10,7 +10,7 @@ quando abres o jogo; as do servidor não pedem nada de ti.
 
 ## 20 de dezembro de 2026
 
-### Cliente 0.6.5
+### Cliente 0.6.5.1
 - Os gatos dançam ao pé de um gira-discos a tocar, cada disco com o seu ritmo.
 - O prisma pinta o brilho dos encantamentos com a cor dele, também na armadura vestida.
 - A estrela do Bluestarbirth à volta do nome do servidor na lista de jogadores (Tab).
