@@ -8,6 +8,26 @@ nav_order: 12
 O que mudou no servidor e no cliente, do mais recente para o mais antigo. As versões do cliente instalam-se sozinhas
 quando abres o jogo; as do servidor não pedem nada de ti.
 
+## 20 de dezembro de 2026
+
+### Cliente 0.6.5
+- Os gatos dançam ao pé de um gira-discos a tocar, cada disco com o seu ritmo.
+- O prisma pinta o brilho dos encantamentos com a cor dele, também na armadura vestida.
+- A estrela do Bluestarbirth à volta do nome do servidor na lista de jogadores (Tab).
+
+### Servidor (versão nova)
+- **Mundo novo** com o ReTerraForged: montanhas, vales e costas mais naturais, e a bedrock lisa numa só camada.
+- O servidor mostra até 20 chunks à tua volta.
+- **Diário de coleções** (`/diario`): peixes, arqueologia, discos, moldes, flores, animais e monstros, e biomas. Os
+  bichos descobrem-se ao olhar para eles com a luneta.
+- **Alforge para lobos**: agacha-te com a mão vazia e abres o inventário do teu lobo, com 12 espaços, um item na boca
+  (uma tocha dá luz, uma espada dá mais dano) e as posturas agressivo, normal e pacífico.
+- **Corno de cabra**: faz brilhar os teus animais até 96 blocos durante 10 segundos.
+- **Isco de peixe**: atirado à água, a pesca ali fica mais rápida e melhor durante 3 minutos.
+- **Jarro grande** e **jarro largo**, com mais doses.
+- **Lã e tapetes malhados** em três padrões, que se trocam no tear.
+- **Vitrine** com vidro de cor.
+
 ## 15 de dezembro de 2026
 
 Tudo o que entrou hoje está explicado nas páginas [Cozinha](cozinha.md), [Decoração e utilidades](decoracao.md),
