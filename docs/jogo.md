@@ -77,6 +77,12 @@ adultos. As variantes vêm com as texturas do servidor; sem o Entity Texture Fea
 
 - **Raças portuguesas:** porco Bísaro e Alentejano, vaca Mirandesa e Barrosã (com chifres em lira), galinha Preta
   Lusitânica e Pedrês.
+- **Cães, raposas e gatos:** lobos Castro Laboreiro, Serra da Estrela e Rafeiro do Alentejo (também mansos, zangados e
+  em cria); raposa cruzada, loura e prateada, e raposa-do-ártico azul; gatos tigrado prateado, creme, fumo, tartaruga,
+  ponta azul, lilás e chinchila.
+
+<img src="assets/img/variantes-lobos.webp" alt="Lobos e crias de várias raças" loading="lazy">
+
 - **Outros animais:** lobo ibérico, urso pardo, lince ibérico, lama malhada, golem de ferro musgoso, salmão prateado,
   baiacu azul e uma variante para quase todos os outros.
 - **Monstros:** afogado do lodo, guardião com espinhos de ametista, piglin escuro, traça de cobre, endermite de pedra

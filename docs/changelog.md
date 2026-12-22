@@ -30,7 +30,11 @@ O mundo é o mesmo.
 - **[Plantas gigantes](quinta.md#plantas-gigantes)** com texturas novas, desenhadas à mão, e rama por cima.
 - **[Ilha de chegada](hub.md#regras-da-ilha)**: a fome fica congelada, há escadas para sair do mar, e os telhados, a
   relva e a avenida já não têm falhas.
-<!-- POR COMPLETAR: o mar do hub, os ninhos e os tickets, cada um numa linha, quando estiverem juntos. -->
+- **[O mar do hub](hub.md#o-mar-à-volta)** até à fronteira, com barcos, rochedos, ilhéus e **sete segredos novos**.
+- **[Variantes](jogo.md#variantes-das-criaturas)** de lobos (Castro Laboreiro, Serra da Estrela, Rafeiro do Alentejo),
+  raposas e gatos.
+- A [Loja](loja.md) mostra o saldo certo acima de 32 767 Duststar.
+<!-- POR COMPLETAR: os ninhos e os tickets, cada um numa linha, quando estiverem juntos. -->
 
 ## 22 de dezembro de 2026
 
