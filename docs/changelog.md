@@ -44,6 +44,9 @@ O mundo é o mesmo.
   resolvidos.
 - **[Estruturas](estruturas.md)** pelo mundo: estátuas, monólitos, ruínas, acampamentos, oásis, cabanas de cogumelo,
   cemitérios, uma abadia com cripta e postos no End. Só em terreno novo.
+- **[Costa, flores e neve](natureza.md)**: conchas, castelos de areia e cocos na praia, flores silvestres, trevos e
+  grinaldas, figos-da-índia, neve que cobre lajes, cercas e plantas, e três animais novos: **pinguins**, **esquilos** e
+  **caranguejos do coco**.
 - **[Pesca com luta](quinta.md#pesca-com-luta)**: o peixe puxa e a linha pode partir. `/pesca` volta à do jogo.
 - **[Portadas de janela](decoracao.md#portadas-de-janela)** nas 13 madeiras, que abrem em grupo e com redstone.
 

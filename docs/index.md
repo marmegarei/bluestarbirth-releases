@@ -18,6 +18,7 @@ escolher nem texturas para descarregar à mão.
 | Saber onde apareço e como saio de lá | [A ilha de chegada](hub.md) |
 | Doze vilas novas, uma para cada bioma | [Vilas](vilas.md) |
 | Estátuas, ruínas, acampamentos, cemitérios e a abadia | [Estruturas](estruturas.md) |
+| Conchas, cocos, flores, neve, pinguins, esquilos e caranguejos | [Costa, flores e neve](natureza.md) |
 | Minérios novos, ferramentas, lanças e tesoura | [Estelite e Nebulite](minerios.md) |
 | Sopas, bolos e melancias | [Cozinha](cozinha.md) |
 | Vitrines, almofadas, jarros, caldeirões, prismas, corantes e portadas | [Decoração e utilidades](decoracao.md) |
