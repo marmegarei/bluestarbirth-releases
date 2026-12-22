@@ -42,7 +42,7 @@ portas e baús, nadar, trepar. A lanterna e o balde balançam. **Os outros jogad
 - **Mais itens com animação própria:** aparar com o escudo, abrir o mapa (e levantá-lo ao olhar para baixo), óculo,
   tesoura, isqueiro, trela, livros, foguetes (no chão e a planar), totem, e a cana de pesca a recolher a linha e a
   [lutar com o peixe](quinta.md#pesca-com-luta). Na besta a mão puxa a corda e o disparo dá coice. O **arco** segura-se como um
-  arqueiro, com o arco inteiro à vista, e a outra mão guarda o escudo ou a tocha enquanto puxas.
+  arqueiro, com o arco inteiro à vista, e endireita-se quando começas a puxar; a outra mão guarda o escudo ou a tocha enquanto puxas.
 - **Na mão, as coisas vivem:** a tocha deita chama e ilumina a mão, as fogueiras fumegam, as folhas caem (há partículas
   em mais de 50 itens). O repetidor, o comparador, a alavanca, a lâmpada, o alçapão, o sensor de sculk e outros **mudam de
   estado com um clique**. As plantas dobram-se pelo pé, e as pétalas, as flores silvestres e as folhas levam-se num

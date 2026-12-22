@@ -8,8 +8,7 @@ nav_order: 17
 O que mudou no servidor e no cliente, do mais recente para o mais antigo. As versões do cliente instalam-se sozinhas
 quando abres o jogo; as do servidor não pedem nada de ti.
 
-## Versão 0.6.7 (por sair)
-<!-- POR COMPLETAR: a data do lançamento no título, no lugar de "(por sair)". O cliente e o servidor saem juntos. -->
+## 23 de dezembro de 2026
 
 ### Cliente 0.6.7
 - **Andar e correr** com passada nova: braços e pernas dobram nos cotovelos e nos joelhos, e a cabeça fica quieta.
@@ -23,7 +22,7 @@ quando abres o jogo; as do servidor não pedem nada de ti.
   quadros e molduras que abanam e a opção de ver o próprio corpo (vem desligada). Ver [O teu jogo](jogo.md#primeira-pessoa).
 - **Barcos** das madeiras novas com a cor certa.
 - **Animações novas:** escudo, mapa, óculo, tesoura, isqueiro, trela, livros, foguetes, cana de pesca e totem; a besta e
-  o arco refeitos: o arco segura-se como um arqueiro.
+  o arco refeitos: o arco segura-se como um arqueiro e endireita-se quando começas a puxar.
 - **Itens encantados com um contorno de luz** (com a cor do prisma) e **moldes de ferraria com volume**. Ver
   [O teu jogo](jogo.md#itens-encantados-e-moldes).
 
