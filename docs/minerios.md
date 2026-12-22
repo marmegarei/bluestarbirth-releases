@@ -23,6 +23,8 @@ mais difíceis de encontrar.
 | Quanto | 4 tentativas por chunk | 1 tentativa em cada 3 chunks (muito rara) |
 | Picareta | de diamante ou melhor | de netherite ou melhor (a de Estelite **não** chega) |
 
+O [Guardião do Cometa](estrelas.md#o-guardião-do-cometa) também deixa um minério de Nebulite quando cai.
+
 ## Cinco aspetos por minério
 
 <img src="assets/img/minerios-variantes.webp" alt="Paredes de uma gruta com minérios de vários aspetos" loading="lazy">

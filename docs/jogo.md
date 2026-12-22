@@ -43,10 +43,19 @@ portas e baús, nadar, trepar. A lanterna e o balde balançam. **Os outros jogad
   tesoura, isqueiro, trela, livros, foguetes (no chão e a planar), totem, e a cana de pesca a recolher a linha e a
   [lutar com o peixe](quinta.md#pesca-com-luta). Na besta a mão puxa a corda e o disparo dá coice; o arco treme no fim do
   puxão.
+- **Na mão, as coisas vivem:** a tocha deita chama e ilumina a mão, as fogueiras fumegam, as folhas caem (há partículas
+  em mais de 50 itens). O repetidor, o comparador, a alavanca, a lâmpada, o alçapão, o sensor de sculk e outros **mudam de
+  estado com um clique**. As plantas dobram-se pelo pé, e as pétalas, as flores silvestres e as folhas levam-se num
+  **cesto**.
+- **Mais movimentos:** boiar na água, bater na roupa para apagar o fogo e rodar a chave das provas.
+- **Quadros e molduras abanam** quando passas encostado, quando uma porta bate ou quando alguma coisa rebenta ao pé.
+- **Ver o próprio corpo:** ao olhar para baixo vês o corpo e as pernas a mexer, como os outros os veem. Vem desligado:
+  liga-se em Opções > Primeira pessoa.
 - **Tecla I:** olhar para o item que tens na mão, dos dois lados.
 - **Acenar:** clica num jogador com as mãos vazias. Se ele acenar de volta, batem as mãos uma na outra.
 - **Desligar:** em **Opções > Primeira pessoa** ligas e desligas as mãos, o abanão da vista, as animações no corpo dos
-  jogadores, a comida que se gasta e o contorno dos itens encantados.
+  jogadores, a comida que se gasta, o contorno dos itens encantados,
+  os efeitos na mão, os quadros a abanar e o próprio corpo.
 
 ## Itens encantados e moldes
 

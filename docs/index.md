@@ -16,9 +16,12 @@ escolher nem texturas para descarregar à mão.
 |---|---|
 | Instalar e entrar no servidor | [Como entrar](comecar.md) |
 | Saber onde apareço e como saio de lá | [A ilha de chegada](hub.md) |
+| Vinte biomas novos | [Biomas](biomas.md) |
 | Doze vilas novas, uma para cada bioma | [Vilas](vilas.md) |
 | Estátuas, ruínas, acampamentos, cemitérios e a abadia | [Estruturas](estruturas.md) |
 | Conchas, cocos, flores, neve, pinguins, esquilos e caranguejos | [Costa, flores e neve](natureza.md) |
+| Árvores com muitas formas, baobás, palmeiras e termiteiros | [Árvores](arvores.md) |
+| Estrelas cadentes e o Guardião do Cometa | [Noite de estrelas](estrelas.md) |
 | Minérios novos, ferramentas, lanças e tesoura | [Estelite e Nebulite](minerios.md) |
 | Sopas, bolos e melancias | [Cozinha](cozinha.md) |
 | Vitrines, almofadas, jarros, caldeirões, prismas, corantes e portadas | [Decoração e utilidades](decoracao.md) |

@@ -18,6 +18,10 @@ quando abres o jogo; as do servidor não pedem nada de ti.
 - Partir blocos já não abana a vista.
 - Dos menus dos separadores (Diário, Loja...) voltas ao inventário com um botão ou com a tecla **E**.
 - **A comida gasta-se** na mão enquanto comes, e as bebidas descem. Desliga-se em Opções > Primeira pessoa.
+- **Na mão, as coisas vivem:** partículas e luz do que levas, blocos que mudam de estado com um clique (repetidor,
+  alavanca, lâmpada, alçapão...), flores e folhas num cesto, plantas que se dobram. E também boiar, apagar o fogo da roupa,
+  quadros e molduras que abanam e a opção de ver o próprio corpo (vem desligada). Ver [O teu jogo](jogo.md#primeira-pessoa).
+- **Barcos** das madeiras novas com a cor certa.
 - **Animações novas:** escudo, mapa, óculo, tesoura, isqueiro, trela, livros, foguetes, cana de pesca e totem; a besta e
   o arco refeitos.
 - **Itens encantados com um contorno de luz** (com a cor do prisma) e **moldes de ferraria com volume**. Ver
@@ -44,6 +48,11 @@ O mundo é o mesmo.
   resolvidos.
 - **[Estruturas](estruturas.md)** pelo mundo: estátuas, monólitos, ruínas, acampamentos, oásis, cabanas de cogumelo,
   cemitérios, uma abadia com cripta e postos no End. Só em terreno novo.
+- **[Vinte biomas novos](biomas.md)**, da floresta de bordo às fontes de enxofre. Só em terreno novo.
+- **[Árvores](arvores.md) com muitas formas** em 20 espécies, árvores novas (baobá com fruto, palmeira, nogueira,
+  azálea, sobreiro, pinheiro-manso), quatro madeiras novas, mudas que dão árvores grandes, termiteiros e troncos ocos.
+- **[Noite de estrelas](estrelas.md)**: em algumas noites cai uma estrela azul; segue a luz ou o fumo até à cratera e
+  apanha o Núcleo de Estrela. Nas crateras grandes dorme o **Guardião do Cometa**, que guarda Nebulite.
 - **[Costa, flores e neve](natureza.md)**: conchas, castelos de areia e cocos na praia, flores silvestres, trevos e
   grinaldas, figos-da-índia, neve que cobre lajes, cercas e plantas, e três animais novos: **pinguins**, **esquilos** e
   **caranguejos do coco**.
