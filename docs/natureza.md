@@ -5,7 +5,7 @@ nav_order: 3.7
 
 # Costa, flores e neve
 
-Mais vida na praia, nos prados, no deserto e na neve, e três animais novos. O que nasce com o mundo só aparece em
+Mais vida na praia, nos prados, nas ervas, no deserto e na neve, e três animais novos. O que nasce com o mundo só aparece em
 **terreno por explorar**; os animais aparecem em todo o lado.
 
 ## A costa
@@ -34,6 +34,14 @@ Mais vida na praia, nos prados, no deserto e na neve, e três animais novos. O q
 - **Grinaldas:** penduram-se na parede (até quatro no mesmo bloco) ou põem-se na cabeça, e deixam cair pétalas.
 - **Figo-da-índia:** cresce em cima dos catos e apanha-se à mão quando está maduro. Cru tem picos; cozinhado é boa
   comida.
+
+## Ervas e arbustos
+
+<img src="assets/img/ervas.webp" alt="Relva, arbustos e arbustos mortos com formas diferentes uns dos outros" loading="lazy">
+
+A relva baixa, a relva alta, o arbusto, a relva seca alta e o arbusto morto **já não são todos iguais**: cada um tem
+várias formas (dobrada pelo vento, com espigas, de folha larga, em dois tufos...). É só o aspeto: largam, crescem e
+nascem como sempre, e isto vale **também no terreno que já existe**. Cada planta mantém a sua forma.
 
 ## Neve
 

@@ -23,7 +23,7 @@ quando abres o jogo; as do servidor não pedem nada de ti.
   quadros e molduras que abanam e a opção de ver o próprio corpo (vem desligada). Ver [O teu jogo](jogo.md#primeira-pessoa).
 - **Barcos** das madeiras novas com a cor certa.
 - **Animações novas:** escudo, mapa, óculo, tesoura, isqueiro, trela, livros, foguetes, cana de pesca e totem; a besta e
-  o arco refeitos.
+  o arco refeitos: o arco segura-se como um arqueiro.
 - **Itens encantados com um contorno de luz** (com a cor do prisma) e **moldes de ferraria com volume**. Ver
   [O teu jogo](jogo.md#itens-encantados-e-moldes).
 
@@ -50,11 +50,11 @@ O mundo é o mesmo.
   cemitérios, uma abadia com cripta e postos no End. Só em terreno novo.
 - **[Vinte biomas novos](biomas.md)**, da floresta de bordo às fontes de enxofre. Só em terreno novo.
 - **[Árvores](arvores.md) com muitas formas** em 20 espécies, árvores novas (baobá com fruto, palmeira, nogueira,
-  azálea, sobreiro, pinheiro-manso), quatro madeiras novas, mudas que dão árvores grandes, termiteiros e troncos ocos.
+  azálea, sobreiro, pinheiro-manso, árvore seca com ramos finos), quatro madeiras novas, mudas que dão árvores grandes, termiteiros e troncos ocos.
 - **[Noite de estrelas](estrelas.md)**: em algumas noites cai uma estrela azul; segue a luz ou o fumo até à cratera e
   apanha o Núcleo de Estrela. Nas crateras grandes dorme o **Guardião do Cometa**, que guarda Nebulite.
 - **[Costa, flores e neve](natureza.md)**: conchas, castelos de areia e cocos na praia, flores silvestres, trevos e
-  grinaldas, figos-da-índia, neve que cobre lajes, cercas e plantas, e três animais novos: **pinguins**, **esquilos** e
+  grinaldas, figos-da-índia, relva e arbustos com várias formas (também no terreno que já existe), neve que cobre lajes, cercas e plantas, e três animais novos: **pinguins**, **esquilos** e
   **caranguejos do coco**.
 - **[Pesca com luta](quinta.md#pesca-com-luta)**: o peixe puxa e a linha pode partir. `/pesca` volta à do jogo.
 - **[Portadas de janela](decoracao.md#portadas-de-janela)** nas 13 madeiras, que abrem em grupo e com redstone.

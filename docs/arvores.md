@@ -8,8 +8,8 @@ nav_order: 3.8
 - **Cada árvore tem muitas formas:** são 20 espécies com mais de 240 formas, das pequenas às gigantes. Nascem onde já
   nasciam, com outra cara. **Só em terreno por explorar.**
 - **Árvores novas:** baobá (savanas, raro), palmeira (praias), nogueira (florestas, planícies e prados) e azálea, com
-  madeira própria e o conjunto completo (tábuas, escadas, lajes, portas, barcos...); e sobreiro, pinheiro-manso e árvore
-  seca, com madeiras do jogo.
+  madeira própria e o conjunto completo (tábuas, escadas, lajes, portas, barcos...); sobreiro e pinheiro-manso, com
+  madeiras do jogo; e a [árvore seca](#árvore-seca), com tronco próprio e ramos finos.
 - **Mudas:** uma muda dá uma árvore pequena ou média; **quatro juntas** dão uma grande, também no carvalho, na bétula, na
   acácia, na cerejeira, no choupo e na nogueira. O baobá precisa sempre de quatro. Uma muda só cresce se a árvore couber
   inteira: não corta o teu telhado.
@@ -24,6 +24,16 @@ nav_order: 3.8
 - Alguns baobás são **ocos**, com uma sala ou um poço de água lá dentro.
 - O **fruto** cresce por baixo das folhas, pendurado numa corda que se trepa. Quando fica castanho, colhe-se com o botão
   direito e come-se. Um fruto dá duas sementes, que se põem por baixo de folhas de baobá.
+
+## Árvore seca
+
+<img src="assets/img/arvore-seca.webp" alt="Árvores secas com ramos finos na diagonal" loading="lazy" width="420">
+
+Nos desertos e nas badlands. O tronco e a madeira são próprios (na bancada dão tábuas de carvalho-pálido), e os **ramos
+são finos**: seguem na diagonal e afinam até à ponta.
+
+- Cada ramo agarra-se ao bloco de onde sai: corta esse e caem os que dele saem.
+- Partidos dão **paus**; com uma **tesoura** ficas com o próprio ramo, que pões à mão na face onde clicas.
 
 ## Termiteiros
 
