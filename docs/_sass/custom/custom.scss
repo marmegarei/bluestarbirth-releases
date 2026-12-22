@@ -7,3 +7,12 @@ table.receita td:empty { background: #1e1e24; }
 .resultado { display: inline-block; vertical-align: middle; border: 2px solid #c9a227; padding: 0.4rem 0.8rem;
   background: #2a2a33; font-size: 0.9rem; }
 img.item { image-rendering: pixelated; width: 48px; height: 48px; vertical-align: middle; }
+
+// Fotografias: nunca mais largas do que a página.
+.main-content img:not(.item) { max-width: 100%; height: auto; border-radius: 4px; }
+
+// A seta e o resultado ficam ao lado da grelha (o tema mete cada tabela numa caixa à largura toda).
+.table-wrapper:has(table.receita) { display: inline-block; width: auto; max-width: 100%; margin: 0 0 1rem; vertical-align: middle;
+  box-shadow: none; }
+.table-wrapper table.receita { margin: 0; }
+.table-wrapper table.receita tr:last-child td { border-bottom: 2px solid #5c5c66; }

@@ -1,9 +1,12 @@
 ---
 title: O mundo
-nav_order: 11
+nav_order: 16
 ---
 
 # O mundo
+
+As montanhas, os vales e as costas são feitos pelo **ReTerraForged**, e o servidor mostra até **20 chunks** à tua volta.
+Quem chega de novo começa na [ilha de chegada](hub.md).
 
 ## Cópias de segurança
 

@@ -1,12 +1,62 @@
 ---
 title: Changelog
-nav_order: 12
+nav_order: 17
 ---
 
 # Changelog
 
 O que mudou no servidor e no cliente, do mais recente para o mais antigo. As versões do cliente instalam-se sozinhas
 quando abres o jogo; as do servidor não pedem nada de ti.
+
+## 22 de dezembro de 2026
+
+### Cliente 0.6.6
+- **Separadores no inventário**: [Diário, Missões](diario.md), Crachás, [Loja](loja.md) e Guarda-roupa.
+- **[Primeira pessoa](jogo.md#primeira-pessoa) com animações**, que os outros jogadores também veem. Tecla I para olhar para
+  o item, e acenar ao clicar num jogador de mãos vazias.
+- **Zoom** na tecla C, com a roda do rato.
+- Saltar responde mais depressa.
+
+### Servidor (versão nova)
+O mundo é o mesmo.
+
+- **[Ilha de chegada](hub.md)**: quem entra de novo, ou morre sem cama, aparece numa ilha com vila, vulcão e segredos. Sai-se
+  pelo Portão da Estrela.
+- **[Missões](diario.md#missões)** diárias e semanais (`/missoes`), com XP, Duststar e três crachás novos.
+- **[Duststar](diario.md#duststar)**, a moeda dos cosméticos, e **[Bluedust](minerios.md#bluedust)**, a moeda para trocas,
+  feita de Estelite.
+- **[Loja](loja.md)** com chapéus, peças das costas, gestos (tecla B) e skins para lobos, gatos e raposas.
+- **[Raposa companheira](companheiros.md#raposa-companheira)**: domestica-se com galinha ou coelho crus.
+- **[Alforge](companheiros.md#alforge)** também para gatos e raposas.
+- **[Armaduras](companheiros.md#armaduras-para-lobos-gatos-e-raposas)** para lobos, gatos e raposas, de couro a netherite, com
+  ornamentos e um suporte com 8 poses.
+- **[Gato ao ombro](companheiros.md#gato-ao-ombro)**.
+- **[Cavalos](companheiros.md#cavalos)** com baú, dois cavaleiros, ferraduras, mantas e os números deles à vista.
+- **[Bloco de náutilo](companheiros.md#bloco-de-náutilo)**, para levar um animal pequeno.
+- **[Cobre](cobre.md)**: ferramentas que envelhecem, balde, barómetro, chave, capacete de mineiro, eletroíman, raio numa
+  garrafa, funil com filtro, carris mais rápidos, sino, espanta-espíritos e fogueira contra phantoms.
+- **[Quatro corantes](decoracao.md#quatro-corantes-novos)**: âmbar, água-marinha, carmesim e índigo.
+- Fabricar muitas coisas de seguida e usar muitos carris pesa menos no servidor.
+
+## 20 de dezembro de 2026
+
+### Cliente 0.6.5.1
+- Os gatos dançam ao pé de um gira-discos a tocar, cada disco com o seu ritmo.
+- O prisma pinta o brilho dos encantamentos com a cor dele, também na armadura vestida.
+- A estrela do Bluestarbirth à volta do nome do servidor na lista de jogadores (Tab).
+
+### Servidor (versão nova)
+- **Mundo novo** com o ReTerraForged: montanhas, vales e costas mais naturais, e a bedrock lisa numa só camada.
+- O servidor mostra até 20 chunks à tua volta.
+- **Diário de coleções** (`/diario`): peixes, arqueologia, discos, moldes, flores, animais e monstros, e biomas. Os
+  bichos descobrem-se ao olhar para eles com a luneta.
+- **Alforge para lobos**: agacha-te com a mão vazia e abres o inventário do teu lobo, com 12 espaços, um item na boca
+  (uma tocha dá luz, uma espada dá mais dano) e as posturas agressivo, normal e pacífico.
+- **Corno de cabra**: faz brilhar os teus animais até 96 blocos durante 10 segundos.
+- **Isco de peixe**: atirado à água, a pesca ali fica mais rápida e melhor durante 3 minutos.
+- **Jarro grande** e **jarro largo**, com mais doses.
+- **Lã e tapetes malhados** em três padrões, que se trocam no tear.
+- **Vitrine** com vidro de cor.
 
 ## 15 de dezembro de 2026
 

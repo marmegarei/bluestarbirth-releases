@@ -1,6 +1,6 @@
 ---
 title: Estelite e Nebulite
-nav_order: 3
+nav_order: 4
 ---
 
 # Estelite e Nebulite
@@ -42,6 +42,15 @@ mesa.
 
 <div><table class="receita"><tr><td>Estelite</td><td>Estelite</td><td>Estelite</td></tr><tr><td>Estelite</td><td>Estelite</td><td>Estelite</td></tr><tr><td>Estelite</td><td>Estelite</td><td>Estelite</td></tr></table><span class="seta">→</span><span class="resultado">Bloco de Estelite</span></div>
 
+
+## Bluedust
+
+<img class="item" src="assets/img/bluedust.png" alt="">
+
+É a moeda para trocas entre jogadores. **1 Estelite** na mesa dá **9 Bluedust**, e 9 Bluedust voltam a dar 1 Estelite.
+
+O servidor nunca o dá: todo o Bluedust que existe foi minerado por alguém. É um item normal, por isso perde-se ao morrer.
+Não se troca por [Duststar](diario.md#duststar).
 
 ## Ferramentas e armas
 
