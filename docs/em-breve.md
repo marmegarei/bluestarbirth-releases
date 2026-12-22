@@ -1,6 +1,6 @@
 ---
 title: Em breve
-nav_order: 13
+nav_order: 18
 ---
 
 # Em breve
@@ -15,4 +15,4 @@ entrada no servidor. O cliente já recebe as receitas desde a 0.6.2; falta o ecr
 
 ## Crachás para mais coisas
 
-Por agora há crachás para os bosses e para o Herói da Vila V. Outros vêm quando houver mais conteúdo.
+Por agora há crachás para os bosses, para o Herói da Vila V e para as missões semanais. Outros vêm quando houver mais conteúdo.

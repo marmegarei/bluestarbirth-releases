@@ -6,7 +6,7 @@ nav_order: 1
 # Wiki do bluestarbirth
 
 O **bluestarbirth** é um servidor de Minecraft Java 26.4, semi-vanilla, com coisas novas: minérios e ferramentas,
-comida, decoração, plantas gigantes, campas, crachás e muito mais. Tudo isso vive no servidor. Tu só instalas uma vez
+comida, decoração, animais companheiros, cobre com novos usos, missões, crachás e muito mais. Tudo isso vive no servidor. Tu só instalas uma vez
 o **cliente bluestarbirth**, que recebe do servidor o aspeto de cada coisa nova quando entras. Não há mods para
 escolher nem texturas para descarregar à mão.
 
@@ -15,12 +15,17 @@ escolher nem texturas para descarregar à mão.
 | Quero | Página |
 |---|---|
 | Instalar e entrar no servidor | [Como entrar](comecar.md) |
+| Saber onde apareço e como saio de lá | [A ilha de chegada](hub.md) |
 | Minérios novos, ferramentas, lanças e tesoura | [Estelite e Nebulite](minerios.md) |
 | Sopas, bolos e melancias | [Cozinha](cozinha.md) |
-| Vitrines, almofadas, jarros, caldeirões e prismas | [Decoração e utilidades](decoracao.md) |
-| Plantas gigantes, ovelhas malhadas, sniffer e ninhos | [Quinta e animais](quinta.md) |
+| Vitrines, almofadas, jarros, caldeirões, prismas e corantes | [Decoração e utilidades](decoracao.md) |
+| Plantas gigantes, ovelhas malhadas, sniffer, ninhos e pesca | [Quinta e animais](quinta.md) |
+| Raposas, alforges, armaduras de animais e cavalos | [Companheiros e cavalos](companheiros.md) |
+| Ferramentas, carris e relâmpagos de cobre | [Cobre](cobre.md) |
 | Boneco de treino, lanças e Desmontar | [Combate](combate.md) |
 | O que acontece quando morres | [Morte e campa](campa.md) |
+| Diário de coleções, missões e Duststar | [Diário, missões e Duststar](diario.md) |
+| Chapéus, gestos e skins para animais | [Loja, gestos e skins](loja.md) |
 | Cargos, crachás e comandos | [Cargos, crachás e comandos](cargos.md) |
 | O que o cliente muda no jogo | [O teu jogo](jogo.md) |
 | Como o mundo é guardado | [O mundo](mundo.md) |
@@ -30,6 +35,6 @@ escolher nem texturas para descarregar à mão.
 ## Regras da casa
 
 - **Semi-vanilla:** o jogo continua a ser Minecraft; o que entra encaixa nele.
-- **Nada se compra** para ganhar vantagem, e **nada premeia estar AFK**: ninhos e achados raros só aparecem com
+- **Nada se compra** para ganhar vantagem (a loja só tem coisas de aspeto), e **nada premeia estar AFK**: ninhos e achados raros só aparecem com
   jogadores ativos por perto.
 - **O servidor decide tudo**; o cliente só mostra e atualiza-se sozinho.

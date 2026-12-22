@@ -1,6 +1,6 @@
 ---
 title: O teu jogo
-nav_order: 10
+nav_order: 15
 ---
 
 # O que o cliente muda no teu jogo
@@ -23,6 +23,28 @@ que é novo, e ele desenha-o. Por isso não há atrasos nem blocos fantasma a pa
   contas do servidor, por isso não há itens fantasma.
 - **Teclas de ação:** o servidor pode ter até 8 ações. Aparecem nos **Controlos** com o nome de cada uma e sem
   tecla: escolhes tu a tecla.
+- **Separadores no inventário:** à direita tens o [Diário, as Missões](diario.md), os Crachás, a [Loja](loja.md) e o
+  Guarda-roupa.
+
+## Primeira pessoa
+
+As tuas mãos mexem-se com o que fazes: golpes seguidos com a espada, um movimento para cada ferramenta, comer, beber, abrir
+portas e baús, nadar, trepar. A lanterna e o balde balançam. **Os outros jogadores também veem** as animações no teu corpo.
+
+- **Tecla I:** olhar para o item que tens na mão, dos dois lados.
+- **Acenar:** clica num jogador com as mãos vazias. Se ele acenar de volta, batem as mãos uma na outra.
+- **Desligar:** em **Opções > Primeira pessoa** ligas e desligas as mãos, o abanão da vista e as animações no corpo dos
+  jogadores.
+
+## Teclas novas
+
+| Tecla | O que faz |
+|---|---|
+| **C** | zoom; com a roda do rato aproximas mais ou menos |
+| **I** | olhar para o item na mão |
+| **B** | roda dos [gestos](loja.md#gestos) |
+
+Mudam-se todas nos **Controlos**. Saltar também responde mais depressa.
 
 ## Mods que já vêm incluídos
 
@@ -32,6 +54,7 @@ que é novo, e ele desenha-o. Por isso não há atrasos nem blocos fantasma a pa
 | Better Block Entities | baús, placas e afins mais leves |
 | AsyncParticles | partículas sem pesar no jogo |
 | Ixeris | teclado e rato tratados à parte, com menos engasgos |
+| Simple Zoom | o zoom na tecla C |
 | No Chat Reports | o chat não é assinado nem denunciável |
 | No Telemetry | o jogo não envia dados de utilização |
 | Chat Heads | a cabeça de cada jogador ao lado das mensagens |

@@ -1,6 +1,6 @@
 ---
 title: Cargos, crachás e comandos
-nav_order: 9
+nav_order: 14
 ---
 
 # Cargos, crachás e comandos
@@ -29,11 +29,16 @@ Os crachás aparecem a seguir ao cargo, ao lado do nome, no chat e no Tab (até 
 | ☠ **Matador do Wither** (épico) | derrotar o Wither |
 | ◉ **Caçador do Guardião Ancião** (raro) | derrotar um Elder Guardian |
 | ⚑ **Herói da Vila** (épico) | chegar ao Herói da Vila V |
+| ✦ **Mão na Massa** (comum) | recolher as missões semanais todas em 4 semanas |
+| ✧ **Incansável** (raro) | o mesmo em 12 semanas |
+| ✪ **Um Ano de Missões** (lendário) | o mesmo em 52 semanas |
 | ✦ **Fundador** (lendário) | dado pela equipa: esteve cá desde o início |
 | ⚒ **Testador** (raro) | dado pela equipa: ajudou a testar o servidor |
 | ❤ **Ajudante** (raro) | dado pela equipa: ajudou outros sem pedir nada em troca |
 | ▲ **Construtor** (épico) | dado pela equipa: uma construção que ficou na memória |
 | ☀ **Participante de evento** (comum) | dado pela equipa num evento |
+
+Vês os que tens e os que te faltam no separador dos **Crachás**, ao lado do inventário, ou com `/cracha`.
 
 Os dos bosses contam para quem deu o golpe final, ou para o último jogador que lhe bateu. Um crachá novo aparece logo
 ao lado do nome, se houver lugar.
@@ -51,6 +56,13 @@ quando já podes falar.
 | `/ping` | mostra o teu ping em milissegundos |
 | `/ping <jogador>` | mostra o ping de outro jogador |
 | `/bsb acoes` | lista as teclas de ação do servidor (quando houver) |
+| `/diario` | o [diário de coleções](diario.md) |
+| `/missoes` | as [missões](diario.md#missões) diárias e semanais |
+| `/duststar` | quanto [Duststar](diario.md#duststar) tens |
+| `/loja` | a [loja](loja.md) de cosméticos |
+| `/guarda-roupa` ou `/gestos` | o que vestes e os gestos da tua roda |
+| `/gesto <1 a 6>` | faz o [gesto](loja.md#gestos) desse lugar da roda |
+| `/cracha` | o menu dos crachás |
 | `/cracha lista` | os teus crachás |
 | `/cracha mostrar <crachá>` | mostra ou esconde esse crachá ao lado do nome |
 

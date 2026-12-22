@@ -1,6 +1,6 @@
 ---
 title: Quinta e animais
-nav_order: 6
+nav_order: 7
 ---
 
 # Quinta e animais
@@ -39,6 +39,13 @@ Também se fazem na mesa (vêm sem rama; o pó de osso põe-na):
 <div><table class="receita"><tr><td>Lã Malhada</td><td>Lã Malhada</td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table><span class="seta">→</span><span class="resultado">3 Tapetes Malhados</span></div>
 
 
+### Três padrões de malhas
+
+<img class="item" src="assets/img/spots_banner_pattern.png" alt="">
+
+A ovelha dá sempre a lã malhada normal. No **tear** podes mudá-la para **Jacob** ou **Tricolor**, e voltar atrás: põe a lã, um
+corante (gasta-se, a cor da lã não muda) e o **Padrão de Estandarte de Malhas**, que se faz com papel e uma lã malhada.
+
 ## Cabras
 
 Cada cabra adulta dá um balde de leite e depois fica **2 minutos** sem dar outro (a quem quer que seja). A cabra
@@ -47,6 +54,15 @@ avisa quanto falta. As vacas não mudam.
 ## Cães
 
 Os lobos domesticados também comem **batata cozida, bagas doces, maçã, cenoura e cenoura dourada**, além da carne.
+
+O alforge, as armaduras e a raposa companheira estão em [Companheiros e cavalos](companheiros.md).
+
+## Isco de peixe
+
+<img class="item" src="assets/img/chum.png" alt="">
+
+**Bacalhau ou salmão cru + farinha de ossos + carne podre** na mesa dá 4. Atira-o à água: durante **3 minutos**, a pesca até 4
+blocos dali fica mais rápida e com mais sorte.
 
 ## Sniffer
 
@@ -65,7 +81,7 @@ minutos, a 16 blocos); ficar parado ao lado não dá nada.
 
 ## Ninhos
 
-Nos mundos novos há **ninhos** pequenos em cima das folhas das árvores das florestas, taigas, selvas e savanas.
+Em terreno novo há, de vez em quando, **ninhos** pequenos em cima das folhas das árvores das florestas, taigas, selvas e savanas.
 
 - Uma vez por dia de jogo, se andares por perto (16 blocos), o ninho pode encher com uma coisa pequena: sementes,
   uma pena, um ovo, uma pepita de ferro ou, raramente, uma **pepita de ouro**.
