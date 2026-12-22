@@ -36,11 +36,26 @@ portas e baús, nadar, trepar. A lanterna e o balde balançam. **Os outros jogad
 - **Gestos** da [roda (tecla B)](loja.md#gestos) com cotovelos e joelhos, que também vês dos teus olhos, e que passam de um
   para outro sem saltos.
 - **Partir blocos** já não abana a vista: o abanão fica só nos golpes de combate.
-<!-- POR COMPLETAR (0.6.7): a comida e a bebida a desaparecerem da mão ao consumir, e as animações que faltam, quando estiverem juntas. -->
+- **A comida gasta-se:** enquanto comes, o item perde dentadas ao ritmo da mastigação; enquanto bebes, o que está dentro
+  da garrafa, do balde ou da tigela desce. Vale para tudo, também para as [sopas](cozinha.md) e o balde de cobre, na tua
+  mão e na dos outros.
+- **Mais itens com animação própria:** aparar com o escudo, abrir o mapa (e levantá-lo ao olhar para baixo), óculo,
+  tesoura, isqueiro, trela, livros, foguetes (no chão e a planar), totem, e a cana de pesca a recolher a linha e a
+  [lutar com o peixe](quinta.md#pesca-com-luta). Na besta a mão puxa a corda e o disparo dá coice; o arco treme no fim do
+  puxão.
 - **Tecla I:** olhar para o item que tens na mão, dos dois lados.
 - **Acenar:** clica num jogador com as mãos vazias. Se ele acenar de volta, batem as mãos uma na outra.
-- **Desligar:** em **Opções > Primeira pessoa** ligas e desligas as mãos, o abanão da vista e as animações no corpo dos
-  jogadores.
+- **Desligar:** em **Opções > Primeira pessoa** ligas e desligas as mãos, o abanão da vista, as animações no corpo dos
+  jogadores, a comida que se gasta e o contorno dos itens encantados.
+
+## Itens encantados e moldes
+
+<img src="assets/img/contorno-encantados.webp" alt="Espada, picareta, tridente, machado e arco encantados com um contorno de luz" loading="lazy">
+
+- As ferramentas, armas e armaduras encantadas têm uma **linha de luz à volta**, na mão, no chão e nas molduras. A cor
+  segue o [prisma](decoracao.md#prismas) da peça. Em **Opções > Primeira pessoa** escolhes desligado, só nos teus ou nos de
+  todos, a cor e a largura.
+- Os **moldes de ferraria** têm volume na mão, no chão e nas molduras (no inventário ficam como no jogo).
 
 ## Teclas novas
 

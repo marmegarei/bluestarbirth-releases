@@ -122,3 +122,17 @@ Há lã, tapetes, betão, terracota, vidro, velas, camas, caixas de shulker, sac
 
 Não pintam ovelhas, letreiros, armadura de couro, estandartes nem almofadas. A torchflower e a pitcher plant deixaram de dar
 laranja e ciano.
+
+## Portadas de janela
+
+Portadas de madeira para pôr ao lado das janelas, nas 13 madeiras do jogo.
+
+<div><table class="receita"><tr><td>Laje de madeira</td><td>Laje de madeira</td><td></td></tr><tr><td>Laje de madeira</td><td>Laje de madeira</td><td></td></tr><tr><td>Laje de madeira</td><td>Laje de madeira</td><td></td></tr></table><span class="seta">→</span><span class="resultado">2 Portadas dessa madeira</span></div>
+
+
+- **Abrir:** cada clique roda a portada: fechada, meia aberta, toda aberta e encostada à parede. Se não houver espaço ao
+  lado (um bloco no caminho), fica na meia; plantas, tochas, cercas, vidro e grades não contam.
+- **Ao pôr:** clicar numa parede encosta-a a ela; agachado fica do teu lado.
+- **Em grupo:** as portadas da mesma coluna, e o par lado a lado, abrem e fecham juntas (até 64), mesmo de madeiras
+  diferentes.
+- **Redstone** abre-as; sem sinal fecham. Um comparador lê se estão fechadas, meias ou abertas.

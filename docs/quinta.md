@@ -59,6 +59,22 @@ Os lobos domesticados também comem **batata cozida, bagas doces, maçã, cenour
 
 O alforge, as armaduras e a raposa companheira estão em [Companheiros e cavalos](companheiros.md).
 
+## Pesca com luta
+
+O peixe já não sai logo da água: luta.
+
+1. Enquanto esperas, a sombra do peixe aproxima-se da boia.
+2. Quando morde, clica para o prender.
+3. **Segura o botão** para recolher a linha. O peixe alterna entre puxar e descansar: se recolheres enquanto ele puxa,
+   a linha estica e pode **partir**.
+4. **Larga** para aliviar, mas enquanto ele puxa ganha terreno. Com a linha frouxa mais de 2,5 segundos, solta-se.
+
+Uma luta nunca passa dos 30 segundos, e se a linha nunca chegou ao vermelho ganhas um pouco mais de experiência. O que
+apanhas é o da pesca do jogo: a luta só decide se o apanhas. A cana dobra com a força do peixe e a linha tem peso e boia
+na água.
+
+**`/pesca`** troca, só para ti, entre a pesca com luta e a do jogo.
+
 ## Isco de peixe
 
 <img class="item" src="assets/img/chum.png" alt="">
@@ -89,8 +105,6 @@ Em terreno novo há, de vez em quando, **ninhos** pequenos em cima das folhas da
   uma pena, um ovo, uma pepita de ferro ou, raramente, uma **pepita de ouro**.
 - Clique direito tira o que lá estiver.
 - Partido, larga o ninho e o que tinha, e podes pô-lo noutro sítio. Não há receita.
-
-<!-- POR COMPLETAR (0.6.7): o que mudou nos ninhos, quando a conversa dos ninhos avisar que está junto. -->
 
 ## Pequenas regras
 

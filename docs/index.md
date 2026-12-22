@@ -17,10 +17,11 @@ escolher nem texturas para descarregar à mão.
 | Instalar e entrar no servidor | [Como entrar](comecar.md) |
 | Saber onde apareço e como saio de lá | [A ilha de chegada](hub.md) |
 | Doze vilas novas, uma para cada bioma | [Vilas](vilas.md) |
+| Estátuas, ruínas, acampamentos, cemitérios e a abadia | [Estruturas](estruturas.md) |
 | Minérios novos, ferramentas, lanças e tesoura | [Estelite e Nebulite](minerios.md) |
 | Sopas, bolos e melancias | [Cozinha](cozinha.md) |
-| Vitrines, almofadas, jarros, caldeirões, prismas e corantes | [Decoração e utilidades](decoracao.md) |
-| Plantas gigantes, ovelhas malhadas, sniffer, ninhos e pesca | [Quinta e animais](quinta.md) |
+| Vitrines, almofadas, jarros, caldeirões, prismas, corantes e portadas | [Decoração e utilidades](decoracao.md) |
+| Plantas gigantes, ovelhas malhadas, sniffer, ninhos e pesca com luta | [Quinta e animais](quinta.md) |
 | Raposas, alforges, armaduras de animais e cavalos | [Companheiros e cavalos](companheiros.md) |
 | Ferramentas, carris e relâmpagos de cobre | [Cobre](cobre.md) |
 | Boneco de treino, lanças e Desmontar | [Combate](combate.md) |

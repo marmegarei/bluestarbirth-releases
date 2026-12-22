@@ -17,7 +17,11 @@ quando abres o jogo; as do servidor não pedem nada de ti.
 - **Gestos** com cotovelos e joelhos, que vês dos teus olhos, sem saltos de um para outro.
 - Partir blocos já não abana a vista.
 - Dos menus dos separadores (Diário, Loja...) voltas ao inventário com um botão ou com a tecla **E**.
-<!-- POR COMPLETAR: a comida e a bebida a desaparecerem ao consumir e as animações que faltam. -->
+- **A comida gasta-se** na mão enquanto comes, e as bebidas descem. Desliga-se em Opções > Primeira pessoa.
+- **Animações novas:** escudo, mapa, óculo, tesoura, isqueiro, trela, livros, foguetes, cana de pesca e totem; a besta e
+  o arco refeitos.
+- **Itens encantados com um contorno de luz** (com a cor do prisma) e **moldes de ferraria com volume**. Ver
+  [O teu jogo](jogo.md#itens-encantados-e-moldes).
 
 ### Servidor (versão nova)
 O mundo é o mesmo.
@@ -38,7 +42,10 @@ O mundo é o mesmo.
   moeda.
 - **[Reports](cargos.md#reports)**: `/report` para mandares à equipa sugestões, bugs e queixas, com aviso quando ficam
   resolvidos.
-<!-- POR COMPLETAR: os ninhos, numa linha, quando estiverem juntos. -->
+- **[Estruturas](estruturas.md)** pelo mundo: estátuas, monólitos, ruínas, acampamentos, oásis, cabanas de cogumelo,
+  cemitérios, uma abadia com cripta e postos no End. Só em terreno novo.
+- **[Pesca com luta](quinta.md#pesca-com-luta)**: o peixe puxa e a linha pode partir. `/pesca` volta à do jogo.
+- **[Portadas de janela](decoracao.md#portadas-de-janela)** nas 13 madeiras, que abrem em grupo e com redstone.
 
 ## 22 de dezembro de 2026
 
