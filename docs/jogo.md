@@ -24,13 +24,19 @@ que é novo, e ele desenha-o. Por isso não há atrasos nem blocos fantasma a pa
 - **Teclas de ação:** o servidor pode ter até 8 ações. Aparecem nos **Controlos** com o nome de cada uma e sem
   tecla: escolhes tu a tecla.
 - **Separadores no inventário:** à direita tens o [Diário, as Missões](diario.md), os Crachás, a [Loja](loja.md) e o
-  Guarda-roupa.
+  Guarda-roupa. Para voltar ao inventário, carrega no botão do inventário ou na tecla do inventário (**E**).
 
 ## Primeira pessoa
 
 As tuas mãos mexem-se com o que fazes: golpes seguidos com a espada, um movimento para cada ferramenta, comer, beber, abrir
 portas e baús, nadar, trepar. A lanterna e o balde balançam. **Os outros jogadores também veem** as animações no teu corpo.
 
+- **Andar e correr** com passada própria: os braços e as pernas **dobram nos cotovelos e nos joelhos**, as mãos balançam
+  com os passos e a cabeça fica quase quieta, sem saltinhos.
+- **Gestos** da [roda (tecla B)](loja.md#gestos) com cotovelos e joelhos, que também vês dos teus olhos, e que passam de um
+  para outro sem saltos.
+- **Partir blocos** já não abana a vista: o abanão fica só nos golpes de combate.
+<!-- POR COMPLETAR (0.6.7): a comida e a bebida a desaparecerem da mão ao consumir, e as animações que faltam, quando estiverem juntas. -->
 - **Tecla I:** olhar para o item que tens na mão, dos dois lados.
 - **Acenar:** clica num jogador com as mãos vazias. Se ele acenar de volta, batem as mãos uma na outra.
 - **Desligar:** em **Opções > Primeira pessoa** ligas e desligas as mãos, o abanão da vista e as animações no corpo dos

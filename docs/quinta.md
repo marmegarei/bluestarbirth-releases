@@ -7,7 +7,9 @@ nav_order: 7
 
 ## Plantas gigantes
 
-Cenouras, batatas e beterrabas podem crescer num **bloco gigante**.
+<img src="assets/img/gigantes-campo.webp" alt="Beterraba, batata e cenoura gigantes num campo" loading="lazy">
+
+Cenouras, batatas e beterrabas podem crescer num **bloco gigante**, com a rama por cima.
 
 **Como:**
 1. Planta um quadrado de **3×3** da mesma cultura.
@@ -87,6 +89,8 @@ Em terreno novo há, de vez em quando, **ninhos** pequenos em cima das folhas da
   uma pena, um ovo, uma pepita de ferro ou, raramente, uma **pepita de ouro**.
 - Clique direito tira o que lá estiver.
 - Partido, larga o ninho e o que tinha, e podes pô-lo noutro sítio. Não há receita.
+
+<!-- POR COMPLETAR (0.6.7): o que mudou nos ninhos, quando a conversa dos ninhos avisar que está junto. -->
 
 ## Pequenas regras
 

@@ -16,6 +16,7 @@ escolher nem texturas para descarregar à mão.
 |---|---|
 | Instalar e entrar no servidor | [Como entrar](comecar.md) |
 | Saber onde apareço e como saio de lá | [A ilha de chegada](hub.md) |
+| Doze vilas novas, uma para cada bioma | [Vilas](vilas.md) |
 | Minérios novos, ferramentas, lanças e tesoura | [Estelite e Nebulite](minerios.md) |
 | Sopas, bolos e melancias | [Cozinha](cozinha.md) |
 | Vitrines, almofadas, jarros, caldeirões, prismas e corantes | [Decoração e utilidades](decoracao.md) |

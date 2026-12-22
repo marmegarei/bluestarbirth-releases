@@ -8,6 +8,30 @@ nav_order: 17
 O que mudou no servidor e no cliente, do mais recente para o mais antigo. As versões do cliente instalam-se sozinhas
 quando abres o jogo; as do servidor não pedem nada de ti.
 
+## Versão 0.6.7 (por sair)
+<!-- POR COMPLETAR: a data do lançamento no título, no lugar de "(por sair)". O cliente e o servidor saem juntos. -->
+
+### Cliente 0.6.7
+- **Andar e correr** com passada nova: braços e pernas dobram nos cotovelos e nos joelhos, e a cabeça fica quieta.
+  Os outros jogadores também o veem. Ver [Primeira pessoa](jogo.md#primeira-pessoa).
+- **Gestos** com cotovelos e joelhos, que vês dos teus olhos, sem saltos de um para outro.
+- Partir blocos já não abana a vista.
+- Dos menus dos separadores (Diário, Loja...) voltas ao inventário com um botão ou com a tecla **E**.
+<!-- POR COMPLETAR: a comida e a bebida a desaparecerem ao consumir e as animações que faltam. -->
+
+### Servidor (versão nova)
+O mundo é o mesmo.
+
+- **[Doze vilas novas](vilas.md)**, uma para cada bioma, cada uma com uma construção única: moinho, oásis,
+  embondeiro, lago gelado, serração, torre do sino em xisto, pagode, torre do alquimista, árvore-mãe, cogumelo-mãe,
+  cortiço gigante e poço da mina. Só em terreno novo.
+- **[Cinco aspetos por minério](minerios.md#cinco-aspetos-por-minério)**: as paredes das grutas já não repetem o mesmo
+  padrão.
+- **[Plantas gigantes](quinta.md#plantas-gigantes)** com texturas novas, desenhadas à mão, e rama por cima.
+- **[Ilha de chegada](hub.md#regras-da-ilha)**: a fome fica congelada, há escadas para sair do mar, e os telhados, a
+  relva e a avenida já não têm falhas.
+<!-- POR COMPLETAR: o mar do hub, os ninhos e os tickets, cada um numa linha, quando estiverem juntos. -->
+
 ## 22 de dezembro de 2026
 
 ### Cliente 0.6.6

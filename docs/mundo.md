@@ -15,7 +15,7 @@ algo correr mal, o mundo volta à cópia do dia.
 
 ## Terreno novo
 
-Coisas que nascem no mundo (como os [minérios novos](minerios.md)) só aparecem em chunks ainda não explorados. O que
+Coisas que nascem no mundo (como os [minérios novos](minerios.md) e as [vilas novas](vilas.md)) só aparecem em chunks ainda não explorados. O que
 já foi gerado não muda.
 
 ## Quando sai um mod do servidor

@@ -33,5 +33,8 @@ para o mundo normal.
 ## Regras da ilha
 
 - É **sempre de dia** e nunca chove.
+- A **fome fica congelada**: nada do que fazes na ilha te cansa, e sais com a comida com que entraste.
+- Se caíres ao mar, há **escadas** no muro do cais e nos pontões, e uma escadaria que sai da água ao fundo da avenida.
+<!-- POR COMPLETAR (0.6.7): o mar à volta da ilha (corais, vida marinha), quando estiver junto. -->
 - Ninguém se magoa, nem com quedas nem com outros jogadores.
 - Não se parte nem se põe nada. Podes abrir portas, comer e ler os livros das estantes.

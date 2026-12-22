@@ -23,6 +23,14 @@ mais difíceis de encontrar.
 | Quanto | 4 tentativas por chunk | 1 tentativa em cada 3 chunks (muito rara) |
 | Picareta | de diamante ou melhor | de netherite ou melhor (a de Estelite **não** chega) |
 
+## Cinco aspetos por minério
+
+<img src="assets/img/minerios-variantes.webp" alt="Paredes de uma gruta com minérios de vários aspetos" loading="lazy">
+
+Cada minério no mundo pode ter **cinco desenhos diferentes**, escolhidos pelo sítio onde está: as paredes das grutas
+deixam de ter o mesmo padrão repetido. Vale para os minérios do jogo (na pedra, na ardósia e no Nether) e para a
+Estelite e a Nebulite. O que largam e o item no inventário ficam iguais.
+
 ## Do minério ao lingote
 
 <img class="item" src="assets/img/raw_estelite.png" alt="Estelite em bruto"> <img class="item" src="assets/img/raw_nebulite.png" alt="Nebulite em bruto">
