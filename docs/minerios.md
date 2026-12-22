@@ -55,9 +55,19 @@ mesa.
 
 <img class="item" src="assets/img/bluedust.png" alt="">
 
-É a moeda para trocas entre jogadores. **1 Estelite** na mesa dá **9 Bluedust**, e 9 Bluedust voltam a dar 1 Estelite.
+É a moeda para trocas entre jogadores. Ganha-se de duas maneiras, as duas a minerar:
 
-O servidor nunca o dá: todo o Bluedust que existe foi minerado por alguém. É um item normal, por isso perde-se ao morrer.
+- **Da Estelite:** 1 Estelite na mesa dá **9 Bluedust**, e 9 Bluedust voltam a dar 1 Estelite, sem ganho nem perda.
+- **Do minério de Bluedust:** nasce só nas **montanhas**, tão comum como a esmeralda, e só em terreno novo. Parte-se com
+  picareta de **ferro ou melhor** e dá **1 Bluedust em bruto** (a Fortuna multiplica).
+
+<img src="assets/img/bluedust-minerio.webp" alt="Minério de Bluedust na pedra e na ardósia, ao lado da esmeralda e do diamante" loading="lazy">
+
+O Bluedust em bruto não tem receita: leva-o ao **Cambista**, uma personagem de manto azul. Um clique nele troca todo o
+Bluedust em bruto que trazes por **9 Bluedust cada** (o que não couber na mala cai aos teus pés). Também há Cambista na
+[ilha de chegada](hub.md), se a equipa lá o puser. Ninguém o mata nem o empurra.
+
+O servidor não dá Bluedust de mais lado nenhum (missões, monstros, aldeões): todo o que existe foi minerado por alguém. É um item normal, por isso perde-se ao morrer.
 Não se troca por [Duststar](diario.md#duststar).
 
 ## Ferramentas e armas

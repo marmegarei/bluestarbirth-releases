@@ -34,7 +34,11 @@ O mundo é o mesmo.
 - **[Variantes](jogo.md#variantes-das-criaturas)** de lobos (Castro Laboreiro, Serra da Estrela, Rafeiro do Alentejo),
   raposas e gatos.
 - A [Loja](loja.md) mostra o saldo certo acima de 32 767 Duststar.
-<!-- POR COMPLETAR: os ninhos e os tickets, cada um numa linha, quando estiverem juntos. -->
+- **[Minério de Bluedust](minerios.md#bluedust)** nas montanhas, e o **Cambista**, que troca o Bluedust em bruto pela
+  moeda.
+- **[Reports](cargos.md#reports)**: `/report` para mandares à equipa sugestões, bugs e queixas, com aviso quando ficam
+  resolvidos.
+<!-- POR COMPLETAR: os ninhos, numa linha, quando estiverem juntos. -->
 
 ## 22 de dezembro de 2026
 
