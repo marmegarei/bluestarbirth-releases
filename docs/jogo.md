@@ -24,17 +24,47 @@ que é novo, e ele desenha-o. Por isso não há atrasos nem blocos fantasma a pa
 - **Teclas de ação:** o servidor pode ter até 8 ações. Aparecem nos **Controlos** com o nome de cada uma e sem
   tecla: escolhes tu a tecla.
 - **Separadores no inventário:** à direita tens o [Diário, as Missões](diario.md), os Crachás, a [Loja](loja.md) e o
-  Guarda-roupa.
+  Guarda-roupa. Para voltar ao inventário, carrega no botão do inventário ou na tecla do inventário (**E**).
 
 ## Primeira pessoa
 
 As tuas mãos mexem-se com o que fazes: golpes seguidos com a espada, um movimento para cada ferramenta, comer, beber, abrir
 portas e baús, nadar, trepar. A lanterna e o balde balançam. **Os outros jogadores também veem** as animações no teu corpo.
 
+- **Andar e correr** com passada própria: os braços e as pernas **dobram nos cotovelos e nos joelhos**, as mãos balançam
+  com os passos e a cabeça fica quase quieta, sem saltinhos.
+- **Gestos** da [roda (tecla B)](loja.md#gestos) com cotovelos e joelhos, que também vês dos teus olhos, e que passam de um
+  para outro sem saltos.
+- **Partir blocos** já não abana a vista: o abanão fica só nos golpes de combate.
+- **A comida gasta-se:** enquanto comes, o item perde dentadas ao ritmo da mastigação; enquanto bebes, o que está dentro
+  da garrafa, do balde ou da tigela desce. Vale para tudo, também para as [sopas](cozinha.md) e o balde de cobre, na tua
+  mão e na dos outros.
+- **Mais itens com animação própria:** aparar com o escudo, abrir o mapa (e levantá-lo ao olhar para baixo), óculo,
+  tesoura, isqueiro, trela, livros, foguetes (no chão e a planar), totem, e a cana de pesca a recolher a linha e a
+  [lutar com o peixe](quinta.md#pesca-com-luta). Na besta a mão puxa a corda e o disparo dá coice. O **arco** segura-se como um
+  arqueiro, com o arco inteiro à vista, e endireita-se quando começas a puxar; a outra mão guarda o escudo ou a tocha enquanto puxas.
+- **Na mão, as coisas vivem:** a tocha deita chama e ilumina a mão, as fogueiras fumegam, as folhas caem (há partículas
+  em mais de 50 itens). O repetidor, o comparador, a alavanca, a lâmpada, o alçapão, o sensor de sculk e outros **mudam de
+  estado com um clique**. As plantas dobram-se pelo pé, e as pétalas, as flores silvestres e as folhas levam-se num
+  **cesto**.
+- **Mais movimentos:** boiar na água, bater na roupa para apagar o fogo e rodar a chave das provas.
+- **Quadros e molduras abanam** quando passas encostado, quando uma porta bate ou quando alguma coisa rebenta ao pé.
+- **Ver o próprio corpo:** ao olhar para baixo vês o corpo e as pernas a mexer, como os outros os veem. Vem desligado:
+  liga-se em Opções > Primeira pessoa.
 - **Tecla I:** olhar para o item que tens na mão, dos dois lados.
 - **Acenar:** clica num jogador com as mãos vazias. Se ele acenar de volta, batem as mãos uma na outra.
-- **Desligar:** em **Opções > Primeira pessoa** ligas e desligas as mãos, o abanão da vista e as animações no corpo dos
-  jogadores.
+- **Desligar:** em **Opções > Primeira pessoa** ligas e desligas as mãos, o abanão da vista, as animações no corpo dos
+  jogadores, a comida que se gasta, o contorno dos itens encantados,
+  os efeitos na mão, os quadros a abanar e o próprio corpo.
+
+## Itens encantados e moldes
+
+<img src="assets/img/contorno-encantados.webp" alt="Espada, picareta, tridente, machado e arco encantados com um contorno de luz" loading="lazy">
+
+- As ferramentas, armas e armaduras encantadas têm uma **linha de luz à volta**, na mão, no chão e nas molduras. A cor
+  segue o [prisma](decoracao.md#prismas) da peça. Em **Opções > Primeira pessoa** escolhes desligado, só nos teus ou nos de
+  todos, a cor e a largura.
+- Os **moldes de ferraria** têm volume na mão, no chão e nas molduras (no inventário ficam como no jogo).
 
 ## Teclas novas
 
@@ -71,6 +101,12 @@ adultos. As variantes vêm com as texturas do servidor; sem o Entity Texture Fea
 
 - **Raças portuguesas:** porco Bísaro e Alentejano, vaca Mirandesa e Barrosã (com chifres em lira), galinha Preta
   Lusitânica e Pedrês.
+- **Cães, raposas e gatos:** lobos Castro Laboreiro, Serra da Estrela e Rafeiro do Alentejo (também mansos, zangados e
+  em cria); raposa cruzada, loura e prateada, e raposa-do-ártico azul; gatos tigrado prateado, creme, fumo, tartaruga,
+  ponta azul, lilás e chinchila.
+
+<img src="assets/img/variantes-lobos.webp" alt="Lobos e crias de várias raças" loading="lazy">
+
 - **Outros animais:** lobo ibérico, urso pardo, lince ibérico, lama malhada, golem de ferro musgoso, salmão prateado,
   baiacu azul e uma variante para quase todos os outros.
 - **Monstros:** afogado do lodo, guardião com espinhos de ametista, piglin escuro, traça de cobre, endermite de pedra

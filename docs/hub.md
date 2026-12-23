@@ -30,8 +30,19 @@ para o mundo normal.
 - **Sete estrelas** em vitrines: juntá-las todas dá outra conquista.
 - **Nove folhas do diário do Navegador**, em estantes. Cada uma dá a pista da seguinte.
 
+## O mar à volta
+
+<img src="assets/img/hub-mar.webp" alt="O mar do hub com rochedos, um ilhéu com palmeira e barcos" loading="lazy">
+
+O mar vai até à fronteira, a uns 400 blocos do meio da ilha. Há **caravelas e barcos** a partir, com espuma atrás,
+**rochedos**, um arco de pedra, bancos de areia com palmeiras, um atol, um ilhéu de colunas de basalto, um vulcãozinho e,
+no fundo, recifes, prados de algas, ossadas de baleia e um naufrágio. Lá fora escondem-se **mais sete segredos**: uns
+chegam-se a nado, outros a mergulhar.
+
 ## Regras da ilha
 
 - É **sempre de dia** e nunca chove.
+- A **fome fica congelada**: nada do que fazes na ilha te cansa, e sais com a comida com que entraste.
+- Se caíres ao mar, há **escadas** no muro do cais e nos pontões, e uma escadaria que sai da água ao fundo da avenida.
 - Ninguém se magoa, nem com quedas nem com outros jogadores.
 - Não se parte nem se põe nada. Podes abrir portas, comer e ler os livros das estantes.

@@ -23,6 +23,16 @@ mais difíceis de encontrar.
 | Quanto | 4 tentativas por chunk | 1 tentativa em cada 3 chunks (muito rara) |
 | Picareta | de diamante ou melhor | de netherite ou melhor (a de Estelite **não** chega) |
 
+O [Guardião do Cometa](estrelas.md#o-guardião-do-cometa) também deixa um minério de Nebulite quando cai.
+
+## Cinco aspetos por minério
+
+<img src="assets/img/minerios-variantes.webp" alt="Paredes de uma gruta com minérios de vários aspetos" loading="lazy">
+
+Cada minério no mundo pode ter **cinco desenhos diferentes**, escolhidos pelo sítio onde está: as paredes das grutas
+deixam de ter o mesmo padrão repetido. Vale para os minérios do jogo (na pedra, na ardósia e no Nether) e para a
+Estelite e a Nebulite. O que largam e o item no inventário ficam iguais.
+
 ## Do minério ao lingote
 
 <img class="item" src="assets/img/raw_estelite.png" alt="Estelite em bruto"> <img class="item" src="assets/img/raw_nebulite.png" alt="Nebulite em bruto">
@@ -47,9 +57,19 @@ mesa.
 
 <img class="item" src="assets/img/bluedust.png" alt="">
 
-É a moeda para trocas entre jogadores. **1 Estelite** na mesa dá **9 Bluedust**, e 9 Bluedust voltam a dar 1 Estelite.
+É a moeda para trocas entre jogadores. Ganha-se de duas maneiras, as duas a minerar:
 
-O servidor nunca o dá: todo o Bluedust que existe foi minerado por alguém. É um item normal, por isso perde-se ao morrer.
+- **Da Estelite:** 1 Estelite na mesa dá **9 Bluedust**, e 9 Bluedust voltam a dar 1 Estelite, sem ganho nem perda.
+- **Do minério de Bluedust:** nasce só nas **montanhas**, tão comum como a esmeralda, e só em terreno novo. Parte-se com
+  picareta de **ferro ou melhor** e dá **1 Bluedust em bruto** (a Fortuna multiplica).
+
+<img src="assets/img/bluedust-minerio.webp" alt="Minério de Bluedust na pedra e na ardósia, ao lado da esmeralda e do diamante" loading="lazy">
+
+O Bluedust em bruto não tem receita: leva-o ao **Cambista**, uma personagem de manto azul. Um clique nele troca todo o
+Bluedust em bruto que trazes por **9 Bluedust cada** (o que não couber na mala cai aos teus pés). Também há Cambista na
+[ilha de chegada](hub.md), se a equipa lá o puser. Ninguém o mata nem o empurra.
+
+O servidor não dá Bluedust de mais lado nenhum (missões, monstros, aldeões): todo o que existe foi minerado por alguém. É um item normal, por isso perde-se ao morrer.
 Não se troca por [Duststar](diario.md#duststar).
 
 ## Ferramentas e armas

@@ -7,7 +7,9 @@ nav_order: 7
 
 ## Plantas gigantes
 
-Cenouras, batatas e beterrabas podem crescer num **bloco gigante**.
+<img src="assets/img/gigantes-campo.webp" alt="Beterraba, batata e cenoura gigantes num campo" loading="lazy">
+
+Cenouras, batatas e beterrabas podem crescer num **bloco gigante**, com a rama por cima.
 
 **Como:**
 1. Planta um quadrado de **3×3** da mesma cultura.
@@ -56,6 +58,22 @@ avisa quanto falta. As vacas não mudam.
 Os lobos domesticados também comem **batata cozida, bagas doces, maçã, cenoura e cenoura dourada**, além da carne.
 
 O alforge, as armaduras e a raposa companheira estão em [Companheiros e cavalos](companheiros.md).
+
+## Pesca com luta
+
+O peixe já não sai logo da água: luta.
+
+1. Enquanto esperas, a sombra do peixe aproxima-se da boia.
+2. Quando morde, clica para o prender.
+3. **Segura o botão** para recolher a linha. O peixe alterna entre puxar e descansar: se recolheres enquanto ele puxa,
+   a linha estica e pode **partir**.
+4. **Larga** para aliviar, mas enquanto ele puxa ganha terreno. Com a linha frouxa mais de 2,5 segundos, solta-se.
+
+Uma luta nunca passa dos 30 segundos, e se a linha nunca chegou ao vermelho ganhas um pouco mais de experiência. O que
+apanhas é o da pesca do jogo: a luta só decide se o apanhas. A cana dobra com a força do peixe e a linha tem peso e boia
+na água.
+
+**`/pesca`** troca, só para ti, entre a pesca com luta e a do jogo.
 
 ## Isco de peixe
 

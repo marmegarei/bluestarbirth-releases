@@ -65,6 +65,7 @@ quando já podes falar.
 | `/cracha` | o menu dos crachás |
 | `/cracha lista` | os teus crachás |
 | `/cracha mostrar <crachá>` | mostra ou esconde esse crachá ao lado do nome |
+| `/report` | manda à equipa uma sugestão, um bug ou uma queixa ([em baixo](#reports)) |
 
 O ping de cada jogador também aparece na lista de jogadores (tecla **Tab**).
 
@@ -79,6 +80,26 @@ O ping de cada jogador também aparece na lista de jogadores (tecla **Tab**).
 | `/cargo lista` | admin, dono | mostra quem tem cargo |
 | `/cracha dar\|tirar <jogador> <crachá>` | admin, dono | dá ou tira um crachá |
 | `/moderar` | admin, dono | menu da equipa (em baixo) |
+| `/tickets` | admin, dono | os [reports](#reports) dos jogadores: ver, ir ao sítio, fechar e reabrir |
+| `/cambista` e `/cambista remover` | operador | põe ou tira o [Cambista](minerios.md#bluedust) |
+
+## Reports
+
+<img src="assets/img/report-menu.webp" alt="O menu do /report com os quatro tipos" loading="lazy">
+
+Para mandares à equipa uma **sugestão**, um **bug**, ou uma queixa de um **jogador** (insultos, roubos, destruir
+construções) ou de **batota** (voar, ver através de blocos, duplicar itens):
+
+- Escreve `/report`, escolhe o tipo no menu (e o jogador, se for sobre alguém) e depois escreve no chat o que se passa.
+  Essa mensagem só vai para a equipa. Escreve `cancelar` para desistir; ao fim de 3 minutos o chat volta ao normal.
+- Ou de uma vez: `/report sugestao <texto>`, `/report bug <texto>`, `/report jogador <nome> <texto>` ou
+  `/report batota <nome> <texto>`.
+- O report guarda o sítio onde estás e para onde olhas, por isso faz o report de um bug ao pé dele.
+- Quando a equipa o resolver, recebes um aviso (logo, ou quando voltares a entrar).
+- De 3 a 256 letras, um report por minuto e no máximo 5 por resolver de cada vez. Também podes reportar se estiveres
+  silenciado ou congelado.
+
+A equipa vê tudo num menu (`/tickets`), com filtros por tipo e por jogador, e pode ir ao sítio do report.
 
 ## O que a equipa pode fazer
 

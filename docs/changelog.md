@@ -8,6 +8,56 @@ nav_order: 17
 O que mudou no servidor e no cliente, do mais recente para o mais antigo. As versões do cliente instalam-se sozinhas
 quando abres o jogo; as do servidor não pedem nada de ti.
 
+## 23 de dezembro de 2026
+
+### Cliente 0.6.7
+- **Andar e correr** com passada nova: braços e pernas dobram nos cotovelos e nos joelhos, e a cabeça fica quieta.
+  Os outros jogadores também o veem. Ver [Primeira pessoa](jogo.md#primeira-pessoa).
+- **Gestos** com cotovelos e joelhos, que vês dos teus olhos, sem saltos de um para outro.
+- Partir blocos já não abana a vista.
+- Dos menus dos separadores (Diário, Loja...) voltas ao inventário com um botão ou com a tecla **E**.
+- **A comida gasta-se** na mão enquanto comes, e as bebidas descem. Desliga-se em Opções > Primeira pessoa.
+- **Na mão, as coisas vivem:** partículas e luz do que levas, blocos que mudam de estado com um clique (repetidor,
+  alavanca, lâmpada, alçapão...), flores e folhas num cesto, plantas que se dobram. E também boiar, apagar o fogo da roupa,
+  quadros e molduras que abanam e a opção de ver o próprio corpo (vem desligada). Ver [O teu jogo](jogo.md#primeira-pessoa).
+- **Barcos** das madeiras novas com a cor certa.
+- **Animações novas:** escudo, mapa, óculo, tesoura, isqueiro, trela, livros, foguetes, cana de pesca e totem; a besta e
+  o arco refeitos: o arco segura-se como um arqueiro e endireita-se quando começas a puxar.
+- **Itens encantados com um contorno de luz** (com a cor do prisma) e **moldes de ferraria com volume**. Ver
+  [O teu jogo](jogo.md#itens-encantados-e-moldes).
+
+### Servidor (versão nova)
+O mundo é o mesmo.
+
+- **[Doze vilas novas](vilas.md)**, uma para cada bioma, cada uma com uma construção única: moinho, oásis,
+  embondeiro, lago gelado, serração, torre do sino em xisto, pagode, torre do alquimista, árvore-mãe, cogumelo-mãe,
+  cortiço gigante e poço da mina. Só em terreno novo.
+- **[Cinco aspetos por minério](minerios.md#cinco-aspetos-por-minério)**: as paredes das grutas já não repetem o mesmo
+  padrão.
+- **[Plantas gigantes](quinta.md#plantas-gigantes)** com texturas novas, desenhadas à mão, e rama por cima.
+- **[Ilha de chegada](hub.md#regras-da-ilha)**: a fome fica congelada, há escadas para sair do mar, e os telhados, a
+  relva e a avenida já não têm falhas.
+- **[O mar do hub](hub.md#o-mar-à-volta)** até à fronteira, com barcos, rochedos, ilhéus e **sete segredos novos**.
+- **[Variantes](jogo.md#variantes-das-criaturas)** de lobos (Castro Laboreiro, Serra da Estrela, Rafeiro do Alentejo),
+  raposas e gatos.
+- A [Loja](loja.md) mostra o saldo certo acima de 32 767 Duststar.
+- **[Minério de Bluedust](minerios.md#bluedust)** nas montanhas, e o **Cambista**, que troca o Bluedust em bruto pela
+  moeda.
+- **[Reports](cargos.md#reports)**: `/report` para mandares à equipa sugestões, bugs e queixas, com aviso quando ficam
+  resolvidos.
+- **[Estruturas](estruturas.md)** pelo mundo: estátuas, monólitos, ruínas, acampamentos, oásis, cabanas de cogumelo,
+  cemitérios, uma abadia com cripta e postos no End. Só em terreno novo.
+- **[Vinte biomas novos](biomas.md)**, da floresta de bordo às fontes de enxofre. Só em terreno novo.
+- **[Árvores](arvores.md) com muitas formas** em 20 espécies, árvores novas (baobá com fruto, palmeira, nogueira,
+  azálea, sobreiro, pinheiro-manso, árvore seca com ramos finos), quatro madeiras novas, mudas que dão árvores grandes, termiteiros e troncos ocos.
+- **[Noite de estrelas](estrelas.md)**: em algumas noites cai uma estrela azul; segue a luz ou o fumo até à cratera e
+  apanha o Núcleo de Estrela. Nas crateras grandes dorme o **Guardião do Cometa**, que guarda Nebulite.
+- **[Costa, flores e neve](natureza.md)**: conchas, castelos de areia e cocos na praia, flores silvestres, trevos e
+  grinaldas, figos-da-índia, relva e arbustos com várias formas (também no terreno que já existe), neve que cobre lajes, cercas e plantas, e três animais novos: **pinguins**, **esquilos** e
+  **caranguejos do coco**.
+- **[Pesca com luta](quinta.md#pesca-com-luta)**: o peixe puxa e a linha pode partir. `/pesca` volta à do jogo.
+- **[Portadas de janela](decoracao.md#portadas-de-janela)** nas 13 madeiras, que abrem em grupo e com redstone.
+
 ## 22 de dezembro de 2026
 
 ### Cliente 0.6.6

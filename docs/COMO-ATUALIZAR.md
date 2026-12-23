@@ -19,6 +19,12 @@ Para ver o site: **Settings → Pages → Deploy from a branch → `main` / `doc
 3. **Em breve** (`em-breve.md`): tirar dali o que entrou.
 4. Imagens em `assets/img/`, ampliadas 4× sem suavizar (16×16 → 64×64).
 
+## Versão ainda por sair
+
+Enquanto uma versão está a ser preparada, as partes por fazer ficam em comentários `<!-- POR COMPLETAR: ... -->`
+(não aparecem no site). Para as encontrar: `grep -rn "POR COMPLETAR" docs/`. No lançamento, trocar "(por sair)" pela
+data e apagar os comentários que sobrarem.
+
 ## Regras
 
 - pt-PT, frases curtas, "tu".
