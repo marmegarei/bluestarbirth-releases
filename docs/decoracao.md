@@ -115,7 +115,7 @@ armaduras do jogo, de madeira a netherite, e na carapaça de tartaruga.
 | **Carmesim** | 1 torchflower dá 2 |
 | **Índigo** | 1 pitcher plant dá 2 |
 | **Âmbar** | carmesim + corante branco dá 2 |
-| **Água-marinha** | índigo + corante branco dá 2 |
+| **Água-Marinha** | índigo + corante branco dá 2 |
 
 Há lã, tapetes, betão, terracota, vidro, velas, camas, caixas de shulker, sacolas e arreios nas quatro cores. Só elas têm ainda
 **tijolos de cor** (com degraus, escadas e muros) e **luzes-anfíbias**.
@@ -193,7 +193,7 @@ A receita aprende-se com o primeiro osso. A placa diz quem achou cada peça, e a
 Nove iguais fazem um **caixote**, e o caixote volta a dar as nove. Poupam espaço, enfeitam a despensa e são o que a
 [banca da estação](hub.md#a-banca-da-estação) pede.
 
-<div><table class="receita"><tr><td>Maçã</td><td>Maçã</td><td>Maçã</td></tr><tr><td>Maçã</td><td>Maçã</td><td>Maçã</td></tr><tr><td>Maçã</td><td>Maçã</td><td>Maçã</td></tr></table><span class="seta">→</span><span class="resultado">Caixote de maçãs</span></div>
+<div><table class="receita"><tr><td>Maçã</td><td>Maçã</td><td>Maçã</td></tr><tr><td>Maçã</td><td>Maçã</td><td>Maçã</td></tr><tr><td>Maçã</td><td>Maçã</td><td>Maçã</td></tr></table><span class="seta">→</span><span class="resultado">Caixote de Maçãs</span></div>
 
 
 (o mesmo com cenouras, batatas, beterrabas, bacalhaus, salmões, bagas doces, bagas brilhantes, cacau, cogumelos castanhos, cocos e conchinhas; o de

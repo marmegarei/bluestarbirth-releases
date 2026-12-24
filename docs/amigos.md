@@ -26,13 +26,27 @@ As cores da lista dizem como está cada um:
 | Vermelho | não quer ser incomodado |
 | Cinzento | está fora |
 
-O teu estado escolhe-se nas Definições do teu perfil: Disponível, À procura de companhia, A construir, A explorar ou Não incomodar.
+## As tuas definições
+
+Estão no teu perfil, em **Definições**. Em cima escolhes o teu **estado**: Disponível, À procura de companhia, A construir, A explorar ou Não
+incomodar.
+
+Por baixo há uma tabela com três colunas: **Todos**, **Amigos** e **Ninguém**. O que escolheste tem um quadrado verde.
+
+| Linha | O que decide |
+|---|---|
+| **Pedidos de amizade** | se recebes pedidos |
+| **Pedidos para vir** | quem pode pedir para ir ter contigo |
+| **Mostrar onde estou** | se os amigos veem em que mundo estás |
+| **Ver estatísticas** | quem vê as tuas |
 
 ## Ir ter com um amigo
 
 1. No menu, escolhe o amigo e pede para ir, ou `/amigos ir <jogador>`.
 2. **Só vais se ele aceitar.** O pedido dura 1 minuto.
 3. Ficas 5 segundos parado e apareces ao pé dele, com 3 segundos de proteção.
+
+Se ele estiver no **Nether** ou no **End**, saem de lá os dois para o mesmo mundo: o dele.
 
 A barra de localização, em baixo no ecrã, só mostra a direção dos **amigos**. Nunca se dizem as tuas coordenadas.
 
@@ -56,8 +70,7 @@ Com `/amigos fogueira` acendes uma fogueira onde estás. Durante **10 minutos** 
 
 - **Bloqueia** no perfil ou com `/amigos bloquear <jogador>`. Deixas de ver o que escreve, e não te manda pedidos.
 - Conta à equipa com [`/report`](cargos.md#reports).
-- Em **Definições**, no teu perfil, escolhes se recebes pedidos, quem pode pedir para ir ter contigo e quem vê o mundo onde estás e as
-  tuas estatísticas.
+- Nas [definições](#as-tuas-definições) escolhes se recebes pedidos e quem pode ir ter contigo.
 
 ## Comandos
 

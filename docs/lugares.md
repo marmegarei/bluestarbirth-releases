@@ -12,7 +12,7 @@ descobrir. O **Livro dos Lugares** guarda os que já viste.
 
 ## Carimbar um lugar
 
-1. Anda pelo mundo. Quando chegas a um lugar novo, o nome aparece no ecrã.
+1. Anda pelo mundo. Quando chegas a um lugar novo, o nome aparece no ecrã e o chat diz quantos já tens.
 2. O livro ganha um **carimbo**, com a data, o mundo e os amigos que estavam contigo (até 32 blocos).
 3. Os que faltam aparecem só com o bioma. É a única pista.
 
@@ -33,15 +33,15 @@ O primeiro a chegar a cada lugar, em cada edição de um mundo, fica anunciado n
 
 ## Prémios
 
-| Carimbos | Crachá | Padrão de estandarte |
+| Carimbos | Crachá | Figura para Estandarte |
 |---|---|---|
 | **10** | ⚐ Viajante | Rosa dos Ventos |
 | **50** | ⚑ Cartógrafo | Carta Carimbada |
 | **Todos** | ✵ Volta ao Mundo | Livro das Estrelas |
 
-<img class="item" src="assets/img/rosa_dos_ventos_banner_pattern.png" alt="Padrão Rosa dos Ventos"> <img class="item" src="assets/img/carta_carimbada_banner_pattern.png" alt="Padrão Carta Carimbada"> <img class="item" src="assets/img/livro_das_estrelas_banner_pattern.png" alt="Padrão Livro das Estrelas">
+<img class="item" src="assets/img/rosa_dos_ventos_banner_pattern.png" alt="Figura para Estandarte: Rosa dos Ventos"> <img class="item" src="assets/img/carta_carimbada_banner_pattern.png" alt="Figura para Estandarte: Carta Carimbada"> <img class="item" src="assets/img/livro_das_estrelas_banner_pattern.png" alt="Figura para Estandarte: Livro das Estrelas">
 
-Os padrões usam-se no tear, em estandartes, [almofadas e mantas de cavalo](decoracao.md).
+As figuras usam-se no tear, em estandartes, [almofadas e mantas de cavalo](decoracao.md).
 
 ## O Roteiro
 
@@ -50,7 +50,7 @@ Quando o mundo renasce, vem um Roteiro novo.
 
 ## Lugares que acordam
 
-<img src="assets/img/lugares-acordam.webp" alt="O nome de um lugar novo no ecrã; e um desafio com estátuas de pedra à volta" loading="lazy">
+<img src="assets/img/lugares-acordam.webp" alt="O nome de um lugar novo no ecrã, com a conta no chat; e um desafio com estátuas de pedra à volta" loading="lazy">
 
 Trinta construções escondem um **desafio**. Vês de longe uma espiral de luz verde por cima do telhado.
 
@@ -79,9 +79,9 @@ Em algumas ruínas e no alto dos montes há **pedras gravadas**. Precisas de um 
 
 1. Tu pões a mão na pedra, com o botão direito. Fica lá 2 segundos, ou enquanto carregares.
 2. O teu amigo põe a dele enquanto a tua lá está.
-3. A pedra acende-se com os vossos nomes, e cada um recebe um **padrão de estandarte**.
+3. A pedra acende-se com os vossos nomes, e cada um recebe uma **Figura para Estandarte**.
 
-| Onde | Padrão |
+| Onde | Figura |
 |---|---|
 | Ruínas (capela, colunata, muro) | Dois Elos |
 | Obelisco do deserto | Sol e Lua |
@@ -89,6 +89,6 @@ Em algumas ruínas e no alto dos montes há **pedras gravadas**. Precisas de um 
 | Cumes com neve | Estrelas Gémeas |
 | Outros cumes | Duas Asas |
 
-<img class="item" src="assets/img/marca_ruina_banner_pattern.png" alt="Padrão Dois Elos"> <img class="item" src="assets/img/marca_deserto_banner_pattern.png" alt="Padrão Sol e Lua"> <img class="item" src="assets/img/marca_mesa_banner_pattern.png" alt="Padrão Espiral Dupla"> <img class="item" src="assets/img/marca_neve_banner_pattern.png" alt="Padrão Estrelas Gémeas"> <img class="item" src="assets/img/marca_cume_banner_pattern.png" alt="Padrão Duas Asas">
+<img class="item" src="assets/img/marca_ruina_banner_pattern.png" alt="Figura para Estandarte: Dois Elos"> <img class="item" src="assets/img/marca_deserto_banner_pattern.png" alt="Figura para Estandarte: Sol e Lua"> <img class="item" src="assets/img/marca_mesa_banner_pattern.png" alt="Figura para Estandarte: Espiral Dupla"> <img class="item" src="assets/img/marca_neve_banner_pattern.png" alt="Figura para Estandarte: Estrelas Gémeas"> <img class="item" src="assets/img/marca_cume_banner_pattern.png" alt="Figura para Estandarte: Duas Asas">
 
 Cada pedra conta uma vez por pessoa. Fica acesa até o mundo renascer.

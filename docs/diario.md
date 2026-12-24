@@ -19,7 +19,7 @@ Guarda-roupa, dos [Mundos](mundo.md), do [teu reino](reino.md) e dos [Amigos](am
 | Discos | encontrar ou ganhar |
 | Moldes | procurar em estruturas |
 | Flores | apanhar |
-| Animais e monstros | olhar para eles com a **luneta**, até 64 blocos |
+| Animais e monstros | olhar para eles com o **telescópio**, até 64 blocos, ou derrotar um |
 | Biomas | visitar |
 
 No separador **Lugares** está o [Livro dos Lugares](lugares.md), com as construções de cada bioma.
@@ -30,7 +30,8 @@ No separador **Lugares** está o [Livro dos Lugares](lugares.md), com as constru
 aldeões ou descobrir coisas no diário.
 
 - As diárias mudam à **meia-noite** e as semanais à **segunda-feira** (hora de Lisboa).
-- Quando acabas uma, abre as missões e **clica nela** para recolher o prémio. Recolhe-o antes de mudarem.
+- Quando acabas uma, abre as missões e **clica nela** para recolher o prémio. Se te esqueceres, ele vem ter contigo
+  quando elas mudarem, ou da próxima vez que entrares.
 - As **diárias** dão XP (120 a 160). As **semanais** dão mais XP (500 a 600) e **15 Duststar** cada uma.
 - Se tens amigos na lista, pode sair **Acende uma marca com um amigo** (600 XP), nas [pedras gravadas](lugares.md#marcas-a-dois). Essa
   não é obrigatória: a semana conta mesmo sem ela.

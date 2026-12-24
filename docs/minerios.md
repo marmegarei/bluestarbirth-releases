@@ -34,9 +34,9 @@ Estelite e a Nebulite. O que largam e o item no inventário ficam iguais.
 
 ## Do minério ao lingote
 
-<img class="item" src="assets/img/raw_estelite.png" alt="Estelite em bruto"> <img class="item" src="assets/img/raw_nebulite.png" alt="Nebulite em bruto">
+<img class="item" src="assets/img/raw_estelite.png" alt="Estelite em Bruto"> <img class="item" src="assets/img/raw_nebulite.png" alt="Nebulite em Bruto">
 
-1. Parte o minério com a picareta certa. Dá **1 material em bruto** (Estelite em bruto ou Nebulite em bruto). A
+1. Parte o minério com a picareta certa. Dá **1 material em bruto** (Estelite em Bruto ou Nebulite em Bruto). A
    **Fortuna** multiplica, como nos minérios do jogo.
 2. Funde o material em bruto **no alto-forno**. Demora 5 segundos e dá 1 Estelite ou 1 Nebulite.
    - **A fornalha normal não serve.** Só o alto-forno.
@@ -60,12 +60,12 @@ mesa.
 
 - **Da Estelite:** 1 Estelite na mesa dá **9 Bluedust**, e 9 Bluedust voltam a dar 1 Estelite, sem ganho nem perda.
 - **Do minério de Bluedust:** nasce só nas **montanhas**, tão comum como a esmeralda. Parte-se com
-  picareta de **ferro ou melhor** e dá **1 Bluedust em bruto** (a Fortuna multiplica).
+  picareta de **ferro ou melhor** e dá **1 Bluedust em Bruto** (a Fortuna multiplica).
 
 <img src="assets/img/bluedust-minerio.webp" alt="Minério de Bluedust na pedra e na ardósia, ao lado da esmeralda e do diamante" loading="lazy">
 
-O Bluedust em bruto não tem receita: leva-o ao **Cambista**, uma personagem de manto azul. Um clique nele troca todo o
-Bluedust em bruto que trazes por **9 Bluedust cada** (o que não couber na mala cai aos teus pés). Está na praça da
+O Bluedust em Bruto não tem receita: leva-o ao **Cambista**, uma personagem de manto azul. Um clique nele troca todo o
+Bluedust em Bruto que trazes por **9 Bluedust cada** (o que não couber na mala cai aos teus pés). Está na praça da
 [ilha de chegada](hub.md), ao pé do livro do guia. Ninguém o mata nem o empurra.
 
 O Bluedust também paga os [aumentos do teu reino](reino.md#aumentar).

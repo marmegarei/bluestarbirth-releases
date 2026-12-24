@@ -43,11 +43,11 @@ Agachado a olhar para o teu lobo, vês a vida dele.
 Há armaduras de **couro, cobre, ferro, ouro, diamante e netherite** para os três. Aqui com ferro (com os outros materiais
 é igual):
 
-<div><table class="receita"><tr><td>Lingote de ferro</td><td></td><td></td></tr><tr><td>Lingote de ferro</td><td>Lingote de ferro</td><td>Lingote de ferro</td></tr><tr><td>Lingote de ferro</td><td></td><td>Lingote de ferro</td></tr></table><span class="seta">→</span><span class="resultado">Armadura de lobo de ferro</span></div>
+<div><table class="receita"><tr><td>Lingote de ferro</td><td></td><td></td></tr><tr><td>Lingote de ferro</td><td>Lingote de ferro</td><td>Lingote de ferro</td></tr><tr><td>Lingote de ferro</td><td></td><td>Lingote de ferro</td></tr></table><span class="seta">→</span><span class="resultado">Armadura de Lobo de Ferro</span></div>
 
-<div><table class="receita"><tr><td>Lingote de ferro</td><td></td><td></td></tr><tr><td>Lingote de ferro</td><td>Lingote de ferro</td><td>Lingote de ferro</td></tr><tr><td></td><td></td><td></td></tr></table><span class="seta">→</span><span class="resultado">Armadura de gato de ferro</span></div>
+<div><table class="receita"><tr><td>Lingote de ferro</td><td></td><td></td></tr><tr><td>Lingote de ferro</td><td>Lingote de ferro</td><td>Lingote de ferro</td></tr><tr><td></td><td></td><td></td></tr></table><span class="seta">→</span><span class="resultado">Armadura de Gato de Ferro</span></div>
 
-<div><table class="receita"><tr><td>Lingote de ferro</td><td></td><td></td></tr><tr><td>Lingote de ferro</td><td>Lingote de ferro</td><td>Lingote de ferro</td></tr><tr><td></td><td>Lingote de ferro</td><td></td></tr></table><span class="seta">→</span><span class="resultado">Armadura de raposa de ferro</span></div>
+<div><table class="receita"><tr><td>Lingote de ferro</td><td></td><td></td></tr><tr><td>Lingote de ferro</td><td>Lingote de ferro</td><td>Lingote de ferro</td></tr><tr><td></td><td>Lingote de ferro</td><td></td></tr></table><span class="seta">→</span><span class="resultado">Armadura de Raposa de Ferro</span></div>
 
 - Com **escamas de tatu** no mesmo desenho sai a armadura de escamas do gato e da raposa, como a que o lobo já tinha.
 - A de **netherite** faz-se na mesa de ferraria, a partir da de diamante.
@@ -60,7 +60,7 @@ Há armaduras de **couro, cobre, ferro, ouro, diamante e netherite** para os tr�
 
 <img class="item" src="assets/img/pet_armor_stand.png" alt="">
 
-<div><table class="receita"><tr><td>Pau</td><td></td><td>Pau</td></tr><tr><td>Pau</td><td>Pau</td><td>Pau</td></tr><tr><td>Pau</td><td>Degrau de pedra lisa</td><td>Pau</td></tr></table><span class="seta">→</span><span class="resultado">Suporte de armaduras de animais</span></div>
+<div><table class="receita"><tr><td>Pau</td><td></td><td>Pau</td></tr><tr><td>Pau</td><td>Pau</td><td>Pau</td></tr><tr><td>Pau</td><td>Degrau de pedra lisa</td><td>Pau</td></tr></table><span class="seta">→</span><span class="resultado">Suporte de Armaduras de Animais</span></div>
 
 Um boneco de madeira que toma a forma do animal a que serve a armadura que lhe puseres.
 
@@ -83,6 +83,8 @@ allay ou ocelote, e crias pequenas.
 - **Meter:** traz o animal pela **trela** e clica no bloco. A trela volta para a tua mão.
 - **Soltar:** clica outra vez. Com uma trela na mão, sai já preso.
 - Partido, o bloco leva o animal lá dentro.
+- Se o deixares **pousado** num mundo que vai [renascer](mundo.md#o-dia-em-que-um-mundo-renasce), o teu animal volta para ti. Num baú ou no
+  chão, perde-se com o resto.
 
 ## Encontrar os teus animais
 
@@ -104,7 +106,7 @@ Toca um **corno de cabra** e os teus animais até **96 blocos** brilham durante 
 
 <img class="item" src="assets/img/iron_horseshoes.png" alt=""> <img class="item" src="assets/img/diamond_horseshoes.png" alt=""> <img class="item" src="assets/img/golden_horseshoes.png" alt=""> <img class="item" src="assets/img/netherite_horseshoes.png" alt="">
 
-<div><table class="receita"><tr><td>Lingote de ferro</td><td>Pepita de ferro</td><td>Lingote de ferro</td></tr><tr><td>Lingote de ferro</td><td></td><td>Lingote de ferro</td></tr><tr><td></td><td></td><td></td></tr></table><span class="seta">→</span><span class="resultado">Ferraduras de ferro</span></div>
+<div><table class="receita"><tr><td>Lingote de ferro</td><td>Pepita de ferro</td><td>Lingote de ferro</td></tr><tr><td>Lingote de ferro</td><td></td><td>Lingote de ferro</td></tr><tr><td></td><td></td><td></td></tr></table><span class="seta">→</span><span class="resultado">Ferraduras de Ferro</span></div>
 
 Com ouro ou diamante no lugar dos lingotes é igual (a pepita é sempre de ferro). As de netherite fazem-se na mesa de
 ferraria, a partir das de diamante.
@@ -122,5 +124,5 @@ Clique para pôr ou trocar, tesoura para tirar. Não se gastam e aceitam os enca
 
 <img class="item" src="assets/img/saddle_blanket.png" alt="">
 
-**Sela + tapete** de qualquer cor na mesa dá uma sela com manta. No **tear** leva padrões, como um estandarte. Num
+**Sela + tapete** de qualquer cor na mesa dá uma **Sela com Manta**. No **tear** leva padrões, como um estandarte. Num
 caldeirão com água sai o último padrão e, no fim, a manta (o tapete volta para ti).

@@ -5,7 +5,7 @@ nav_order: 3.1
 
 # Os três mundos
 
-<img src="assets/img/mundos-menu.webp" alt="O menu dos mundos: Vega, Altair e Deneb, com o clima e os dias até renascer" loading="lazy">
+<img src="assets/img/mundos-menu.webp" alt="O menu dos mundos: Vega, Altair e Deneb, com o clima e os dias até serem apagados" loading="lazy">
 
 Joga-se em três mundos: **Vega**, **Altair** e **Deneb**. De tempos a tempos cada um **renasce**: o mapa antigo desaparece e
 nasce outro, com terras por descobrir e outro clima. O que quiseres guardar para sempre, faz no
@@ -27,17 +27,20 @@ muda a parte que cada terra ocupa: o menu mostra as percentagens de cada mundo.
 - No [hub](hub.md), atravessa o **Portão da Estrela**, atrás da fonte. Também serve o separador **Mundos** do inventário ou
   `/mundos`.
 - Escolhe **Ir para Vega**, **Altair** ou **Deneb**. O botão **À sorte** escolhe por ti.
-- Cada mundo guarda o sítio onde estavas: quando voltas, apareces lá. À volta da chegada há 16 blocos onde ninguém constrói.
+- Da primeira vez chegas a uma **clareira**, e o chat diz quantos dias o mundo ainda dura. À volta há 16 blocos onde ninguém constrói.
+- Cada mundo guarda o sítio onde estavas: quando voltas, apareces lá.
 - Do hub vais logo. De outro sítio ficas **5 segundos parado**; se andares ou levares dano, a viagem pára. Depois de um combate,
   espera 10 segundos.
 
 O **Nether** e o **End** são um só para todos e **não renascem**. Um portal leva-te lá e traz-te de volta ao mundo de onde vieste.
+Se lá foste ter com um [amigo](amigos.md#ir-ter-com-um-amigo), sais com ele, para o mundo dele.
 
 ## O dia em que um mundo renasce
 
 É sempre à **segunda-feira, às 6h**. O menu diz quantos dias faltam (a primeira volta de cada mundo pode ser um pouco mais curta
-ou mais comprida). O jogo avisa um dia antes, uma hora antes, 10 minutos antes e
-1 minuto antes. Quem ainda lá estiver vai para o hub.
+ou mais comprida). O jogo avisa **toda a gente** um dia antes, uma hora antes e
+10 minutos antes; a 1 minuto do fim, só quem lá está. No último dia, também lês o aviso quando entras no servidor. Quem ainda lá estiver vai
+para o hub.
 
 | Fica contigo | Perde-se |
 |---|---|
@@ -47,7 +50,8 @@ ou mais comprida). O jogo avisa um dia antes, uma hora antes, 10 minutos antes e
 | Os teus animais (lobos, gatos, cavalos…) | Os animais sem dono |
 | O teu [reino](reino.md), inteiro | As [campas](campa.md) que lá ficaram |
 
-Os teus animais, com o que levam vestido, voltam da próxima vez que entrares num mundo. São até **64** por jogador.
+Os teus animais, com o que levam vestido, voltam da próxima vez que entrares num mundo. São até **64** por jogador. Também voltam os
+que estiverem num [bloco de náutilo](companheiros.md#bloco-de-náutilo) pousado.
 
 > **Antes de segunda:** tira tudo dos baús. Leva para o reino ou para o baú do Ender o que não queres perder.
 
@@ -77,7 +81,7 @@ correr mal, volta-se à cópia do dia.
 Nada se perde. Se um mod sair do servidor:
 
 - os blocos dele ficam como um bloco **xadrez magenta e preto**, que não se parte;
-- os itens dele ficam como **papel** com o nome "Item em falta: …";
+- os itens dele ficam como **papel** com o nome "Item em Falta: …";
 - as criaturas e a mobília dele ficam escondidas.
 
 Quando o mod volta, tudo volta a ser como era, no mesmo sítio.

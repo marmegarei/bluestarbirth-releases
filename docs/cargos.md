@@ -100,12 +100,12 @@ O ping de cada jogador também aparece na lista de jogadores (tecla **Tab**).
 
 ## Reports
 
-<img src="assets/img/report-menu.webp" alt="O menu do /report com os quatro tipos" loading="lazy">
+<img src="assets/img/report-menu.webp" alt="O menu do /report, com um botão para cada tipo: Sugestão, Bug, Jogador e Batota / hacks" loading="lazy">
 
 Para mandares à equipa uma **sugestão**, um **bug**, ou uma queixa de um **jogador** (insultos, roubos, destruir
 construções) ou de **batota** (voar, ver através de blocos, duplicar itens):
 
-- Escreve `/report`, escolhe o tipo no menu (e o jogador, se for sobre alguém) e depois escreve no chat o que se passa.
+- Escreve `/report`, carrega no botão do tipo (e escolhe o jogador, se for sobre alguém) e depois escreve no chat o que se passa.
   Essa mensagem só vai para a equipa. Escreve `cancelar` para desistir; ao fim de 3 minutos o chat volta ao normal.
 - Ou de uma vez: `/report sugestao <texto>`, `/report bug <texto>`, `/report jogador <nome> <texto>` ou
   `/report batota <nome> <texto>`.
@@ -121,7 +121,7 @@ A equipa vê tudo num menu (`/tickets`), com filtros por tipo e por jogador, e p
 Para apanhar batota e quem duplica itens, os admins têm um menu (`/moderar`) com a lista dos jogadores. Podem:
 
 - ir ter contigo ou trazer-te até eles;
-- ver o teu inventário, armadura e Ender Chest;
+- ver o teu inventário, armadura e baú do Ender;
 - **congelar-te** (ficas parado, mas podes falar no chat) para conversarem contigo;
 - silenciar, expulsar ou **banir** por um tempo (de 1 hora a 30 dias, ou para sempre), com o motivo;
 - ficar **invisíveis** para ver o que se passa.

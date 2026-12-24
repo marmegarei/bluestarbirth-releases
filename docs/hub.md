@@ -18,14 +18,16 @@ Para voltares quando quiseres: `/hub` ou `/spawn` (são iguais), ou o botão no 
 
 - **O livro do guia** está logo à tua direita: explica o servidor em poucas páginas. Também abre com `/guia`, com a tecla **G** e
   com o botão **Guia e regras** do menu de pausa. À chegada lês as **regras** e aceitas; para as rever, `/regras`.
-- **O Cambista**, de manto azul, troca o [Bluedust em bruto](minerios.md#bluedust) por Bluedust.
+- **O Cambista**, de manto azul, troca o [Bluedust em Bruto](minerios.md#bluedust) por Bluedust.
+
+<img src="assets/img/guia-indice.webp" alt="O guia aberto, com um botão para cada página" loading="lazy">
 
 ## O Portão da Estrela
 
-<img src="assets/img/hub-portao.webp" alt="O Portão da Estrela, com a placa Para os mundos" loading="lazy">
+<img src="assets/img/hub-portao.webp" alt="O Portão da Estrela no inverno, com o letreiro por cima da porta" loading="lazy">
 
-Fica atrás da fonte. Atravessa a porta em arco e escolhe para qual dos [três mundos](mundo.md) queres ir. A placa diz a estação do ano e
-o que há [hoje no mundo](mundo.md#hoje-no-mundo).
+Fica atrás da fonte. Atravessa a porta em arco e escolhe para qual dos [três mundos](mundo.md) queres ir. O letreiro diz a [estação do ano](estacoes.md),
+quantos dias faltam para a seguinte e o que há [hoje no mundo](mundo.md#hoje-no-mundo).
 
 ## A barca do grupo
 
@@ -60,7 +62,7 @@ todos.
 | **Outono** | maçãs, batatas, cogumelos, beterrabas |
 | **Inverno** | bacalhaus, batatas, cacau, bagas brilhantes |
 
-- Clica na banca com um caixote na mão para o entregares. Cada pessoa entrega até **24** por estação.
+- Clica na banca com um caixote na mão para o entregares. Cada pessoa entrega até **48** por estação.
 - Quantos mais jogarem, mais caixotes pede: 4 de cada tipo por cada pessoa que jogou nos últimos 7 dias.
 - Quando se enche, a **mesa fica posta**: até ao fim da estação, quem tiver fome come de graça.
 - Quem entregou recebe a **bandeirola** dessa estação, para pendurar no [reino](reino.md). Fica guardada até a ires buscar.
@@ -82,7 +84,11 @@ as estrelas que os amigos acenderam no farol, a estação que mudou.
 | **Primavera** | tapetes de flores, arcos de verdura, o mastro de Maio |
 | **Verão** | arraial, balões no céu, barracas na praia, regata |
 | **Outono** | magusto, vindima, castanhas e abóboras |
-| **Inverno** | árvore de Natal, mercado, ringue de gelo e neve em tudo |
+| **Inverno** | árvore de Natal, presépio, mercado, ringue de gelo e neve em tudo |
+
+<img src="assets/img/hub-presepio.webp" alt="O presépio da praça: a Sagrada Família, os Reis, o anjo e os pastores, em barro pintado" loading="lazy">
+
+O **presépio** está na praça, durante o inverno.
 
 ## O que há para ver
 

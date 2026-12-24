@@ -20,7 +20,7 @@ Cenouras, batatas e beterrabas podem crescer num **bloco gigante**, com a rama p
 
 A farinha de osso também conta para amadurecer. Fora da [estação](estacoes.md#a-horta) dela, a planta demora mais.
 
-**Partir:** com Toque de Seda leva-se o bloco; sem ele dá **3 a 9** da planta. A **Beterraba Gigante** dá **4 corantes
+**Partir:** com Toque de Seda leva-se o bloco; sem ele dá **3 a 9** da planta. A **Beterraba Gigante** dá **8 corantes
 vermelhos** na mesa.
 
 Também se fazem na mesa, com **8 da planta e uma farinha de osso ao meio** (vêm sem rama; mais farinha de osso põe-na):
@@ -46,7 +46,7 @@ Também se fazem na mesa, com **8 da planta e uma farinha de osso ao meio** (vê
 <img class="item" src="assets/img/spots_banner_pattern.png" alt="">
 
 A ovelha dá sempre a lã malhada normal. No **tear** podes mudá-la para **Jacob** ou **Tricolor**, e voltar atrás: põe a lã, um
-corante (gasta-se, a cor da lã não muda) e o **Padrão de Estandarte de Malhas**, que se faz com papel e uma lã malhada.
+corante (gasta-se, a cor da lã não muda) e a **Figura para Estandarte de Malhas**, que se faz com papel e uma lã malhada.
 
 ## Cabras
 

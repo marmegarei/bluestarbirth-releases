@@ -10,6 +10,36 @@ quando abres o jogo; as do servidor não pedem nada de ti.
 
 ## 24 de dezembro de 2026
 
+<!-- POR COMPLETAR: se as melhorias entrarem noutro dia, mudar a data do título e pô-las no dia certo -->
+### Melhorias de 24/12/2026
+O cliente é o mesmo: não tens de instalar nada.
+
+**Nos mundos**
+- Chegas a cada mundo numa **[clareira](mundo.md#como-se-vai)**, e o chat diz quantos dias ele ainda dura.
+- Os **[avisos](mundo.md#o-dia-em-que-um-mundo-renasce)** de que um mundo vai ser apagado chegam a toda a gente, estejas onde estiveres.
+- **[Campa](campa.md)**: a mensagem diz em que mundo está, e a de quem morre junto à chegada já se abre. Com `/kill` larga-se tudo no chão.
+- Quem vai ter com um [amigo](amigos.md#ir-ter-com-um-amigo) ao Nether ou ao End sai de lá com ele, para o mesmo mundo.
+- Um animal teu dentro de um **[bloco de náutilo](companheiros.md#bloco-de-náutilo)** pousado também volta para ti quando o mundo renasce.
+- No inverno, a neve já não te seca o **poço**.
+- A **[Última Noite](lembrancas.md#a-última-noite)** acaba com uma chuva de estrelas.
+
+**No hub**
+- O **[guia](hub.md#a-praça)** cabe no ecrã, com os botões sempre à vista.
+- O **[Portão da Estrela](hub.md#o-portão-da-estrela)** tem um letreiro novo: diz para que serve, a estação e o que há hoje no mundo.
+- Um **[presépio](hub.md#a-ilha-muda-com-as-estações)** de figuras de barro na praça.
+- **[Banca da estação](hub.md#a-banca-da-estação)**: cada pessoa entrega até **48** caixotes, em vez de 24.
+
+**Reinos, amigos e missões**
+- **[Ilhas maiores](reino.md#criar)** nos reinos novos. Os que já existem ficam como estão.
+- O **[baú dos presentes](reino.md#receber-visitas)** tem um laço vermelho.
+- As **[missões](diario.md#missões)** que acabaste e não recolheste entregam-se sozinhas.
+- As **[definições dos amigos](amigos.md#as-tuas-definições)** são agora uma tabela, e o **[`/report`](cargos.md#reports)** tem um botão para cada tipo.
+
+**Menus, nomes e receitas**
+- Os menus têm **setas próprias** para a página anterior, a seguinte e voltar atrás.
+- Os itens escrevem-se como no jogo: os padrões de estandarte chamam-se **Figura para Estandarte**, por exemplo.
+- A **[Beterraba Gigante](quinta.md#plantas-gigantes)** dá 8 corantes, em vez de 4.
+
 ### Servidor de 24/12/2026
 O cliente é o mesmo: não tens de instalar nada.
 

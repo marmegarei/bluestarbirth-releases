@@ -18,6 +18,8 @@ os [três mundos](mundo.md) vão e vêm.
 
 Na imagem, da esquerda para a direita: **Prado, Floresta e Cerejeiras**; **Selva, Deserto e Neve**; **Montanha, Céu e Plano**.
 
+- A ilha tem uns **176 blocos** do meio até ao mar, e cabe inteira no maior tamanho. Os primeiros reinos têm uma mais pequena, de uns 136, e
+  ficam como estão. O terreno do Céu não mudou.
 - Cada pessoa tem um reino. Se o apagares, só podes criar outro **24 horas** depois.
 - Não tem minérios, grutas, construções nem portais: isso procura-se nos três mundos.
 - **Quem morre num reino não perde nada**, nem o dono nem as visitas.
@@ -25,7 +27,8 @@ Na imagem, da esquerda para a direita: **Prado, Floresta e Cerejeiras**; **Selva
 
 ## Aumentar
 
-Começa com **160 × 160 blocos**. Cresce quatro vezes, e paga-se em [Bluedust](minerios.md#bluedust), no menu:
+Começa com **160 × 160 blocos**. Cresce quatro vezes, e paga-se em [Bluedust](minerios.md#bluedust), no menu. Se não te chegar, o botão diz
+quanto falta.
 
 | Fica com | Custa |
 |---|---|
@@ -63,9 +66,11 @@ De início há monstros e chuva, mas ninguém se magoa entre si, nada rebenta e 
   ramo, com a cor dela.
 - **Registo:** a estante à chegada diz o que as visitas fizeram: o que partiram, puseram, abriram e te deram. Também com
   `/reino registo`.
-- **Baú dos presentes:** as visitas só lá põem coisas; só tu as tiras. Ligado a um comparador, dá sinal quando tem alguma coisa.
+- **Baú dos presentes:** é o do laço vermelho. As visitas só lá põem coisas; só tu as tiras. Ligado a um comparador, dá sinal quando tem alguma coisa.
 - **Luzes de quem chega:** quando um amigo chega de noite, acendem-se os [fios de luzes e lanternas](decoracao.md#fios-de-luzes) perto da
   chegada. `/luzes visitas` desliga.
+
+<img src="assets/img/reino-bau-presentes.webp" alt="O baú dos presentes, com um laço vermelho e branco, ao pé da árvore das boas-vindas" loading="lazy">
 
 <div><table class="receita"><tr><td>Baú</td><td>Corante vermelho</td><td></td></tr><tr><td>Fio</td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table><span class="seta">→</span><span class="resultado">Baú dos presentes</span></div>
 
@@ -94,7 +99,7 @@ Levam o ar de uma terra para o teu reino: a cor da relva, a chuva ou a neve, e o
 1. Enche o frasco no bioma que queres, num dos mundos.
 2. Parte-o no teu reino. Muda um quadrado de **16 × 16** blocos.
 
-<div><table class="receita"><tr><td></td><td>Degrau de madeira</td><td></td></tr><tr><td>Vidro</td><td></td><td>Vidro</td></tr><tr><td>Vidro</td><td>Vidro</td><td>Vidro</td></tr></table><span class="seta">→</span><span class="resultado">2 Frascos de bioma</span></div>
+<div><table class="receita"><tr><td></td><td>Degrau de madeira</td><td></td></tr><tr><td>Vidro</td><td></td><td>Vidro</td></tr><tr><td>Vidro</td><td>Vidro</td><td>Vidro</td></tr></table><span class="seta">→</span><span class="resultado">2 Frascos de Bioma</span></div>
 
 
 ## Para enfeitar

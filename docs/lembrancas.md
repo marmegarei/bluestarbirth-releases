@@ -20,13 +20,13 @@ Para dares uma prenda a um [amigo](amigos.md).
 
 <img class="item" src="assets/img/wrapping_paper.png" alt="">
 
-<div><table class="receita"><tr><td>Papel</td><td>Corante (a cor que quiseres)</td><td>Fio</td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table><span class="seta">→</span><span class="resultado">Papel de embrulho</span></div>
+<div><table class="receita"><tr><td>Papel</td><td>Corante (a cor que quiseres)</td><td>Fio</td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table><span class="seta">→</span><span class="resultado">Papel de Embrulho</span></div>
 
 
 - Toda a gente vê para quem é. **Só essa pessoa o abre**, e ficas a saber quando abriu.
 - Enganaste-te? Usa o embrulho **agachado** e ficas com a prenda e o papel.
 - Se ninguém o abrir em **30 dias**, a prenda volta para ti.
-- Não se embrulham sacos, caixas de shulker nem outros embrulhos. Podes ter 20 por abrir.
+- Não se embrulham sacolas, caixas de shulker nem outros embrulhos. Podes ter 20 por abrir.
 
 ## Cápsula de âmbar
 
@@ -34,9 +34,9 @@ Para dares uma prenda a um [amigo](amigos.md).
 
 Uma prenda e uma frase para quem vier depois de o mundo renascer.
 
-<img class="item" src="assets/img/capsule.png" alt="Cápsula de Âmbar"> <img class="item" src="assets/img/amber.png" alt="Âmbar escrito">
+<img class="item" src="assets/img/capsule.png" alt="Cápsula de Âmbar"> <img class="item" src="assets/img/amber.png" alt="Âmbar Escrito">
 
-<div><table class="receita"><tr><td>Torrão de resina</td><td>Torrão de resina</td><td>Torrão de resina</td></tr><tr><td>Vidro</td><td></td><td>Vidro</td></tr><tr><td>Torrão de resina</td><td>Torrão de resina</td><td>Torrão de resina</td></tr></table><span class="seta">→</span><span class="resultado">Cápsula de âmbar</span></div>
+<div><table class="receita"><tr><td>Torrão de resina</td><td>Torrão de resina</td><td>Torrão de resina</td></tr><tr><td>Vidro</td><td></td><td>Vidro</td></tr><tr><td>Torrão de resina</td><td>Torrão de resina</td><td>Torrão de resina</td></tr></table><span class="seta">→</span><span class="resultado">Cápsula de Âmbar</span></div>
 
 
 **Enterrar:**
@@ -45,7 +45,7 @@ Uma prenda e uma frase para quem vier depois de o mundo renascer.
 3. Escolhe **Enterrar**, ou **Fechar com um amigo**: quem estiver a 16 blocos junta a prenda dele e o nome.
 
 **Achar:** quando o mundo renasce, a cápsula fica escondida debaixo de um **círculo de flores**, entre 80 e 700 blocos da chegada. Quem a
-abre fica com a prenda e com o **âmbar escrito**. Numa [vitrine](decoracao.md#vitrine), lê-se a frase.
+abre fica com a prenda e com o **Âmbar Escrito**. Numa [vitrine](decoracao.md#vitrine), lê-se a frase.
 
 - Uma por pessoa em cada edição de cada mundo.
 - Ficas a saber quem a achou. Se ninguém a achar em **3 edições**, a prenda volta para ti.
@@ -58,7 +58,7 @@ Um mapa do sítio onde estás, com o mundo, a edição, a data e os amigos ao p�
 
 <img class="item" src="assets/img/blank_postcard.png" alt="">
 
-<div><table class="receita"><tr><td>Papel</td><td>Corante (a cor que quiseres)</td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table><span class="seta">→</span><span class="resultado">Postal em branco</span></div>
+<div><table class="receita"><tr><td>Papel</td><td>Corante (a cor que quiseres)</td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table><span class="seta">→</span><span class="resultado">Postal em Branco</span></div>
 
 
 - Usa-se em Vega, Altair ou Deneb. Mostra os 128 blocos à volta e já não muda.
@@ -72,7 +72,7 @@ Um mapa do sítio onde estás, com o mundo, a edição, a data e os amigos ao p�
 
 Com alguma coisa dentro, a moldura **desaparece** e só se vê o que lá está. Serve para postais, mapas e tudo o resto.
 
-<div><table class="receita"><tr><td></td><td>Vidraça</td><td></td></tr><tr><td>Vidraça</td><td>Moldura</td><td>Vidraça</td></tr><tr><td></td><td>Vidraça</td><td></td></tr></table><span class="seta">→</span><span class="resultado">Moldura de vidro</span></div>
+<div><table class="receita"><tr><td></td><td>Vidraça</td><td></td></tr><tr><td>Vidraça</td><td>Moldura</td><td>Vidraça</td></tr><tr><td></td><td>Vidraça</td><td></td></tr></table><span class="seta">→</span><span class="resultado">Moldura de Vidro</span></div>
 
 
 ## Estátuas
@@ -99,6 +99,8 @@ Na véspera de um mundo renascer há uma despedida: **domingo, das 21h às 23h**
 
 - Cai a noite, a chuva pára e o céu enche-se de [estrelas cadentes](estrelas.md). De 20 em 20 minutos cai uma.
 - À superfície não nascem monstros: dá para ficar a olhar para cima.
-- Às **22h55** os animais param e viram-se para ti. Toca um sino, cinco vezes, e o chat diz quem lá esteve.
+- Às **22h55** os animais param e viram-se para ti. Toca um sino, cinco vezes, o ecrã diz quando é que o mundo renasce e o chat diz
+  quem lá esteve.
+- No **último minuto** chovem estrelas.
 
 Se acabarem vários mundos na mesma manhã, a festa é só num, o que durou mais tempo. Quando só acaba Vega, há apenas o final, às 22h55.

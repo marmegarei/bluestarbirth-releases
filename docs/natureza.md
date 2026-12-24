@@ -28,11 +28,11 @@ nos [três mundos](mundo.md).
 
 <img src="assets/img/natureza-flores.webp" alt="Flores silvestres, trevos, grinaldas, vasos e figos-da-índia em cima dos catos" loading="lazy">
 
-- **Flores silvestres** azuis, vermelhas e cor-de-rosa e **trevos**, uma a quatro por bloco. As flores dão corante.
+- **Flores-silvestres** azuis, vermelhas e cor-de-rosa e **trevos**, uma a quatro por bloco. As flores dão corante.
 - **Trevo de quatro folhas:** sai raramente ao apanhar trevos. Comido, dá sorte.
 - **Vasos** para todas, também para as flores amarelas do jogo.
 - **Grinaldas:** penduram-se na parede (até quatro no mesmo bloco) ou põem-se na cabeça, e deixam cair pétalas.
-- **Figo-da-índia:** cresce em cima dos catos e apanha-se à mão quando está maduro. Cru tem picos; cozinhado é boa
+- **Figo-da-Índia:** cresce em cima dos catos e apanha-se à mão quando está maduro. Cru tem picos; cozinhado é boa
   comida.
 
 ## Ervas e arbustos
@@ -49,7 +49,8 @@ nascem como sempre, e isto vale **também no terreno que já existe**. Cada plan
 
 - A neve **cobre o que antes não cobria**: lajes, escadas, cercas, muros e plantas. Podes pô-la tu com camadas de neve;
   uma pá tira-a e dá bolas de neve.
-- **Cai** quando lhe tiram o chão, como a areia, e **amortece** as quedas (10% por camada).
+- **Cai** quando lhe tiram o chão, como a areia, e **amortece** as quedas (10% por camada). Por cima de água ou de lava desfaz-se, e não tapa o
+  teu poço.
 - Nas trovoadas **amontoa-se** até 4 camadas e depois derrete até ficar uma. A que tu pões fica como está.
 - Há **gelo quebradiço** nos rios e no mar gelados: cuidado onde pisas.
 

@@ -15,8 +15,8 @@ Morrer custa alguma coisa, mas não tudo.
 3. **O resto fica contigo** quando renasces.
 4. Ficam **sempre** contigo: a armadura vestida, o item na mão e o da segunda mão.
 
-Ao renascer, o chat diz quantos itens foram para a campa, onde está (coordenadas) e até que horas. Renasces na tua cama ou, se não
-tiveres, no [hub](hub.md).
+Ao renascer, o chat diz em que mundo está a campa, as coordenadas, até que horas só tu a abres e a que horas desaparece. Renasces na tua
+cama ou, se não tiveres, no [hub](hub.md).
 
 ## A campa
 
@@ -24,7 +24,7 @@ tiveres, no [hub](hub.md).
   estiveste.
 - **Na primeira hora** (tempo real) só tu a abres. **Na hora seguinte**, qualquer jogador. Depois **desaparece** com o
   que tiver.
-- **Abrir:** clique direito. Os itens e o XP vêm para ti.
+- **Abrir:** clique direito. Os itens e o XP vêm para ti. Também dá junto à chegada de um mundo, onde ninguém constrói.
 - Não se parte (nem à mão, nem com explosões, nem com pistões), não arde e os funis não lhe chegam.
 - O relógio continua a contar com o servidor desligado.
 - Se estiver num mundo que vai [renascer](mundo.md#o-dia-em-que-um-mundo-renasce), vai-se embora com ele: apanha-a antes.
