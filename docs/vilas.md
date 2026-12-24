@@ -27,7 +27,7 @@ uma **construção que não existe em mais nenhum**. As vilas do jogo continuam 
 
 ## Bom saber
 
-- **Só aparecem em terreno novo.** As vilas que já existiam no mundo ficam como estavam: vai explorar para longe.
+- Há vilas nos [três mundos](mundo.md). Quando um mundo renasce, as vilas dele mudam de sítio.
 - Nos biomas que já tinham vilas do jogo (planície, deserto, savana, neve, taiga, prado), sai umas vezes a do jogo e
   outras a nova. Os outros biomas não tinham vila nenhuma e agora têm.
 - Têm aldeões, oficinas, hortas, currais e baús, e contam como vilas para tudo: mapas dos cartógrafos, invasões e

@@ -6,9 +6,9 @@ nav_order: 3.8
 # Árvores
 
 - **Cada árvore tem muitas formas:** são 20 espécies com mais de 240 formas, das pequenas às gigantes. Nascem onde já
-  nasciam, com outra cara. **Só em terreno por explorar.**
+  nasciam, com outra cara.
 - **Árvores novas:** baobá (savanas, raro), palmeira (praias), nogueira (florestas, planícies e prados) e azálea, com
-  madeira própria e o conjunto completo (tábuas, escadas, lajes, portas, barcos...); sobreiro e pinheiro-manso, com
+  madeira própria e o conjunto completo (tábuas, escadas, degraus, portas, barcos...); sobreiro e pinheiro-manso, com
   madeiras do jogo; e a [árvore seca](#árvore-seca), com tronco próprio e ramos finos.
 - **Mudas:** uma muda dá uma árvore pequena ou média; **quatro juntas** dão uma grande, também no carvalho, na bétula, na
   acácia, na cerejeira, no choupo e na nogueira. O baobá precisa sempre de quatro. Uma muda só cresce se a árvore couber

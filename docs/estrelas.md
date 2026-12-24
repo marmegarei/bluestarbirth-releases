@@ -8,7 +8,8 @@ nav_order: 3.9
 <img src="assets/img/estrela-queda.webp" alt="Uma estrela azul a cair no céu da noite" loading="lazy">
 
 Em mais ou menos **uma em cada quatro noites limpas** há riscos azuis no céu, e **uma estrela cai mesmo**. Não aparece
-aviso: é olhar para cima. Só no mundo normal (nunca no hub, no Nether ou no End).
+aviso: é olhar para cima. Acontece nos [três mundos](mundo.md), cada um com as suas noites, e nunca no hub, nos reinos, no Nether ou no End.
+Se o [Hoje no mundo](mundo.md#hoje-no-mundo) disser **noite de estrelas**, há em todas as noites limpas desse mundo.
 
 1. Vê-se o rasto até ao chão, e o estrondo chega mais tarde a quem está longe.
 2. **De dia** sobem colunas de fumo onde caiu; **de noite** há um clarão e uma coluna de luz azul acima das árvores. Segue-as.
@@ -20,7 +21,8 @@ aviso: é olhar para cima. Só no mundo normal (nunca no hub, no Nether ou no En
 
 <img src="assets/img/estrela-nucleo.webp" alt="O Núcleo de Estrela a brilhar no fundo da cratera" loading="lazy">
 
-O Núcleo de Estrela dá luz (como um farol) e, por agora, é um troféu.
+O Núcleo de Estrela dá luz, como um farol. Podes pô-lo em casa ou levá-lo à mesa do farol, no hub, para acender uma estrela da
+[constelação](hub.md#a-constelação-do-farol).
 
 ## O Guardião do Cometa
 
@@ -41,3 +43,5 @@ minério de [Nebulite](minerios.md#onde-estão)** e bastante experiência.
 - Não parte blocos nem sai da cratera. De mais de 40 blocos não leva dano.
 - Se ficar 10 segundos sem ninguém por perto, volta ao centro, adormece e **recupera a vida toda**.
 - No modo pacífico não há crateras grandes.
+
+Na [Última Noite](lembrancas.md#a-última-noite) de um mundo caem estrelas de 20 em 20 minutos.

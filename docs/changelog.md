@@ -8,6 +8,44 @@ nav_order: 17
 O que mudou no servidor e no cliente, do mais recente para o mais antigo. As versões do cliente instalam-se sozinhas
 quando abres o jogo; as do servidor não pedem nada de ti.
 
+## 24 de dezembro de 2026
+
+### Servidor de 24/12/2026
+O cliente é o mesmo: não tens de instalar nada.
+
+**Os mundos**
+- O mundo antigo fechou. Agora há **[três mundos que renascem](mundo.md)**: Vega de semana a semana, Altair de 2 em 2 e Deneb de 3 em 3, cada
+  vez com um mapa novo. Ficas com o inventário, a experiência, o baú do Ender e os teus animais. O que lá construíres perde-se.
+- **[O teu reino](reino.md)**: uma ilha só tua, que nunca renasce. Nove terrenos, aumentos pagos em Bluedust, e decides quem entra e o que pode
+  fazer.
+- **[Quatro estações do ano](estacoes.md)**, uma por semana: mudam as cores, a neve, a horta e a ilha de chegada.
+- **[Hoje no mundo](mundo.md#hoje-no-mundo)**: todos os dias há estrelas, pesca, nevoeiro ou feira num dos mundos.
+
+**No hub**
+- Toda a gente começa no **[hub](hub.md)**. Voltas lá com `/hub` ou `/spawn`, e o Portão da Estrela leva aos três mundos.
+- Um **guia** e as **regras** do servidor, que lês e aceitas à chegada. Voltam a abrir com `/guia` e `/regras`.
+- O **Cambista** está na praça.
+- **[Barca do grupo](hub.md#a-barca-do-grupo)**, **[constelação do farol](hub.md#a-constelação-do-farol)** (já há onde gastar o Núcleo de Estrela) e
+  **[banca da estação](hub.md#a-banca-da-estação)**.
+
+**Com os outros**
+- **[Amigos](amigos.md)**: lista, perfis, ir ter com um amigo e a fogueira de encontro. A barra de localização só mostra amigos.
+- **[Embrulhos, cápsulas, postais e estátuas](lembrancas.md)**, e a **[Última Noite](lembrancas.md#a-última-noite)** de cada mundo.
+- **[Marcas a dois](lugares.md#marcas-a-dois)** nas pedras gravadas, com uma missão semanal opcional.
+
+**Para explorar**
+- **[Livro dos Lugares](lugares.md)**: duas construções novas em cada bioma, 172 ao todo, com carimbos, três crachás e um Roteiro em cada mundo.
+- **[Lugares que acordam](lugares.md#lugares-que-acordam)**: trinta construções com um desafio. A cripta da abadia tem agora um desafio em vez do
+  gerador de esqueletos.
+- **[A pedrinha das grutas](minerios.md#a-pedrinha-das-grutas)**, que troca o que leva na cabeça por uma baga brilhante.
+- **[Monstros vestidos à moda de cada terra](jogo.md#variantes-das-criaturas)**.
+
+**Para construir**
+- **[Fios de luzes](decoracao.md#fios-de-luzes)**, **[lanternas de pedra](decoracao.md#lanternas-de-pedra)**,
+  **[esqueleto da baleia](decoracao.md#o-esqueleto-da-baleia)** e **[caixotes](decoracao.md#caixotes)**.
+- **[Pequenos confortos](confortos.md)**: portas aos pares, colher e replantar, escadas para baixo e outros cinco.
+- As **[plantas gigantes](quinta.md#plantas-gigantes)** fazem-se agora com 8 da planta e uma farinha de osso ao meio: nove iguais fazem um caixote.
+
 ## 23 de dezembro de 2026
 
 ### Cliente 0.6.7

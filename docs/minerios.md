@@ -5,13 +5,12 @@ nav_order: 4
 
 # Estelite e Nebulite
 
-Dois minérios novos que aparecem no mundo normal. São mais fortes do que o diamante e do que a netherite, e são
+Dois minérios novos que aparecem nos [três mundos](mundo.md). São mais fortes do que o diamante e do que a netherite, e são
 mais difíceis de encontrar.
 
 <img class="item" src="assets/img/estelite.png" alt="Estelite"> <img class="item" src="assets/img/nebulite.png" alt="Nebulite">
 
-> Só aparecem em **terreno novo**: os sítios que já foram explorados antes de os minérios chegarem não mudam. Vai
-> para longe do spawn para os encontrares.
+> Quando um mundo renasce, os minérios nascem outra vez. Guarda os teus no [reino](reino.md) ou no baú do Ender.
 
 ## Onde estão
 
@@ -60,17 +59,36 @@ mesa.
 É a moeda para trocas entre jogadores. Ganha-se de duas maneiras, as duas a minerar:
 
 - **Da Estelite:** 1 Estelite na mesa dá **9 Bluedust**, e 9 Bluedust voltam a dar 1 Estelite, sem ganho nem perda.
-- **Do minério de Bluedust:** nasce só nas **montanhas**, tão comum como a esmeralda, e só em terreno novo. Parte-se com
+- **Do minério de Bluedust:** nasce só nas **montanhas**, tão comum como a esmeralda. Parte-se com
   picareta de **ferro ou melhor** e dá **1 Bluedust em bruto** (a Fortuna multiplica).
 
 <img src="assets/img/bluedust-minerio.webp" alt="Minério de Bluedust na pedra e na ardósia, ao lado da esmeralda e do diamante" loading="lazy">
 
 O Bluedust em bruto não tem receita: leva-o ao **Cambista**, uma personagem de manto azul. Um clique nele troca todo o
-Bluedust em bruto que trazes por **9 Bluedust cada** (o que não couber na mala cai aos teus pés). Também há Cambista na
-[ilha de chegada](hub.md), se a equipa lá o puser. Ninguém o mata nem o empurra.
+Bluedust em bruto que trazes por **9 Bluedust cada** (o que não couber na mala cai aos teus pés). Está na praça da
+[ilha de chegada](hub.md), ao pé do livro do guia. Ninguém o mata nem o empurra.
+
+O Bluedust também paga os [aumentos do teu reino](reino.md#aumentar).
 
 O servidor não dá Bluedust de mais lado nenhum (missões, monstros, aldeões): todo o que existe foi minerado por alguém. É um item normal, por isso perde-se ao morrer.
 Não se troca por [Duststar](diario.md#duststar).
+
+## A pedrinha das grutas
+
+<img src="assets/img/pedrinha.webp" alt="Pedrinhas com ferro, ouro, esmeralda e cobre em cima da cabeça" loading="lazy">
+
+É um bicho pequeno de pedra que vive **abaixo de Y 0** e leva um achado na cabeça. Ouve-se antes de se ver: tilinta como a ametista.
+
+1. **Agacha-te.** De pé ou a correr, ela foge.
+2. Fica com uma **baga brilhante** na mão e espera que venha.
+3. Ela come a baga e atira-te o que leva. Só tu o apanhas.
+
+A dois é mais fácil: se a encurralarem, basta tocar-lhe de mão vazia.
+
+- Quase sempre leva ametista, cobre, ferro, redstone, lápis-lazúli ou ouro. Raramente, uma esmeralda ou um diamante.
+- São até **5 achados por dia** para cada pessoa.
+- Se a matares, perde-se o que levava. Com uma etiqueta de nome fica contigo e deixa de fugir.
+- Não aparece no Deep Dark.
 
 ## Ferramentas e armas
 

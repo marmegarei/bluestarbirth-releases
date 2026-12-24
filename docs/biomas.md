@@ -7,8 +7,9 @@ nav_order: 3.4
 
 <img src="assets/img/biomas-vinte.webp" alt="Os vinte biomas novos, lado a lado" loading="lazy">
 
-Há **vinte biomas novos**, que aparecem onde o clima faz sentido, no meio dos do jogo. **Só em terreno que ainda ninguém
-explorou.** Cada um tem as mesmas estruturas, minérios, grutas, animais e vilas do bioma em que nasce.
+Há **vinte biomas novos**, que aparecem onde o clima faz sentido, no meio dos do jogo. Há-os nos
+[três mundos](mundo.md), e o clima de cada um diz quais são mais comuns. Cada um tem as mesmas estruturas, minérios, grutas, animais e vilas do bioma em que nasce, e
+mais [duas construções só dele](lugares.md).
 
 | Bioma | Onde | O que tem |
 |---|---|---|

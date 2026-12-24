@@ -10,11 +10,13 @@ Morrer custa alguma coisa, mas não tudo.
 ## O que acontece quando morres
 
 1. Sorteia-se **um terço dos espaços ocupados** do teu inventário (a barra rápida conta; pelo menos 1).
-2. Esses itens perdem **1 a 10% da durabilidade** e vão para uma **campa**, com o **XP** que largarias.
+2. Esses itens perdem **1 a 10% da durabilidade** e vão para uma **campa**, com parte do **XP** (até 100 pontos). O resto do XP
+   perde-se.
 3. **O resto fica contigo** quando renasces.
 4. Ficam **sempre** contigo: a armadura vestida, o item na mão e o da segunda mão.
 
-Ao renascer, o chat diz quantos itens foram para a campa, onde está (coordenadas) e até que horas.
+Ao renascer, o chat diz quantos itens foram para a campa, onde está (coordenadas) e até que horas. Renasces na tua cama ou, se não
+tiveres, no [hub](hub.md).
 
 ## A campa
 
@@ -25,6 +27,11 @@ Ao renascer, o chat diz quantos itens foram para a campa, onde está (coordenada
 - **Abrir:** clique direito. Os itens e o XP vêm para ti.
 - Não se parte (nem à mão, nem com explosões, nem com pistões), não arde e os funis não lhe chegam.
 - O relógio continua a contar com o servidor desligado.
+- Se estiver num mundo que vai [renascer](mundo.md#o-dia-em-que-um-mundo-renasce), vai-se embora com ele: apanha-a antes.
+
+## No reino não perdes nada
+
+Quem morre num [reino](reino.md) fica com tudo, e não há campa.
 
 ## Quando não há campa
 

@@ -5,6 +5,9 @@ nav_order: 8
 
 # Companheiros e cavalos
 
+> **Quando um mundo renasce**, os teus animais voltam para ti, com o que levam vestido, da próxima vez que entrares num mundo. São até
+> 64. Os que não têm dono perdem-se. Vê [Os três mundos](mundo.md#o-dia-em-que-um-mundo-renasce).
+
 ## Raposa companheira
 
 - **Domesticar:** dá-lhe **galinha crua** ou **coelho cru**. Cada peça tem 1 hipótese em 3. Uma raposa que já confia em
@@ -57,7 +60,7 @@ Há armaduras de **couro, cobre, ferro, ouro, diamante e netherite** para os tr�
 
 <img class="item" src="assets/img/pet_armor_stand.png" alt="">
 
-<div><table class="receita"><tr><td>Pau</td><td></td><td>Pau</td></tr><tr><td>Pau</td><td>Pau</td><td>Pau</td></tr><tr><td>Pau</td><td>Laje de pedra lisa</td><td>Pau</td></tr></table><span class="seta">→</span><span class="resultado">Suporte de armaduras de animais</span></div>
+<div><table class="receita"><tr><td>Pau</td><td></td><td>Pau</td></tr><tr><td>Pau</td><td>Pau</td><td>Pau</td></tr><tr><td>Pau</td><td>Degrau de pedra lisa</td><td>Pau</td></tr></table><span class="seta">→</span><span class="resultado">Suporte de armaduras de animais</span></div>
 
 Um boneco de madeira que toma a forma do animal a que serve a armadura que lhe puseres.
 

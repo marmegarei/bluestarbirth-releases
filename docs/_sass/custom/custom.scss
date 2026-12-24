@@ -16,3 +16,6 @@ img.item { image-rendering: pixelated; width: 48px; height: 48px; vertical-align
   box-shadow: none; }
 .table-wrapper table.receita { margin: 0; }
 .table-wrapper table.receita tr:last-child td { border-bottom: 2px solid #5c5c66; }
+
+// No telemóvel o resultado passa para baixo da grelha: deixa espaço antes da receita seguinte.
+@media (max-width: 500px) { .resultado { margin-bottom: 1rem; } }

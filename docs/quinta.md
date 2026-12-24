@@ -18,17 +18,17 @@ Cenouras, batatas e beterrabas podem crescer num **bloco gigante**, com a rama p
    à volta desaparecem (a terra lavrada fica).
 4. Não pode haver outra planta gigante a 2 blocos.
 
-O pó de osso também conta para amadurecer.
+A farinha de osso também conta para amadurecer. Fora da [estação](estacoes.md#a-horta) dela, a planta demora mais.
 
 **Partir:** com Toque de Seda leva-se o bloco; sem ele dá **3 a 9** da planta. A **Beterraba Gigante** dá **4 corantes
 vermelhos** na mesa.
 
-Também se fazem na mesa (vêm sem rama; o pó de osso põe-na):
+Também se fazem na mesa, com **8 da planta e uma farinha de osso ao meio** (vêm sem rama; mais farinha de osso põe-na):
 
-<div><table class="receita"><tr><td>Cenoura</td><td>Cenoura</td><td>Cenoura</td></tr><tr><td>Cenoura</td><td>Cenoura</td><td>Cenoura</td></tr><tr><td>Cenoura</td><td>Cenoura</td><td>Cenoura</td></tr></table><span class="seta">→</span><span class="resultado">Cenoura Gigante</span></div>
+<div><table class="receita"><tr><td>Cenoura</td><td>Cenoura</td><td>Cenoura</td></tr><tr><td>Cenoura</td><td>Farinha de osso</td><td>Cenoura</td></tr><tr><td>Cenoura</td><td>Cenoura</td><td>Cenoura</td></tr></table><span class="seta">→</span><span class="resultado">Cenoura Gigante</span></div>
 
 
-(o mesmo com 9 batatas ou 9 beterrabas)
+(o mesmo com batatas ou beterrabas; nove iguais, sem farinha de osso, fazem um [caixote](decoracao.md#caixotes))
 
 ## Ovelhas malhadas
 
@@ -79,7 +79,7 @@ na água.
 
 <img class="item" src="assets/img/chum.png" alt="">
 
-**Bacalhau ou salmão cru + farinha de ossos + carne podre** na mesa dá 4. Atira-o à água: durante **3 minutos**, a pesca até 4
+**Bacalhau ou salmão cru + farinha de osso + carne podre** na mesa dá 4. Atira-o à água: durante **3 minutos**, a pesca até 4
 blocos dali fica mais rápida e com mais sorte.
 
 ## Sniffer
@@ -99,7 +99,7 @@ minutos, a 16 blocos); ficar parado ao lado não dá nada.
 
 ## Ninhos
 
-Em terreno novo há, de vez em quando, **ninhos** pequenos em cima das folhas das árvores das florestas, taigas, selvas e savanas.
+De vez em quando há **ninhos** pequenos em cima das folhas das árvores das florestas, taigas, selvas e savanas.
 
 - Uma vez por dia de jogo, se andares por perto (16 blocos), o ninho pode encher com uma coisa pequena: sementes,
   uma pena, um ovo, uma pepita de ferro ou, raramente, uma **pepita de ouro**.

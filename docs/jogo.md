@@ -18,13 +18,15 @@ que é novo, e ele desenha-o. Por isso não há atrasos nem blocos fantasma a pa
   partir de 15, vermelho abaixo) e **o teu ping**.
 - **Lista de servidores:** o servidor aparece como **Bluestarbirth**, com o ícone dele.
 - **Criativo:** uma aba **bluestarbirth** com os itens novos do servidor.
+- **Barra de localização:** só mostra a direção dos teus [amigos](amigos.md).
+- **Guia e regras:** um botão no menu de pausa abre o guia do servidor.
 - **Texturas do servidor** aceites sem perguntar.
 - **Menus novos** do servidor (máquinas, guias) desenhados pelo próprio cliente; os cliques são previstos com as
   contas do servidor, por isso não há itens fantasma.
 - **Teclas de ação:** o servidor pode ter até 8 ações. Aparecem nos **Controlos** com o nome de cada uma e sem
   tecla: escolhes tu a tecla.
-- **Separadores no inventário:** à direita tens o [Diário, as Missões](diario.md), os Crachás, a [Loja](loja.md) e o
-  Guarda-roupa. Para voltar ao inventário, carrega no botão do inventário ou na tecla do inventário (**E**).
+- **Separadores no inventário:** à direita tens o [Diário, as Missões](diario.md), os Crachás, a [Loja](loja.md), o
+  Guarda-roupa, os [Mundos](mundo.md), [O meu reino](reino.md) e os [Amigos](amigos.md). Para voltar ao inventário, carrega no botão do inventário ou na tecla do inventário (**E**).
 
 ## Primeira pessoa
 
@@ -73,6 +75,7 @@ portas e baús, nadar, trepar. A lanterna e o balde balançam. **Os outros jogad
 | **C** | zoom; com a roda do rato aproximas mais ou menos |
 | **I** | olhar para o item na mão |
 | **B** | roda dos [gestos](loja.md#gestos) |
+| **G** | o guia do servidor |
 
 Mudam-se todas nos **Controlos**. Saltar também responde mais depressa.
 
@@ -109,8 +112,13 @@ adultos. As variantes vêm com as texturas do servidor; sem o Entity Texture Fea
 
 - **Outros animais:** lobo ibérico, urso pardo, lince ibérico, lama malhada, golem de ferro musgoso, salmão prateado,
   baiacu azul e uma variante para quase todos os outros.
-- **Monstros:** afogado do lodo, guardião com espinhos de ametista, piglin escuro, traça de cobre, endermite de pedra
-  do fim e outros.
+- **Monstros:** guardião com espinhos de ametista, piglin escuro, traça de cobre, endermite de pedra do fim e outros.
+
+<img src="assets/img/bruxas.webp" alt="A bruxa do costume ao lado da bruxa de capote, na neve, e da bruxa de chapéu de palha, no deserto" loading="lazy">
+
+- **Cada terra veste os seus monstros:** a bruxa anda de verde no pântano, de capote no frio e de chapéu de palha no calor, e o saqueador
+  também muda de roupa. Há creepers do deserto e das grutas, esqueletos antigos nas grutas e carbonizados no calor e no Nether, afogados do
+  lodo nos rios, e aranhas próprias da floresta, do deserto, da neve e dos campos. Muda só o aspeto.
 - Ficam como no jogo, por agora: golfinho, vaca-cogumelo, aldeão, husk, ghast, ghast feliz, creaking, warden e
   enderman.
 

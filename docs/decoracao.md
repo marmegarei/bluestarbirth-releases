@@ -9,7 +9,7 @@ nav_order: 6
 
 Expõe um item numa almofada, debaixo de um vidro.
 
-<div><table class="receita"><tr><td>Vidro</td><td></td><td></td></tr><tr><td>Almofada (qualquer cor)</td><td></td><td></td></tr><tr><td>Laje de quartzo liso</td><td></td><td></td></tr></table><span class="seta">→</span><span class="resultado">Vitrine</span></div>
+<div><table class="receita"><tr><td>Vidro</td><td></td><td></td></tr><tr><td>Almofada (qualquer cor)</td><td></td><td></td></tr><tr><td>Degrau de quartzo liso</td><td></td><td></td></tr></table><span class="seta">→</span><span class="resultado">Vitrine</span></div>
 
 <div><table class="receita"><tr><td>Vidro</td><td></td><td></td></tr><tr><td>Almofada (qualquer cor)</td><td></td><td></td></tr><tr><td>Estelite</td><td></td><td></td></tr></table><span class="seta">→</span><span class="resultado">Vitrine de Estelite</span></div>
 
@@ -127,7 +127,7 @@ laranja e ciano.
 
 Portadas de madeira para pôr ao lado das janelas, nas 13 madeiras do jogo.
 
-<div><table class="receita"><tr><td>Laje de madeira</td><td>Laje de madeira</td><td></td></tr><tr><td>Laje de madeira</td><td>Laje de madeira</td><td></td></tr><tr><td>Laje de madeira</td><td>Laje de madeira</td><td></td></tr></table><span class="seta">→</span><span class="resultado">2 Portadas dessa madeira</span></div>
+<div><table class="receita"><tr><td>Degrau de madeira</td><td>Degrau de madeira</td><td></td></tr><tr><td>Degrau de madeira</td><td>Degrau de madeira</td><td></td></tr><tr><td>Degrau de madeira</td><td>Degrau de madeira</td><td></td></tr></table><span class="seta">→</span><span class="resultado">2 Portadas dessa madeira</span></div>
 
 
 - **Abrir:** cada clique roda a portada: fechada, meia aberta, toda aberta e encostada à parede. Se não houver espaço ao
@@ -136,3 +136,69 @@ Portadas de madeira para pôr ao lado das janelas, nas 13 madeiras do jogo.
 - **Em grupo:** as portadas da mesma coluna, e o par lado a lado, abrem e fecham juntas (até 64), mesmo de madeiras
   diferentes.
 - **Redstone** abre-as; sem sinal fecham. Um comparador lê se estão fechadas, meias ou abertas.
+
+## Fios de luzes
+
+<img src="assets/img/luzes.webp" alt="Fios de luzes brancas e às cores entre postes, e lanternas de pedra à volta de um lago" loading="lazy">
+
+<img class="item" src="assets/img/string_lights.png" alt="Fio de Luzes"> <img class="item" src="assets/img/party_lights.png" alt="Fio de Luzes às Cores">
+
+<div><table class="receita"><tr><td>Fio</td><td>Fio</td><td>Fio</td></tr><tr><td>Pó de pedra luminosa</td><td>Pepita de ferro</td><td>Pó de pedra luminosa</td></tr><tr><td></td><td></td><td></td></tr></table><span class="seta">→</span><span class="resultado">2 Fios de Luzes</span></div>
+
+
+<div><table class="receita"><tr><td>Fio de Luzes</td><td>Corante vermelho</td><td></td></tr><tr><td>Corante amarelo</td><td>Corante azul</td><td></td></tr><tr><td></td><td></td><td></td></tr></table><span class="seta">→</span><span class="resultado">Fio de Luzes às Cores</span></div>
+
+
+1. Clica num bloco (parede, poste, ramo ou teto): fica lá um gancho.
+2. Clica noutro, até **16 blocos** dali. O fio estica-se e acende.
+
+- O mesmo gancho segura até 6 fios.
+- **Clique direito** num gancho apaga e acende os fios dele. Um **corante** pinta as lâmpadas.
+- **Agachado**, o clique faz a luz correr pelos fios e lanternas que estiverem perto, um a um.
+- Partir um gancho devolve os fios.
+
+## Lanternas de pedra
+
+Há três tamanhos: **Pequena** (1 bloco de altura), **normal** (2) e **Alta** (3). Acendem-se e apagam-se com a mão, e podem ficar dentro de água.
+
+<div><table class="receita"><tr><td></td><td>Lápis-lazúli</td><td></td></tr><tr><td>Pedra</td><td>Tocha</td><td>Pedra</td></tr><tr><td></td><td>Pedra</td><td></td></tr></table><span class="seta">→</span><span class="resultado">Lanterna de Pedra Pequena</span></div>
+
+
+<div><table class="receita"><tr><td></td><td>Lápis-lazúli</td><td></td></tr><tr><td>Pedra</td><td>Tocha</td><td>Pedra</td></tr><tr><td>Pedra</td><td>Pedra</td><td>Pedra</td></tr></table><span class="seta">→</span><span class="resultado">Lanterna de Pedra</span></div>
+
+
+<div><table class="receita"><tr><td>Pedra</td><td>Lápis-lazúli</td><td>Pedra</td></tr><tr><td>Pedra</td><td>Tocha</td><td>Pedra</td></tr><tr><td>Pedra</td><td>Pedra</td><td>Pedra</td></tr></table><span class="seta">→</span><span class="resultado">Lanterna de Pedra Alta</span></div>
+
+
+## O esqueleto da baleia
+
+<img src="assets/img/baleia.webp" alt="Um esqueleto de baleia montado, e costelas a sair da areia de uma praia" loading="lazy">
+
+Nas praias dos [três mundos](mundo.md) há costelas de baleia a sair da areia. Junta as cinco peças e monta o esqueleto no teu [reino](reino.md).
+
+1. Entre as costelas há uma ponta de osso no chão. Passa-lhe um **pincel** durante 6 segundos.
+2. Sai uma das cinco peças: crânio, barbatanas, costelas da frente, costelas de trás ou cauda. As cinco primeiras são todas diferentes.
+3. No reino, põe um **Suporte de Esqueleto** e clica nele com cada osso. Deixa 13 blocos de espaço.
+4. De mão vazia abres o menu: subir, descer, rodar e tirar ossos.
+
+<div><table class="receita"><tr><td>Barras de ferro</td><td></td><td>Barras de ferro</td></tr><tr><td>Barras de ferro</td><td></td><td>Barras de ferro</td></tr><tr><td>Pedra lisa</td><td>Pedra lisa</td><td>Pedra lisa</td></tr></table><span class="seta">→</span><span class="resultado">Suporte de Esqueleto</span></div>
+
+
+A receita aprende-se com o primeiro osso. A placa diz quem achou cada peça, e as repetidas trocam-se com os amigos. Cada reino leva 4 esqueletos.
+
+## Caixotes
+
+<img src="assets/img/caixotes.webp" alt="Doze caixotes de fruta, peixe e conchas, e as quatro bandeirolas das estações" loading="lazy">
+
+Nove iguais fazem um **caixote**, e o caixote volta a dar as nove. Poupam espaço, enfeitam a despensa e são o que a
+[banca da estação](hub.md#a-banca-da-estação) pede.
+
+<div><table class="receita"><tr><td>Maçã</td><td>Maçã</td><td>Maçã</td></tr><tr><td>Maçã</td><td>Maçã</td><td>Maçã</td></tr><tr><td>Maçã</td><td>Maçã</td><td>Maçã</td></tr></table><span class="seta">→</span><span class="resultado">Caixote de maçãs</span></div>
+
+
+(o mesmo com cenouras, batatas, beterrabas, bacalhaus, salmões, bagas doces, bagas brilhantes, cacau, cogumelos castanhos, cocos e conchinhas; o de
+bagas brilhantes dá luz)
+
+## Também para enfeitar
+
+[Molduras de vidro, postais e estátuas](lembrancas.md), e as bandeirolas da [banca da estação](hub.md#a-banca-da-estação).

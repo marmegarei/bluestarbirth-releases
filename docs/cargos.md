@@ -32,6 +32,9 @@ Os crachás aparecem a seguir ao cargo, ao lado do nome, no chat e no Tab (até 
 | ✦ **Mão na Massa** (comum) | recolher as missões semanais todas em 4 semanas |
 | ✧ **Incansável** (raro) | o mesmo em 12 semanas |
 | ✪ **Um Ano de Missões** (lendário) | o mesmo em 52 semanas |
+| ⚐ **Viajante** (comum) | carimbar 10 lugares no [Livro dos Lugares](lugares.md) |
+| ⚑ **Cartógrafo** (raro) | carimbar 50 lugares |
+| ✵ **Volta ao Mundo** (lendário) | carimbar todos os lugares |
 | ✦ **Fundador** (lendário) | dado pela equipa: esteve cá desde o início |
 | ⚒ **Testador** (raro) | dado pela equipa: ajudou a testar o servidor |
 | ❤ **Ajudante** (raro) | dado pela equipa: ajudou outros sem pedir nada em troca |
@@ -53,6 +56,18 @@ quando já podes falar.
 
 | Comando | O que faz |
 |---|---|
+| `/guia` e `/regras` | o guia e as regras do servidor |
+| `/hub` ou `/spawn` | volta à [ilha de chegada](hub.md) |
+| `/mundos` | o menu dos [três mundos](mundo.md) |
+| `/reino` | o [teu reino](reino.md#comandos) |
+| `/amigos` e `/perfil [jogador]` | os [amigos](amigos.md#comandos) |
+| `/estacao` | em que [estação do ano](estacoes.md) estamos |
+| `/lugares` | o [Livro dos Lugares](lugares.md) |
+| `/banca` | como vai a [banca da estação](hub.md#a-banca-da-estação) |
+| `/confortos` | liga e desliga os [pequenos confortos](confortos.md) |
+| `/estatua` | as tuas [estátuas](lembrancas.md#estátuas) |
+| `/luzes visitas` | as luzes que se acendem [quando chega uma visita](reino.md#receber-visitas) |
+| `/pesca` | liga ou desliga a [pesca com luta](quinta.md#pesca-com-luta) |
 | `/ping` | mostra o teu ping em milissegundos |
 | `/ping <jogador>` | mostra o ping de outro jogador |
 | `/bsb acoes` | lista as teclas de ação do servidor (quando houver) |

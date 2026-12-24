@@ -17,7 +17,8 @@ Para ver o site: **Settings → Pages → Deploy from a branch → `main` / `doc
    ---
    ```
 3. **Em breve** (`em-breve.md`): tirar dali o que entrou.
-4. Imagens em `assets/img/`, ampliadas 4× sem suavizar (16×16 → 64×64).
+4. Imagens em `assets/img/`: os ícones ampliados 4× sem suavizar (16×16 → 64×64, `.png`), as capturas em `.webp` com até 1600 px de
+   largura e sem nomes de jogadores.
 
 ## Versão ainda por sair
 

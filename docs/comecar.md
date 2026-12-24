@@ -21,6 +21,16 @@ seguintes instalam-se sozinhas quando abres o jogo.
 
 O `atualizacao.txt` que aparece ao lado dos instaladores é para o jogo: não precisas de o descarregar.
 
+## Os primeiros passos
+
+1. Apareces no [hub](hub.md), uma ilha no meio do mar. Lês as **regras** do servidor e aceitas, para poderes jogar.
+2. Segue-se o **guia**, em poucas páginas. Para o voltares a ver, clica no livro à tua direita, na praça. Também abre com `/guia` ou com a tecla **G**.
+3. Atravessa o **Portão da Estrela**, atrás da fonte, e escolhe um dos [três mundos](mundo.md).
+4. Cria o teu [reino](reino.md) com `/reino`. É só teu e nunca renasce: faz lá a casa e guarda as tuas coisas.
+5. Junta os teus [amigos](amigos.md) com `/amigos`.
+
+> **Os três mundos renascem.** Vega todas as semanas, Altair de 2 em 2 e Deneb de 3 em 3. O que fica num baú de lá perde-se.
+
 ## O que o instalador faz
 
 - Cria no launcher oficial o perfil **bluestarbirth 26.4**, com uma pasta só dele (`.minecraft/bluestarbirth-26.4`).

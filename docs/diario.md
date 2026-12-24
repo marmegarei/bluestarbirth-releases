@@ -5,8 +5,8 @@ nav_order: 12
 
 # Diário, missões e Duststar
 
-Abre o **inventário**: à direita tens os separadores do Diário, das Missões, dos Crachás, da [Loja](loja.md) e do
-Guarda-roupa. Os comandos fazem o mesmo.
+Abre o **inventário**: à direita tens os separadores do Diário, das Missões, dos Crachás, da [Loja](loja.md), do
+Guarda-roupa, dos [Mundos](mundo.md), do [teu reino](reino.md) e dos [Amigos](amigos.md). Os comandos fazem o mesmo.
 
 ## Diário de coleções
 
@@ -22,6 +22,8 @@ Guarda-roupa. Os comandos fazem o mesmo.
 | Animais e monstros | olhar para eles com a **luneta**, até 64 blocos |
 | Biomas | visitar |
 
+No separador **Lugares** está o [Livro dos Lugares](lugares.md), com as construções de cada bioma.
+
 ## Missões
 
 `/missoes` mostra **3 missões diárias** e **3 semanais**: minerar, derrotar monstros, pescar, criar animais, trocar com
@@ -30,6 +32,8 @@ aldeões ou descobrir coisas no diário.
 - As diárias mudam à **meia-noite** e as semanais à **segunda-feira** (hora de Lisboa).
 - Quando acabas uma, abre as missões e **clica nela** para recolher o prémio. Recolhe-o antes de mudarem.
 - As **diárias** dão XP (120 a 160). As **semanais** dão mais XP (500 a 600) e **15 Duststar** cada uma.
+- Se tens amigos na lista, pode sair **Acende uma marca com um amigo** (600 XP), nas [pedras gravadas](lugares.md#marcas-a-dois). Essa
+  não é obrigatória: a semana conta mesmo sem ela.
 - Recolher as 3 semanais conta uma semana completa. Com 4, 12 e 52 semanas ganhas um [crachá](cargos.md#crachás). Não têm
   de ser seguidas.
 

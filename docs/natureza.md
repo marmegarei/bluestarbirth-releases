@@ -5,8 +5,8 @@ nav_order: 3.7
 
 # Costa, flores e neve
 
-Mais vida na praia, nos prados, nas ervas, no deserto e na neve, e três animais novos. O que nasce com o mundo só aparece em
-**terreno por explorar**; os animais aparecem em todo o lado.
+Mais vida na praia, nos prados, nas ervas, no deserto e na neve, e três animais novos. Encontras tudo
+nos [três mundos](mundo.md).
 
 ## A costa
 
