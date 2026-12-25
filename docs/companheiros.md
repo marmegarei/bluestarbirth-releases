@@ -15,7 +15,11 @@ nav_order: 8
 - **O que faz:** segue-te, senta-se com um clique e luta por ti. Fica com 10 corações e cura-se com a mesma comida.
 - Deixa de fugir das pessoas, de caçar galinhas e de apanhar coisas do chão. Os lobos deixam-na em paz.
 - As **bagas** continuam a servir para criar. As crias de uma raposa tua também são tuas.
-- A **coleira** tinge-se com corante, como a do lobo.
+- A **coleira** tinge-se com corante, como a do lobo. Os [quatro corantes novos](decoracao.md#quatro-corantes-novos) também servem, nos três animais.
+
+## Dodó
+
+Nasce de um ovo fóssil, segue-te e ajuda-te a achar vestígios. Vê [Arqueologia](arqueologia.md#o-dodó).
 
 ## Alforge
 

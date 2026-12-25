@@ -24,13 +24,14 @@ escolher nem texturas para descarregar à mão.
 | Doze vilas novas, uma para cada bioma | [Vilas](vilas.md) |
 | Estátuas, ruínas, acampamentos, cemitérios e a abadia | [Estruturas](estruturas.md) |
 | 172 construções para descobrir, desafios e marcas a dois | [Livro dos Lugares](lugares.md) |
+| Escavações, relíquias, túmulos, um museu e um dodó | [Arqueologia](arqueologia.md) |
 | Conchas, cocos, flores, ervas, neve, pinguins, esquilos e caranguejos | [Costa, flores e neve](natureza.md) |
 | Árvores com muitas formas, baobás, palmeiras e termiteiros | [Árvores](arvores.md) |
 | Estrelas cadentes e o Guardião do Cometa | [Noite de estrelas](estrelas.md) |
 | Prendas, cápsulas, postais, estátuas e a Última Noite | [Lembranças](lembrancas.md) |
 | Minérios novos, ferramentas, lanças, tesoura e a pedrinha | [Estelite e Nebulite](minerios.md) |
 | Sopas, bolos e melancias | [Cozinha](cozinha.md) |
-| Vitrines, almofadas, prismas, fios de luzes, lanternas, caixotes e a baleia | [Decoração e utilidades](decoracao.md) |
+| Vitrines, almofadas, prismas, fios de luzes, lanternas, caixotes e esqueletos gigantes | [Decoração e utilidades](decoracao.md) |
 | Plantas gigantes, ovelhas malhadas, sniffer, ninhos e pesca com luta | [Quinta e animais](quinta.md) |
 | Raposas, alforges, armaduras de animais e cavalos | [Companheiros e cavalos](companheiros.md) |
 | Ferramentas, carris e relâmpagos de cobre | [Cobre](cobre.md) |

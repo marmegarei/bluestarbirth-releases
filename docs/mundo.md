@@ -55,6 +55,8 @@ que estiverem num [bloco de náutilo](companheiros.md#bloco-de-náutilo) pousado
 
 > **Antes de segunda:** tira tudo dos baús. Leva para o reino ou para o baú do Ender o que não queres perder.
 
+A tua casa pode aparecer **em ruínas** no mundo novo, sem nada lá dentro: vê [As casas da edição passada](arqueologia.md#as-casas-da-edição-passada).
+
 Num mundo que vai acabar podes ainda deixar uma [cápsula](lembrancas.md#cápsula-de-âmbar) para quem vier depois, tirar um
 [postal](lembrancas.md#postais) e ver a [Última Noite](lembrancas.md#a-última-noite).
 
@@ -70,6 +72,7 @@ Todos os dias, às 6h, um dos três mundos tem uma coisa especial. O menu dos mu
 | **Pesca** | pesca-se mais depressa e vem mais tesouro |
 | **Nevoeiro** | vê-se a uns 60 blocos, e os monstros dão o **dobro da experiência** |
 | **Feira** | três bancas com vendedores ao pé da chegada |
+| **Escavação grande** | o chão enche-se de [vestígios](arqueologia.md#a-escavação-grande) perto da chegada, com prémio para quem ajudar |
 
 ## Cópias de segurança
 

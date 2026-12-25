@@ -19,6 +19,7 @@ Os [três mundos](mundo.md) e o [hub](hub.md) têm primavera, verão, outono e i
 | **Outono** | dourado, laranja e vermelho | chuva e folhas caídas |
 | **Inverno** | verde pálido | neve, e gelo nas margens de rios e lagos |
 
+- As **bétulas** também ficam amarelas no outono.
 - Nos desertos, savanas e selvas não neva. Nas taigas e nas serras a neve chega no fim do outono e fica até ao começo da primavera.
 - Quando a estação acaba, a neve e as folhas dela vão-se embora. A neve que tu puseste fica.
 - As grutas, o Nether e o End não têm estações.

@@ -17,7 +17,7 @@ que é novo, e ele desenha-o. Por isso não há atrasos nem blocos fantasma a pa
   milissegundos (verde, amarelo ou vermelho) e, em baixo, os **TPS** do servidor (verde a partir de 19, amarelo a
   partir de 15, vermelho abaixo) e **o teu ping**.
 - **Lista de servidores:** o servidor aparece como **Bluestarbirth**, com o ícone dele.
-- **Criativo:** uma aba **bluestarbirth** com os itens novos do servidor.
+- **Criativo:** uma página com [dez abas](#as-dez-abas-do-criativo) só para os itens novos do servidor.
 - **Barra de localização:** só mostra a direção dos teus [amigos](amigos.md).
 - **Guia e regras:** um botão no menu de pausa abre o guia do servidor.
 - **Texturas do servidor** aceites sem perguntar.
@@ -53,7 +53,8 @@ portas e baús, nadar, trepar. A lanterna e o balde balançam. **Os outros jogad
 - **Quadros e molduras abanam** quando passas encostado, quando uma porta bate ou quando alguma coisa rebenta ao pé.
 - **Ver o próprio corpo:** ao olhar para baixo vês o corpo e as pernas a mexer, como os outros os veem. Vem desligado:
   liga-se em Opções > Primeira pessoa.
-- **Tecla I:** olhar para o item que tens na mão, dos dois lados.
+- **Tecla I:** olhar para o item que tens na mão. Cada tipo de item tem o seu movimento. Com **dois toques seguidos** faz outro: atirar a pedra ao ar,
+  rodar a espada, cheirar a comida.
 - **Acenar:** clica num jogador com as mãos vazias. Se ele acenar de volta, batem as mãos uma na outra.
 - **Desligar:** em **Opções > Primeira pessoa** ligas e desligas as mãos, o abanão da vista, as animações no corpo dos
   jogadores, a comida que se gasta, o contorno dos itens encantados,
@@ -68,12 +69,23 @@ portas e baús, nadar, trepar. A lanterna e o balde balançam. **Os outros jogad
   todos, a cor e a largura.
 - Os **moldes de ferraria** têm volume na mão, no chão e nas molduras (no inventário ficam como no jogo).
 
+## As dez abas do criativo
+
+<img src="assets/img/criativo-dez-abas.webp" alt="As dez abas do criativo, cada uma com a sua categoria" loading="lazy">
+
+Construção, Lãs e tapetes, Cores novas, Natureza, Decoração, Cobre e redstone, Ferramentas e utilidades, Comida, Animais e Materiais.
+
+## Memória
+
+O jogo pode usar até **6 GB** de memória. Se o teu PC só tem 8 GB, escreve `-Xmx3G` nos argumentos de Java do perfil **bluestarbirth 26.4**, no
+launcher: vale o que lá puseres.
+
 ## Teclas novas
 
 | Tecla | O que faz |
 |---|---|
 | **C** | zoom; com a roda do rato aproximas mais ou menos |
-| **I** | olhar para o item na mão |
+| **I** | olhar para o item na mão; dois toques, outro movimento |
 | **B** | roda dos [gestos](loja.md#gestos) |
 | **G** | o guia do servidor |
 

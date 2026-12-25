@@ -16,6 +16,7 @@ Guarda-roupa, dos [Mundos](mundo.md), do [teu reino](reino.md) e dos [Amigos](am
 |---|---|
 | Peixes | pescar, ou apanhar num balde |
 | Arqueologia | escovar sítios suspeitos |
+| Coleções da [arqueologia](arqueologia.md) | desenterrar as trinta peças |
 | Discos | encontrar ou ganhar |
 | Moldes | procurar em estruturas |
 | Flores | apanhar |
@@ -35,6 +36,7 @@ aldeões ou descobrir coisas no diário.
 - As **diárias** dão XP (120 a 160). As **semanais** dão mais XP (500 a 600) e **15 Duststar** cada uma.
 - Se tens amigos na lista, pode sair **Acende uma marca com um amigo** (600 XP), nas [pedras gravadas](lugares.md#marcas-a-dois). Essa
   não é obrigatória: a semana conta mesmo sem ela.
+- Também opcional: **desenterrar 12 vestígios** ([arqueologia](arqueologia.md)), que dá 500 XP.
 - Recolher as 3 semanais conta uma semana completa. Com 4, 12 e 52 semanas ganhas um [crachá](cargos.md#crachás). Não têm
   de ser seguidas.
 

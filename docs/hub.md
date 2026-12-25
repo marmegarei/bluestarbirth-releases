@@ -70,6 +70,10 @@ todos.
 
 `/banca` diz como vai.
 
+## O museu
+
+No relvado atrás da igreja, com seis salas que se enchem entre todos com as peças da [arqueologia](arqueologia.md#o-museu).
+
 ## Enquanto estiveste fora
 
 Quando voltas depois de uns tempos, o chat faz-te um resumo: quem visitou o teu reino, quem abriu os teus embrulhos,
@@ -112,7 +116,8 @@ no fundo, recifes, prados de algas, ossadas de baleia e um naufrágio. Uns segre
 ## Regras da ilha
 
 - É **sempre de dia**. No inverno neva; no resto do ano não chove.
-- A **fome fica congelada**: nada do que fazes na ilha te cansa, e sais com a comida com que entraste.
+- A **fome fica congelada**: nada do que fazes na ilha te cansa, e sais com a comida com que entraste. Podes
+  **correr** sempre, mesmo com fome.
 - Se caíres ao mar, há **escadas** no muro do cais e nos pontões, e uma escadaria que sai da água ao fundo da avenida.
 - Ninguém se magoa, nem com quedas nem com outros jogadores.
 - Não se parte nem se põe nada. Podes abrir portas, comer, ler os livros das estantes e abrir [embrulhos](lembrancas.md#embrulhos).

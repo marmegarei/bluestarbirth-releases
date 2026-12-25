@@ -120,7 +120,7 @@ armaduras do jogo, de madeira a netherite, e na carapaça de tartaruga.
 Há lã, tapetes, betão, terracota, vidro, velas, camas, caixas de shulker, sacolas e arreios nas quatro cores. Só elas têm ainda
 **tijolos de cor** (com degraus, escadas e muros) e **luzes-anfíbias**.
 
-Não pintam ovelhas, letreiros, armadura de couro, estandartes nem almofadas. A torchflower e a pitcher plant deixaram de dar
+Também pintam as **coleiras** de lobos, gatos e raposas. Não pintam ovelhas, letreiros, armadura de couro, estandartes nem almofadas. A torchflower e a pitcher plant deixaram de dar
 laranja e ciano.
 
 ## Portadas de janela
@@ -170,21 +170,29 @@ Há três tamanhos: **Pequena** (1 bloco de altura), **normal** (2) e **Alta** (
 <div><table class="receita"><tr><td>Pedra</td><td>Lápis-lazúli</td><td>Pedra</td></tr><tr><td>Pedra</td><td>Tocha</td><td>Pedra</td></tr><tr><td>Pedra</td><td>Pedra</td><td>Pedra</td></tr></table><span class="seta">→</span><span class="resultado">Lanterna de Pedra Alta</span></div>
 
 
-## O esqueleto da baleia
+## Os esqueletos gigantes
 
-<img src="assets/img/baleia.webp" alt="Um esqueleto de baleia montado, e costelas a sair da areia de uma praia" loading="lazy">
+<img src="assets/img/esqueletos-gigantes.webp" alt="O lourinhanossauro, o mamute e o tricerátopo montados" loading="lazy">
 
-Nas praias dos [três mundos](mundo.md) há costelas de baleia a sair da areia. Junta as cinco peças e monta o esqueleto no teu [reino](reino.md).
+Quatro gigantes para montares no teu [reino](reino.md), com cinco ossos cada um.
 
-1. Entre as costelas há uma ponta de osso no chão. Passa-lhe um **pincel** durante 6 segundos.
-2. Sai uma das cinco peças: crânio, barbatanas, costelas da frente, costelas de trás ou cauda. As cinco primeiras são todas diferentes.
-3. No reino, põe um **Suporte de Esqueleto** e clica nele com cada osso. Deixa 13 blocos de espaço.
+| Esqueleto | Onde se acham os ossos |
+|---|---|
+| **Baleia** | costelas a sair da areia, nas praias |
+| **Lourinhanossauro** | escavações pequenas nas planícies e prados |
+| **Mamute** | escavações pequenas na neve |
+| **Tricerátopo** | escavações pequenas nos desertos e terras áridas |
+
+1. Passa um **[pincel](arqueologia.md#as-ferramentas)** onde o osso está enterrado: a ponta de osso entre as costelas da baleia, ou o vestígio das escavações.
+2. Os cinco primeiros ossos de cada esqueleto são todos diferentes.
+3. No reino, põe um **Suporte de Esqueleto** e clica nele com cada osso. O primeiro decide qual é. Deixa 13 blocos de espaço.
 4. De mão vazia abres o menu: subir, descer, rodar e tirar ossos.
 
 <div><table class="receita"><tr><td>Barras de ferro</td><td></td><td>Barras de ferro</td></tr><tr><td>Barras de ferro</td><td></td><td>Barras de ferro</td></tr><tr><td>Pedra lisa</td><td>Pedra lisa</td><td>Pedra lisa</td></tr></table><span class="seta">→</span><span class="resultado">Suporte de Esqueleto</span></div>
 
-
 A receita aprende-se com o primeiro osso. A placa diz quem achou cada peça, e as repetidas trocam-se com os amigos. Cada reino leva 4 esqueletos.
+
+<img src="assets/img/baleia.webp" alt="Um esqueleto de baleia montado, e costelas a sair da areia de uma praia" loading="lazy">
 
 ## Caixotes
 

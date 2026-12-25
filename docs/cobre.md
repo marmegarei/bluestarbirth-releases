@@ -32,7 +32,8 @@ As ferramentas, a lança e a armadura de cobre mudam de cor à medida que se gas
 
 <div><table class="receita"><tr><td>Lingote de cobre</td><td></td><td>Lingote de cobre</td></tr><tr><td></td><td>Lingote de cobre</td><td></td></tr><tr><td></td><td></td><td></td></tr></table><span class="seta">→</span><span class="resultado">Balde de Cobre</span></div>
 
-Leva água, lava, leite e neve em pó. Aguenta **8 usos** (a lava conta 2) e não apanha peixes.
+Leva água, lava, leite e neve em pó. Aguenta **8 usos** (a lava conta 2) e não apanha peixes. Com lava serve de
+combustível na fornalha, e o balde vazio fica lá.
 
 ### Barómetro
 

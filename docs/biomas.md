@@ -11,6 +11,9 @@ Há **vinte biomas novos**, que aparecem onde o clima faz sentido, no meio dos d
 [três mundos](mundo.md), e o clima de cada um diz quais são mais comuns. Cada um tem as mesmas estruturas, minérios, grutas, animais e vilas do bioma em que nasce, e
 mais [duas construções só dele](lugares.md).
 
+De um bioma para o outro a passagem é **suave**: numa faixa de uns 16 blocos, o chão, as plantas, as árvores e a neve dos dois misturam-se. Só em
+terreno novo.
+
 | Bioma | Onde | O que tem |
 |---|---|---|
 | **Floresta de bordo** | florestas | bordos vermelhos, laranja e amarelos, com o chão cheio de folhas |

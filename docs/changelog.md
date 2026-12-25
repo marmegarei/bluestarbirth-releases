@@ -8,9 +8,64 @@ nav_order: 17
 O que mudou no servidor e no cliente, do mais recente para o mais antigo. As versões do cliente instalam-se sozinhas
 quando abres o jogo; as do servidor não pedem nada de ti.
 
+## 3 de janeiro de 2027 (por sair)
+
+### Cliente 0.6.8
+Instala-se sozinho quando abres o jogo. Se já o tinhas aberto, fecha-o e abre-o outra vez.
+
+- **Entrar no servidor é mais rápido**: o jogo deixa de recarregar as texturas todas cada vez que entras e sais.
+- **Mais leve** a andar pelo mapa e com itens encantados à vista.
+<!-- POR COMPLETAR: outras otimizações do cliente que entrem até ao lançamento -->
+- **[Dez abas no criativo](jogo.md#as-dez-abas-do-criativo)**, só para as coisas do servidor.
+- **[Tecla I](jogo.md#primeira-pessoa)**: cada tipo de item tem o seu movimento, e com dois toques seguidos faz outro.
+- O **arco puxado** fica mais perto e mais à direita.
+- O **[perfil de um amigo](amigos.md#fazer-amigos)** mostra-o em 3D, com a pele e o que leva da loja.
+- As **bétulas** ficam amarelas no outono.
+- O jogo pode usar até **[6 GB de memória](jogo.md#memória)**.
+- **Corrigido:** os foguetes voltam a rebentar às cores, os itens do servidor já não aparecem de pernas para o ar na mão, os botões grandes dos
+  menus respondem ao rato e a coluna de separadores do inventário já não sai do sítio.
+
+### Servidor (versão nova)
+
+**Arqueologia**
+- **[Escavações](arqueologia.md)** nos três mundos, com seis sítios e trinta peças para juntar. Há pincéis de ferro, ouro e diamante e uma vara que
+  treme perto dos vestígios.
+- **[Túmulos](arqueologia.md#os-túmulos)** com armadilhas e um guarda que dorme.
+- Um **[museu](arqueologia.md#o-museu)** na ilha de chegada, que se enche entre todos, com uma pedra num
+  [alfabeto por decifrar](arqueologia.md#o-alfabeto-das-estrelas).
+- Uma **[mesa](arqueologia.md#a-mesa-do-arqueólogo)** para limpar achados e colar vasos, [mosaicos](arqueologia.md#os-mosaicos) para completar e
+  [gravuras](arqueologia.md#as-gravuras) para decalcar.
+- Um **[dodó](arqueologia.md#o-dodó)** que nasce de um ovo fóssil.
+- Três **[esqueletos gigantes](decoracao.md#os-esqueletos-gigantes)** novos: lourinhanossauro, mamute e tricerátopo.
+- As **[casas da edição passada](arqueologia.md#as-casas-da-edição-passada)** aparecem em ruínas quando um mundo renasce. Se não quiseres,
+  escreve `/ruinas nao`.
+- A **[escavação grande](arqueologia.md#a-escavação-grande)** num dos dias do Hoje no mundo, cinco [crachás](cargos.md#crachás) e uma
+  [missão semanal](diario.md#missões).
+
+As escavações só aparecem em terreno novo. **Vega e Altair renascem na segunda-feira, 4 de janeiro, às 6h**, já com elas; Deneb a 11.
+
+**Nos mundos e no hub**
+- Os **[biomas](biomas.md)** misturam-se nas bordas, em vez de mudarem de repente. Só em terreno novo.
+- No **[hub](hub.md#regras-da-ilha)** podes correr sempre, mesmo com fome.
+- Abrir, usar e bater **respondem mais depressa**, e o mapa chega à velocidade da internet de cada um.
+<!-- POR COMPLETAR: outras otimizações do servidor que entrem até ao lançamento -->
+
+**Pequenas coisas**
+- Os **[quatro corantes novos](decoracao.md#quatro-corantes-novos)** pintam as coleiras de lobos, gatos e raposas.
+- O **[balde de cobre](cobre.md#balde-de-cobre)** com lava serve de combustível.
+- O **cubo de enxofre** engole os nossos minérios, blocos e plantas gigantes, e mostra-os lá dentro.
+- As **[portadas](decoracao.md#portadas-de-janela)** abertas têm o contorno no sítio certo e já não ficam pretas de um lado.
+
+**Corrigido**
+- O Wither e o Dragão já não destroem as **[campas](campa.md)**.
+- As picaretas de Estelite e Nebulite tiram quatro fragmentos de um cacho de ametista, como as do jogo.
+- Os **[caldeirões](decoracao.md#caldeirões)** especiais caem quando os partes com uma picareta.
+- A chuva já não atravessa os nossos blocos, e as flores rasteiras já não piscam na neve.
+- Alguns biomas novos nasciam sem árvores nem erva.
+- O botão **Retirar livro** das estantes do hub fecha o livro.
+
 ## 24 de dezembro de 2026
 
-<!-- POR COMPLETAR: se as melhorias entrarem noutro dia, mudar a data do título e pô-las no dia certo -->
 ### Melhorias de 24/12/2026
 O cliente é o mesmo: não tens de instalar nada.
 
@@ -72,7 +127,7 @@ O cliente é o mesmo: não tens de instalar nada.
 
 **Para construir**
 - **[Fios de luzes](decoracao.md#fios-de-luzes)**, **[lanternas de pedra](decoracao.md#lanternas-de-pedra)**,
-  **[esqueleto da baleia](decoracao.md#o-esqueleto-da-baleia)** e **[caixotes](decoracao.md#caixotes)**.
+  **[esqueleto da baleia](decoracao.md#os-esqueletos-gigantes)** e **[caixotes](decoracao.md#caixotes)**.
 - **[Pequenos confortos](confortos.md)**: portas aos pares, colher e replantar, escadas para baixo e outros cinco.
 - As **[plantas gigantes](quinta.md#plantas-gigantes)** fazem-se agora com 8 da planta e uma farinha de osso ao meio: nove iguais fazem um caixote.
 

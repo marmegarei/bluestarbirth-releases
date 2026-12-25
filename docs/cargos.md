@@ -35,6 +35,11 @@ Os crachás aparecem a seguir ao cargo, ao lado do nome, no chat e no Tab (até 
 | ⚐ **Viajante** (comum) | carimbar 10 lugares no [Livro dos Lugares](lugares.md) |
 | ⚑ **Cartógrafo** (raro) | carimbar 50 lugares |
 | ✵ **Volta ao Mundo** (lendário) | carimbar todos os lugares |
+| ⚒ **Aprendiz de Arqueólogo** (comum) | desenterrar 25 vestígios ([arqueologia](arqueologia.md)) |
+| ⚱ **Arqueólogo** (raro) | desenterrar 150 vestígios |
+| ⚑ **Mão na Terra** (raro) | ajudar a acabar uma [escavação grande](arqueologia.md#a-escavação-grande) |
+| ⚰ **Sono Leve** (épico) | abrir a arca de um [túmulo](arqueologia.md#os-túmulos) |
+| ☥ **Mestre das Coleções** (lendário) | achar as trinta peças das seis coleções |
 | ✦ **Fundador** (lendário) | dado pela equipa: esteve cá desde o início |
 | ⚒ **Testador** (raro) | dado pela equipa: ajudou a testar o servidor |
 | ❤ **Ajudante** (raro) | dado pela equipa: ajudou outros sem pedir nada em troca |
@@ -64,6 +69,7 @@ quando já podes falar.
 | `/estacao` | em que [estação do ano](estacoes.md) estamos |
 | `/lugares` | o [Livro dos Lugares](lugares.md) |
 | `/banca` | como vai a [banca da estação](hub.md#a-banca-da-estação) |
+| `/ruinas nao` e `/ruinas sim` | se a tua casa pode ficar [em ruínas](arqueologia.md#as-casas-da-edição-passada) quando o mundo renasce |
 | `/confortos` | liga e desliga os [pequenos confortos](confortos.md) |
 | `/estatua` | as tuas [estátuas](lembrancas.md#estátuas) |
 | `/luzes visitas` | as luzes que se acendem [quando chega uma visita](reino.md#receber-visitas) |

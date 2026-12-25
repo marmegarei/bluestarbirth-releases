@@ -11,7 +11,7 @@ Abre o separador **Amigos**, no inventário, ou escreve `/amigos`.
 
 ## Fazer amigos
 
-- **De perto:** agacha-te, de mão vazia, e clica com o botão direito no jogador. Abre-se o **perfil** dele, com o botão do pedido.
+- **De perto:** agacha-te, de mão vazia, e clica com o botão direito no jogador. Abre-se o **perfil** dele, com o retrato em 3D e o botão do pedido.
 - **De longe:** `/amigos adicionar <jogador>`, ou procura o nome no menu.
 - O outro aceita no menu ou no chat. Um pedido dura 30 dias.
 
