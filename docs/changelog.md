@@ -14,6 +14,7 @@ quando abres o jogo; as do servidor não pedem nada de ti.
 Instala-se sozinho quando abres o jogo. Se já o tinhas aberto, fecha-o e abre-o outra vez.
 
 - **Entrar no servidor é mais rápido**: o jogo deixa de recarregar as texturas todas cada vez que entras e sais.
+- O **salto e as teclas** respondem mais depressa.
 - **Menos soluços** a voar e nos teletransportes, e menos peso com itens encantados à vista.
 - Os **menus** abrem logo, mesmo na primeira vez.
 - Os outros jogadores andam mais certos quando a **ligação** deles treme.
