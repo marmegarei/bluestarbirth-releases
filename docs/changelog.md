@@ -14,8 +14,9 @@ quando abres o jogo; as do servidor não pedem nada de ti.
 Instala-se sozinho quando abres o jogo. Se já o tinhas aberto, fecha-o e abre-o outra vez.
 
 - **Entrar no servidor é mais rápido**: o jogo deixa de recarregar as texturas todas cada vez que entras e sais.
-- **Mais leve** a andar pelo mapa e com itens encantados à vista.
-<!-- POR COMPLETAR: outras otimizações do cliente que entrem até ao lançamento -->
+- **Menos soluços** a voar e nos teletransportes, e menos peso com itens encantados à vista.
+- Os **menus** abrem logo, mesmo na primeira vez.
+- Os outros jogadores andam mais certos quando a **ligação** deles treme.
 - **[Dez abas no criativo](jogo.md#as-dez-abas-do-criativo)**, só para as coisas do servidor.
 - **[Tecla I](jogo.md#primeira-pessoa)**: cada tipo de item tem o seu movimento, e com dois toques seguidos faz outro.
 - O **arco puxado** fica mais perto e mais à direita.
@@ -48,7 +49,8 @@ As escavações só aparecem em terreno novo. **Vega e Altair renascem na segund
 - Os **[biomas](biomas.md)** misturam-se nas bordas, em vez de mudarem de repente. Só em terreno novo.
 - No **[hub](hub.md#regras-da-ilha)** podes correr sempre, mesmo com fome.
 - Abrir, usar e bater **respondem mais depressa**, e o mapa chega à velocidade da internet de cada um.
-<!-- POR COMPLETAR: outras otimizações do servidor que entrem até ao lançamento -->
+- O servidor **já não para** quando alguém explora terreno novo.
+- No **[inverno](estacoes.md)**, o terreno já chega com a neve, em vez de ela aparecer aos poucos.
 
 **Pequenas coisas**
 - Os **[quatro corantes novos](decoracao.md#quatro-corantes-novos)** pintam as coleiras de lobos, gatos e raposas.
@@ -62,6 +64,8 @@ As escavações só aparecem em terreno novo. **Vega e Altair renascem na segund
 - Os **[caldeirões](decoracao.md#caldeirões)** especiais caem quando os partes com uma picareta.
 - A chuva já não atravessa os nossos blocos, e as flores rasteiras já não piscam na neve.
 - Alguns biomas novos nasciam sem árvores nem erva.
+- As **[cápsulas de âmbar](lembrancas.md#cápsula-de-âmbar)** já não calham no mar.
+- Os blocos postos quando estás a chegar já não ficam às escuras.
 - O botão **Retirar livro** das estantes do hub fecha o livro.
 
 ## 24 de dezembro de 2026
